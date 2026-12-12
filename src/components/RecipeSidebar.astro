@@ -1,0 +1,10 @@
+---
+import {articles,base,read,plain} from '../lib/content';
+const posts=articles().sort((a,b)=>b.date.localeCompare(a.date));
+const comments=read('content/comments.json').filter(c=>posts.some(p=>p.wordpressId===c.postId)).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5);
+---
+<aside class="recipe-sidebar" aria-label="Recipe index sidebar">
+<form action={base('/recipes/')} method="get" role="search"><label for="sidebar-search">Search</label><div class="sidebar-search-row"><input id="sidebar-search" name="q" type="search"/><button type="submit">Search</button></div></form>
+<section><h2>Recent Posts</h2><ul>{posts.slice(0,5).map(p=><li><a href={base('/'+p.slug+'/')} set:html={plain(p.title)}/></li>)}</ul></section>
+<section><h2>Recent Comments</h2><ul class="recent-comments">{comments.map(c=>{const post=posts.find(p=>p.wordpressId===c.postId);return <li><span>{c.author}</span> on <a href={base('/'+post.slug+`/#comment-${c.id}`)} set:html={plain(post.title)}/></li>})}</ul></section>
+</aside>

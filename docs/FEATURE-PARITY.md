@@ -41,3 +41,9 @@ Reviewed December 12, 2026 against the public homepage and recipe index, live pa
 - One source card, WordPress recipe 170 (Structural Gingerbread for Building), has empty ingredients and instructions. Its article is preserved; missing recipe data is not invented.
 - All imported content requires editorial reconciliation, including legacy notes and source-only shortcodes. This build does not mean every recipe is approved for production.
 - Preview remains noindex and no DNS or live-site changes were made.
+
+### Recipe index sidebar (December 12)
+- `/recipes/` now includes the production-style right column with search, the five newest posts, and recent public comments.
+- Recent posts derive from article dates at build time. Existing public comments are preserved in `content/comments.json` (snapshot imported December 12, 2026); their links target read-only comments on the matching local article.
+- Comment author website links are not imported. New comment submission and automatic comment synchronization remain pending.
+- On narrow screens the sidebar stacks below the recipe index. Verified sidebar search and a comment anchor in the browser; static build and local link validation pass.
