@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import {articles,base} from '../lib/content';const posts=articles();
+---
+<Base title="Recipe Index | Worth the Mess Kitchen"><section><p class="eyebrow">FIND YOUR NEXT FAVORITE</p><h1>Recipes</h1><p>These three recipes demonstrate the migration structure. The full index will follow.</p><div class="grid">{posts.map(p=><a class="tile" href={base('/'+p.slug+'/')}>{p.images.hero&&<img src={base(p.images.hero)} alt={p.images.heroAlt||p.title}/>}<h2>{p.title}</h2></a>)}</div></section></Base>

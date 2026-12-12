@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import sanitizeHtml from 'sanitize-html';
+export const root=process.cwd();
+export const read=(file:string)=>JSON.parse(fs.readFileSync(path.join(root,file),'utf8'));
+export const articles=()=>fs.readdirSync('content/articles').filter(f=>f.endsWith('.json')).map(f=>read('content/articles/'+f));
+export const base=(p:string)=>`${import.meta.env.BASE_URL.replace(/\/$/,'')}/${p.replace(/^\//,'')}`;
+export const clean=(text:string='')=>sanitizeHtml(text,{allowedTags:sanitizeHtml.defaults.allowedTags.concat(['img','figure','figcaption','details','summary']),allowedAttributes:{...sanitizeHtml.defaults.allowedAttributes,img:['src','alt','width','height','loading'],a:['href','title','rel'], '*':['id']},transformTags:{img:(tag,attrs)=>({tagName:tag,attribs:{...attrs,src:attrs.src?.startsWith('/images/')?base(attrs.src):attrs.src,loading:'lazy'}})}});
+export const plain=(text:string='')=>sanitizeHtml(text,{allowedTags:[],allowedAttributes:{}});
+export const story=(slug:string)=>clean(fs.readFileSync(`content/articles/${slug}.html`,'utf8'));

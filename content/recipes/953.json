@@ -1,0 +1,357 @@
+{
+  "name": "The Recount",
+  "summary": "<p>When the numbers keep changing and everyone on television keeps insisting it is “too early to call,” The Recount gives you something more reliable to measure.</p>\n<p>This is a classic bourbon Old Fashioned with one small electoral twist: a squeeze of fresh grapefruit. The fruit adds just enough bitterness and brightness to wake up the bourbon without turning the drink into a citrus cocktail.</p>\n<p>*Because sometimes one more squeeze changes the entire result.*</p>",
+  "type": "food",
+  "servings": "1",
+  "servings_unit": "cocktail",
+  "prep_time": "5",
+  "cook_time": "0",
+  "total_time": "5",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 576,
+        "name": "Cocktail",
+        "slug": "cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 576,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1249,
+        "name": "bitters cocktail",
+        "slug": "bitters-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1249,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1246,
+        "name": "bourbon cocktail",
+        "slug": "bourbon-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1246,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1201,
+        "name": "election night cocktail",
+        "slug": "election-night-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1201,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1248,
+        "name": "grapefruit bourbon cocktail",
+        "slug": "grapefruit-bourbon-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1248,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1245,
+        "name": "grapefruit old fashioned",
+        "slug": "grapefruit-old-fashioned",
+        "term_group": 0,
+        "term_taxonomy_id": 1245,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1247,
+        "name": "maple old fashioned",
+        "slug": "maple-old-fashioned",
+        "term_group": 0,
+        "term_taxonomy_id": 1247,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1250,
+        "name": "The Recount",
+        "slug": "the-recount",
+        "term_group": 0,
+        "term_taxonomy_id": 1250,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 1241,
+      "amount": "",
+      "name": "rocks glass",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 1242,
+      "amount": "",
+      "name": "mixing glass",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 1243,
+      "amount": "",
+      "name": "bar spoon",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 1193,
+      "amount": "",
+      "name": "jigger or measuring cup",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 1194,
+      "amount": "",
+      "name": "strainer",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 1244,
+      "amount": "",
+      "name": "vegetable peeler or paring knife",
+      "notes": "",
+      "uid": 5
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "2",
+          "unit": "ounces",
+          "name": "bourbon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 1232
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "pure maple syrup",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1233
+        },
+        {
+          "uid": 3,
+          "amount": "2",
+          "unit": "",
+          "name": "dashes Angostura bitters",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1234
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "",
+          "name": "dash orange bitters",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1235
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "fresh grapefruit juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1236
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "",
+          "name": "wide strip grapefruit peel",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1237
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "",
+          "name": "large ice cube",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1238
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "",
+          "name": "small grapefruit wedge",
+          "notes": "optional, for garnish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1239
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Add the bourbon, maple syrup, Angostura bitters, orange bitters, and grapefruit juice to a mixing glass with ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Stir for about 20 seconds, until well chilled.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Place one large ice cube in a rocks glass.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Strain the cocktail over the ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Twist the grapefruit peel over the drink to release its oils.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Rub the grapefruit peel all the way around the rim of the glass, then either drop it into the cocktail or discard it.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Garnish with a small grapefruit wedge if desired.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/004cb11f40c5.png",
+  "wordpressId": 953,
+  "schemaVersion": 1
+}

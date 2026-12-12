@@ -1,0 +1,722 @@
+{
+  "name": "Dutch Apple Pie with Homemade Salted Caramel",
+  "summary": "<p>A flaky butter crust, tender cinnamon-spiced apples and a golden brown sugar crumble, served with optional homemade salted caramel sauce.</p>",
+  "type": "food",
+  "servings": "10",
+  "servings_unit": "slices",
+  "prep_time": "40",
+  "cook_time": "75",
+  "total_time": "355",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": []
+  },
+  "equipment": [
+    {
+      "uid": 0,
+      "id": 1521,
+      "amount": "",
+      "name": "9-inch deep-dish pie plate",
+      "notes": ""
+    },
+    {
+      "uid": 1,
+      "id": 212,
+      "amount": "",
+      "name": "rolling pin",
+      "notes": ""
+    },
+    {
+      "uid": 2,
+      "id": 174,
+      "amount": "",
+      "name": "mixing bowls",
+      "notes": ""
+    },
+    {
+      "uid": 3,
+      "id": 1522,
+      "amount": "",
+      "name": "Pastry cutter or food processor",
+      "notes": ""
+    },
+    {
+      "uid": 4,
+      "id": 1523,
+      "amount": "",
+      "name": "Rimmed baking sheet",
+      "notes": ""
+    },
+    {
+      "uid": 5,
+      "id": 1524,
+      "amount": "",
+      "name": "Heavy-bottomed saucepan",
+      "notes": ""
+    },
+    {
+      "uid": 6,
+      "id": 1525,
+      "amount": "",
+      "name": "Heatproof whisk",
+      "notes": ""
+    },
+    {
+      "uid": 7,
+      "id": 1319,
+      "amount": "",
+      "name": "wire rack",
+      "notes": ""
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1 1/4",
+          "unit": "cups",
+          "name": "(156 g) all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1526
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "(12 g) granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1527
+        },
+        {
+          "uid": 3,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "fine sea salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1280
+        },
+        {
+          "uid": 4,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "(113 g) cold unsalted butter",
+          "notes": "cubed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1528
+        },
+        {
+          "uid": 5,
+          "amount": "3",
+          "unit": "",
+          "name": "–5 tablespoons ice water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1529
+        }
+      ],
+      "name": "All-butter pie crust",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 6,
+          "amount": "3",
+          "unit": "pounds",
+          "name": "(1.36 kg) apples",
+          "notes": "preferably a mixture of Granny Smith and Honeycrisp or Fuji, weighed before peeling",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 24,
+          "id": 1530
+        },
+        {
+          "uid": 7,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "(67 g) granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1531
+        },
+        {
+          "uid": 8,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "(50 g) packed light brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1532
+        },
+        {
+          "uid": 9,
+          "amount": "3",
+          "unit": "tablespoons",
+          "name": "(24 g) all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1533
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 129
+        },
+        {
+          "uid": 11,
+          "amount": "1 1/2",
+          "unit": "teaspoons",
+          "name": "ground cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 88
+        },
+        {
+          "uid": 12,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "ground nutmeg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 945
+        },
+        {
+          "uid": 13,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "fine sea salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1280
+        },
+        {
+          "uid": 14,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        }
+      ],
+      "name": "Apple filling",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 15,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "(94 g) all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1534
+        },
+        {
+          "uid": 16,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "(100 g) packed light brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1535
+        },
+        {
+          "uid": 17,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "ground cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 88
+        },
+        {
+          "uid": 18,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "fine sea salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1280
+        },
+        {
+          "uid": 19,
+          "amount": "6",
+          "unit": "tablespoons",
+          "name": "(85 g) cold unsalted butter",
+          "notes": "cubed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1536
+        }
+      ],
+      "name": "Dutch crumble topping",
+      "uid": 2
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 20,
+          "amount": "1",
+          "unit": "cup",
+          "name": "(200 g) granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1537
+        },
+        {
+          "uid": 21,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "(60 ml) water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1538
+        },
+        {
+          "uid": 22,
+          "amount": "6",
+          "unit": "tablespoons",
+          "name": "(85 g) unsalted butter",
+          "notes": "softened and cubed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1539
+        },
+        {
+          "uid": 23,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "(120 ml) heavy cream",
+          "notes": "warmed slightly",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1540
+        },
+        {
+          "uid": 24,
+          "amount": "1/2",
+          "unit": "",
+          "name": "–3/4 teaspoon fine sea salt",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1541
+        }
+      ],
+      "name": "Homemade salted caramel sauce (optional)",
+      "uid": 3
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Combine flour, sugar and salt. Cut in cold butter until pea-sized pieces remain.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add ice water a tablespoon at a time, tossing until the dough holds together when squeezed. Do not knead.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Shape into a disk, wrap and refrigerate for 60 minutes.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Roll to a 12-inch circle on a lightly floured surface. Transfer to a 9-inch deep-dish pie plate, trim and crimp the edges. Refrigerate while preparing the filling.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Make the pie crust",
+      "uid": 0
+    },
+    {
+      "instructions": [
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Preheat the oven to 400°F (204°C) with a rack in the lower-middle position.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Peel, core and slice apples about 1/4 inch thick. Toss with both sugars, flour, lemon juice, cinnamon, nutmeg, salt and vanilla.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>In another bowl, combine the crumble flour, brown sugar, cinnamon and salt. Rub in the cold butter until uneven clumps form.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Transfer the apple mixture to the chilled crust, arranging the slices to minimize large gaps. Scatter the crumble evenly over the apples.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Prepare the apples and crumble",
+      "uid": 1
+    },
+    {
+      "instructions": [
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Place the pie on a room-temperature rimmed baking sheet. Bake at 400°F for 20 minutes.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Reduce the oven to 350°F (175°C) and bake for another 40–50 minutes, until the filling bubbles near the center and the apples are tender when pierced. Shield the crust or topping loosely with foil if browning too quickly.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Cool on a wire rack for at least 3 hours before slicing so the filling can set.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Bake and cool",
+      "uid": 2
+    },
+    {
+      "instructions": [
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Combine sugar and water in a heavy-bottomed saucepan. Heat over medium heat until dissolved, then bring to a boil. Do not stir once boiling; gently swirl the pan if needed.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Cook until deep amber, about 7–10 minutes, watching carefully to avoid burning.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>Remove from heat. Carefully whisk in butter, then slowly add the warm cream. The mixture will bubble vigorously; use a deep pan and keep hands and face clear of steam and splashes.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>If any caramel hardens, return to low heat and stir until smooth. Add salt to taste. Allow to cool until comfortably warm before serving.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Serve the pie with a spoonful of caramel per slice. The sauce makes approximately 1 1/4 cups; reserve leftovers for another dessert.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Make the salted caramel",
+      "uid": 3
+    },
+    {
+      "instructions": [
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>A blend of tart and sweet apples creates a balanced filling with contrasting textures.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>A homemade all-butter crust provides flaky layers beneath the fruit.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 19,
+          "name": "",
+          "text": "<p>Brown sugar crumble adds crunch and caramel-like flavor without a second pastry crust.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 20,
+          "name": "",
+          "text": "<p>Salted caramel is served separately so the apple flavor remains the centerpiece.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "What Makes Our Recipe Different",
+      "uid": 4
+    },
+    {
+      "instructions": [
+        {
+          "uid": 21,
+          "name": "",
+          "text": "<p>Refrigerate pie dough up to 2 days before rolling.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 22,
+          "name": "",
+          "text": "<p>Bake the pie a day ahead; cover after cooling and refrigerate for up to 4 days. Rewarm slices at 325°F if desired.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 23,
+          "name": "",
+          "text": "<p>Refrigerate caramel in a sealed container for up to 2 weeks. Warm gently before serving.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 24,
+          "name": "",
+          "text": "<p>Use firm baking apples; avoid relying exclusively on soft varieties such as McIntosh.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Make-Ahead and Storage",
+      "uid": 5
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": {
+    "calories": 510
+  },
+  "image_url": "/images/wordpress/d08029635df4.png",
+  "wordpressId": 1148,
+  "schemaVersion": 1
+}

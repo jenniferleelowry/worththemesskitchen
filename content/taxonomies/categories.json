@@ -1,0 +1,128 @@
+[
+  {
+    "id": 358,
+    "slug": "615-dinner",
+    "name": "6:15 Dinner",
+    "description": "Fast dinner recipes designed for the 6:15 Dinner series: practical, weeknight-friendly meals with smart shortcuts.",
+    "parent": 103
+  },
+  {
+    "id": 359,
+    "slug": "breakfast",
+    "name": "Breakfast",
+    "description": "Breakfast recipes for Worth the Mess Kitchen, including practical morning bakes, make-ahead favorites, and cozy starts to the day.",
+    "parent": 98
+  },
+  {
+    "id": 102,
+    "slug": "breakfast-brunch",
+    "name": "Breakfast &amp; Brunch",
+    "description": "Comforting breakfast and brunch recipes for slow mornings, holidays, and everyday cooking.",
+    "parent": 98
+  },
+  {
+    "id": 101,
+    "slug": "cakes",
+    "name": "Cakes",
+    "description": "Layer cakes, snack cakes, sheet cakes, and small-batch cakes with reliable results.",
+    "parent": 98
+  },
+  {
+    "id": 106,
+    "slug": "christmas",
+    "name": "Christmas",
+    "description": "Christmas recipes, holiday baking, festive desserts, cookies, sides, and celebration menus.",
+    "parent": 22
+  },
+  {
+    "id": 563,
+    "slug": "cocktails",
+    "name": "Cocktails",
+    "description": "Cocktail recipes for entertaining, dinner parties, and small celebrations, with fresh ingredients, clear US measurements, and polished drinks that still feel doable at home.",
+    "parent": 98
+  },
+  {
+    "id": 100,
+    "slug": "desserts",
+    "name": "Desserts",
+    "description": "Cakes, cookies, bars, pies, ice cream, and sweet recipes worth making from scratch.",
+    "parent": 98
+  },
+  {
+    "id": 103,
+    "slug": "dinner",
+    "name": "Dinner",
+    "description": "Dinner recipes for practical weeknights, cozy meals, and Worth the Mess Kitchen everyday cooking. Browse sheet-pan dinners, skillet meals, comfort food, and 6:15 Dinner ideas built for real evenings.",
+    "parent": 98
+  },
+  {
+    "id": 836,
+    "slug": "dishoom-inspired",
+    "name": "Dishoom Inspired",
+    "description": "",
+    "parent": 0
+  },
+  {
+    "id": 1213,
+    "slug": "election-night",
+    "name": "Election Night",
+    "description": "",
+    "parent": 22
+  },
+  {
+    "id": 105,
+    "slug": "halloween",
+    "name": "Halloween",
+    "description": "Halloween recipes, spooky treats, fall party food, and seasonal October baking ideas.",
+    "parent": 22
+  },
+  {
+    "id": 22,
+    "slug": "holidays",
+    "name": "Holidays",
+    "description": "",
+    "parent": 0
+  },
+  {
+    "id": 895,
+    "slug": "pizza",
+    "name": "Pizza",
+    "description": "",
+    "parent": 103
+  },
+  {
+    "id": 98,
+    "slug": "recipes",
+    "name": "Recipes",
+    "description": "Browse all Worth the Mess Kitchen recipes.",
+    "parent": 0
+  },
+  {
+    "id": 104,
+    "slug": "sides",
+    "name": "Sides",
+    "description": "Side dishes, vegetables, potatoes, breads, and extras that make the meal feel complete.",
+    "parent": 98
+  },
+  {
+    "id": 99,
+    "slug": "small-batch-recipes",
+    "name": "Small Batch Recipes",
+    "description": "Recipes scaled for one or two people, smaller households, and everyday baking without leftovers taking over the kitchen.",
+    "parent": 98
+  },
+  {
+    "id": 1543,
+    "slug": "small-bites-entertaining",
+    "name": "Small Bites &amp; Entertaining",
+    "description": "Elegant appetizers, irresistible small bites, cocktail-party favorites and creative recipes for memorable gatherings.",
+    "parent": 0
+  },
+  {
+    "id": 1,
+    "slug": "uncategorized",
+    "name": "Uncategorized",
+    "description": "",
+    "parent": 0
+  }
+]

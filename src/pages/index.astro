@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro';import {articles,base,plain} from '../lib/content';const posts=articles();
+---
+<Base><section class="intro"><p class="eyebrow">REAL FOOD. REAL LIFE.</p><h1>Always worth<br/>the mess.</h1><p>Recipes made for real kitchens. A first look at our new home.</p><a class="button" href={base('/recipes/')}>Browse the recipes</a></section><section><p class="eyebrow">FROM OUR KITCHEN</p><h2>Something worth making.</h2><div class="grid">{posts.map(p=><a class="tile" href={base('/'+p.slug+'/')}>{p.images.hero&&<img src={base(p.images.hero)} alt={p.images.heroAlt||p.title}/>}<h3>{p.title}</h3><p>{plain(p.seo.description)}</p></a>)}</div></section></Base>

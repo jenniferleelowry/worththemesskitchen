@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1150,
+  "slug": "dutch-apple-pie-with-homemade-salted-caramel",
+  "title": "Dutch Apple Pie with Homemade Salted Caramel",
+  "date": "2026-11-26T15:18:12",
+  "modified": "2026-11-27T18:32:41",
+  "originalUrl": "https://worththemesskitchen.com/dutch-apple-pie-with-homemade-salted-caramel/",
+  "categories": [
+    98,
+    100
+  ],
+  "tags": [
+    1542
+  ],
+  "recipeIds": [
+    1148
+  ],
+  "images": {
+    "hero": "/images/wordpress/b4fee0003ced.png",
+    "heroAlt": "Homemade Dutch apple pie with golden streusel, a rustic butter crust and salted caramel drizzle"
+  },
+  "seo": {
+    "title": "Dutch Apple Pie with Homemade Salted Caramel - Worth the Mess Kitchen",
+    "description": "A flaky butter crust, tender cinnamon-spiced apples and a golden brown sugar crumble, served with optional homemade salted caramel sauce.",
+    "socialImage": "/images/wordpress/b4fee0003ced.png"
+  },
+  "discovery": {
+    "yumminess": null,
+    "effort": null,
+    "score": null,
+    "timeOverride": null,
+    "tags": [],
+    "migrationStatus": "needs WordPress custom-field export"
+  }
+}

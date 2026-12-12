@@ -1,0 +1,640 @@
+{
+  "name": "Extra-Crispy Potato and Pancetta Croquettes with Thyme",
+  "summary": "<p>These potato and pancetta croquettes are everything a good appetizer should be: crunchy on the outside, creamy on the inside and packed with savory flavor. We made these with ordinary breadcrumbs instead of panko, and the double coating turned out to be a keeper. They were absolutely delicious.</p>\n<p>Fresh thyme, salty pancetta and Parmesan make the filling especially flavorful, while lemon garlic aioli adds a bright contrast. Ordinary breadcrumbs are all you need. They are equally at home on a holiday appetizer platter or served alongside a simple green salad.</p>",
+  "type": "food",
+  "servings": "20",
+  "servings_unit": "croquettes (approximately 18–20 per batch)",
+  "prep_time": "25",
+  "cook_time": "25",
+  "total_time": "115",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 3,
+        "name": "Appetizer",
+        "slug": "appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 3,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 6,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 374,
+        "name": "Italian-Inspired",
+        "slug": "italian-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 374,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1334,
+        "name": "crispy potato croquettes",
+        "slug": "crispy-potato-croquettes",
+        "term_group": 0,
+        "term_taxonomy_id": 1334,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1337,
+        "name": "double breaded croquettes",
+        "slug": "double-breaded-croquettes",
+        "term_group": 0,
+        "term_taxonomy_id": 1337,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1336,
+        "name": "lemon garlic aioli",
+        "slug": "lemon-garlic-aioli",
+        "term_group": 0,
+        "term_taxonomy_id": 1336,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1333,
+        "name": "pancetta croquettes",
+        "slug": "pancetta-croquettes",
+        "term_group": 0,
+        "term_taxonomy_id": 1333,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 825,
+        "name": "parmesan",
+        "slug": "parmesan",
+        "term_group": 0,
+        "term_taxonomy_id": 825,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1332,
+        "name": "potato croquettes",
+        "slug": "potato-croquettes",
+        "term_group": 0,
+        "term_taxonomy_id": 1332,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1335,
+        "name": "thyme",
+        "slug": "thyme",
+        "term_group": 0,
+        "term_taxonomy_id": 1335,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "uid": 0,
+      "id": 838,
+      "amount": "",
+      "name": "Large pot",
+      "notes": ""
+    },
+    {
+      "uid": 1,
+      "id": 182,
+      "amount": "",
+      "name": "skillet",
+      "notes": ""
+    },
+    {
+      "uid": 2,
+      "id": 1315,
+      "amount": "",
+      "name": "potato masher",
+      "notes": ""
+    },
+    {
+      "uid": 3,
+      "id": 1316,
+      "amount": "",
+      "name": "three shallow bowls",
+      "notes": ""
+    },
+    {
+      "uid": 4,
+      "id": 691,
+      "amount": "",
+      "name": "Baking sheet",
+      "notes": ""
+    },
+    {
+      "uid": 5,
+      "id": 361,
+      "amount": "",
+      "name": "parchment paper",
+      "notes": ""
+    },
+    {
+      "uid": 6,
+      "id": 1317,
+      "amount": "",
+      "name": "heavy saucepan",
+      "notes": ""
+    },
+    {
+      "uid": 7,
+      "id": 1318,
+      "amount": "",
+      "name": "frying thermometer",
+      "notes": ""
+    },
+    {
+      "uid": 8,
+      "id": 1319,
+      "amount": "",
+      "name": "wire rack",
+      "notes": ""
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "1½ pounds Yukon Gold potatoes",
+          "notes": "peeled and cubed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1320
+        },
+        {
+          "uid": 2,
+          "amount": "4",
+          "unit": "ounces",
+          "name": "pancetta",
+          "notes": "finely diced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 1034
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "½ cup freshly grated Parmesan",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1321
+        },
+        {
+          "uid": 4,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "unsalted butter",
+          "notes": "or 1 tablespoon butter plus 1 tablespoon reserved pancetta fat",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 117
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "",
+          "name": "egg yolk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1285
+        },
+        {
+          "uid": 6,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "fresh thyme leaves",
+          "notes": "or ¾ teaspoon dried thyme",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 1031
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "",
+          "name": "small garlic clove",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 225
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "¼ teaspoon freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1322
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "⅛ teaspoon ground nutmeg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1323
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "Salt",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 54
+        }
+      ],
+      "name": "Potato filling",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "½ cup all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1324
+        },
+        {
+          "uid": 12,
+          "amount": "3",
+          "unit": "",
+          "name": "large eggs",
+          "notes": "beaten",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 947
+        },
+        {
+          "uid": 13,
+          "amount": "2",
+          "unit": "cups",
+          "name": "regular breadcrumbs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1325
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "Vegetable or avocado oil",
+          "notes": "for frying",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1326
+        }
+      ],
+      "name": "Extra-crispy double coating",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "½ cup mayonnaise",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1327
+        },
+        {
+          "uid": 16,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "fresh lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1048
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "½ teaspoon lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1328
+        },
+        {
+          "uid": 18,
+          "amount": "1",
+          "unit": "",
+          "name": "small garlic clove",
+          "notes": "finely grated",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 225
+        },
+        {
+          "uid": 19,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "Dijon mustard",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 964
+        },
+        {
+          "uid": 20,
+          "amount": "",
+          "unit": "",
+          "name": "Salt and pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1329
+        }
+      ],
+      "name": "Lemon garlic aioli",
+      "uid": 2
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 21,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly grated Parmesan",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1330
+        },
+        {
+          "uid": 22,
+          "amount": "",
+          "unit": "",
+          "name": "Fresh thyme leaves",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1031
+        },
+        {
+          "uid": 23,
+          "amount": "",
+          "unit": "",
+          "name": "Flaky sea salt",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1331
+        }
+      ],
+      "name": "Optional garnish",
+      "uid": 3
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p><strong>Cook the potatoes.</strong> Boil the potatoes in salted water for 15–20 minutes, until fork-tender. Drain thoroughly and return them to the warm pot for 1–2 minutes to evaporate excess moisture.</p>",
+          "image": 1098,
+          "ingredients": [],
+          "equipment": [],
+          "image_url": "/images/wordpress/b0e850f29045.jpeg"
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p><strong>Crisp the pancetta.</strong> Cook the pancetta in a skillet over medium heat for 5–7 minutes until crispy. Add the garlic and thyme during the final 30 seconds. Drain, reserving 1 tablespoon of the rendered fat if desired.</p><div class=\"wtm-process-photos\" style=\"display:flex;flex-wrap:wrap;gap:12px;margin:16px 0\"><figure style=\"margin:0;flex:1 1 180px;max-width:320px\"><img src=\"/images/wordpress/97a070dfd772.jpeg\" alt=\"Fresh thyme sprigs before stripping the leaves\" loading=\"lazy\" style=\"width:100%;height:auto\"/><figcaption style=\"font-size:0.85em\">Fresh thyme sprigs before stripping the leaves</figcaption></figure><figure style=\"margin:0;flex:1 1 180px;max-width:320px\"><img src=\"/images/wordpress/bdd7d5dce194.jpeg\" alt=\"Minced garlic and thyme prepared for the pancetta\" loading=\"lazy\" style=\"width:100%;height:auto\"/><figcaption style=\"font-size:0.85em\">Minced garlic and thyme prepared for the pancetta</figcaption></figure><figure style=\"margin:0;flex:1 1 180px;max-width:320px\"><img src=\"/images/wordpress/1efe5e5069d2.jpeg\" alt=\"Diced pancetta in the skillet before crisping\" loading=\"lazy\" style=\"width:100%;height:auto\"/><figcaption style=\"font-size:0.85em\">Diced pancetta in the skillet before crisping</figcaption></figure></div>",
+          "image": 1102,
+          "ingredients": [],
+          "equipment": [],
+          "image_url": "/images/wordpress/7cdc1df3ee82.jpeg"
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p><strong>Make the filling.</strong> Mash the potatoes until smooth. Add 2 tablespoons butter, or 1 tablespoon butter and 1 tablespoon reserved pancetta fat. Stir in the Parmesan, pancetta, garlic, thyme, black pepper and nutmeg. Taste and adjust the salt. Allow to cool slightly, then stir in the egg yolk.</p><div class=\"wtm-process-photos\" style=\"display:flex;flex-wrap:wrap;gap:12px;margin:16px 0\"><figure style=\"margin:0;flex:1 1 180px;max-width:320px\"><img src=\"/images/wordpress/418fde392717.jpeg\" alt=\"Butter added to the cooked potatoes before mashing\" loading=\"lazy\" style=\"width:100%;height:auto\"/><figcaption style=\"font-size:0.85em\">Butter added to the cooked potatoes before mashing</figcaption></figure><figure style=\"margin:0;flex:1 1 180px;max-width:320px\"><img src=\"/images/wordpress/0ba4b2813edc.jpeg\" alt=\"Pancetta and herbs added to mashed potatoes\" loading=\"lazy\" style=\"width:100%;height:auto\"/><figcaption style=\"font-size:0.85em\">Pancetta and herbs added to mashed potatoes</figcaption></figure></div>",
+          "image": 1105,
+          "ingredients": [],
+          "equipment": [],
+          "image_url": "/images/wordpress/06e095ecff58.jpeg"
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p><strong>Shape and chill.</strong> Shape approximately 2 tablespoons of filling into each small cylinder or oval ball. Place on a parchment-lined baking sheet and refrigerate for 45 minutes.</p><div class=\"wtm-process-photos\" style=\"display:flex;flex-wrap:wrap;gap:12px;margin:16px 0\"><figure style=\"margin:0;flex:1 1 180px;max-width:320px\"><img src=\"/images/wordpress/7153e81bc974.jpeg\" alt=\"Portions of croquette filling on parchment before chilling\" loading=\"lazy\" style=\"width:100%;height:auto\"/><figcaption style=\"font-size:0.85em\">Portions of croquette filling on parchment before chilling</figcaption></figure><figure style=\"margin:0;flex:1 1 180px;max-width:320px\"><img src=\"/images/wordpress/3282400332f2.jpeg\" alt=\"Close-up of shaped potato and pancetta croquettes\" loading=\"lazy\" style=\"width:100%;height:auto\"/><figcaption style=\"font-size:0.85em\">Close-up of shaped potato and pancetta croquettes</figcaption></figure><figure style=\"margin:0;flex:1 1 180px;max-width:320px\"><img src=\"/images/wordpress/68ff0fd11589.jpeg\" alt=\"Oval croquettes arranged on parchment\" loading=\"lazy\" style=\"width:100%;height:auto\"/><figcaption style=\"font-size:0.85em\">Oval croquettes arranged on parchment</figcaption></figure></div>",
+          "image": 1109,
+          "ingredients": [],
+          "equipment": [],
+          "image_url": "/images/wordpress/3cf01a2f8368.jpeg"
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p><strong>Double-bread the croquettes.</strong> Place the flour, beaten eggs and breadcrumbs in three separate shallow bowls. Roll each croquette in flour, shake off the excess, dip in egg and coat in breadcrumbs. Dip in egg again and coat in breadcrumbs a second time. Gently press the final coating into place.</p>",
+          "image": 1110,
+          "ingredients": [],
+          "equipment": [],
+          "image_url": "/images/wordpress/223cd243a617.jpeg"
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p><strong>Chill again.</strong> Refrigerate the breaded croquettes for 15–20 minutes to help the coating adhere.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p><strong>Fry until crispy.</strong> Heat 1½–2 inches of oil in a heavy saucepan to 350°F. Fry in small batches for 3–4 minutes, turning as needed, until deeply golden and the center reaches 160°F. Transfer to a wire rack and allow the oil to return to temperature between batches.</p>",
+          "image": 1111,
+          "ingredients": [],
+          "equipment": [],
+          "image_url": "/images/wordpress/41d02fc64ed8.jpeg"
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p><strong>Make the aioli.</strong> Mix the mayonnaise, lemon juice, lemon zest, garlic, Dijon mustard, salt and pepper. Refrigerate until serving.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p><strong>Serve.</strong> Garnish with Parmesan, fresh thyme and a little flaky sea salt, if desired. Serve warm with the lemon garlic aioli.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Avoid adding milk or cream to the potatoes. A dry, firm filling is easier to shape and less likely to break apart during frying. Plain regular breadcrumbs work beautifully. If using seasoned breadcrumbs, adjust the added salt to account for the pancetta and Parmesan. Drain on a wire rack rather than paper towels to preserve the crisp coating. Keep finished batches warm on a wire rack in a 200°F oven while frying the remaining croquettes. The total time includes 65 minutes of chilling. Nutrition is an estimate, including aioli and an allowance for absorbed frying oil; actual values vary by portion size and preparation.</p>\n",
+  "nutrition": {
+    "calories": 135
+  },
+  "image_url": "/images/wordpress/cf676aebfd73.png",
+  "wordpressId": 1019,
+  "schemaVersion": 1
+}

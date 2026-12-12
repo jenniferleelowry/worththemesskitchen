@@ -1,0 +1,8 @@
+---
+import '../styles/site.css';
+import {base} from '../lib/content';
+const {title='Worth the Mess Kitchen',description='Real food. Real life. Worth the mess.'}=Astro.props;
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="robots" content="noindex,nofollow"/><title>{title}</title><meta name="description" content={description}/></head><body>
+<a class="skip" href="#main">Skip to content</a><header><a class="brand" href={base('/')}>WORTH THE MESS <span>Kitchen</span></a><nav aria-label="Main"><a href={base('/recipes/')}>Recipes</a><a href="https://worththemesskitchen.com/">Current website</a></nav></header>
+<aside class="preview">Migration preview · Representative recipes only · Original website remains live</aside><main id="main"><slot/></main><footer>Good food. Messy kitchens. Happier people. <span>Worth the Mess Kitchen</span></footer></body></html>

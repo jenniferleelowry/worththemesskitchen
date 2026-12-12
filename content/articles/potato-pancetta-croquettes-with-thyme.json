@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1021,
+  "slug": "potato-pancetta-croquettes-with-thyme",
+  "title": "Extra-Crispy Potato and Pancetta Croquettes with Thyme",
+  "date": "2026-11-25T23:33:22",
+  "modified": "2026-11-27T16:21:14",
+  "originalUrl": "https://worththemesskitchen.com/potato-pancetta-croquettes-with-thyme/",
+  "categories": [
+    98,
+    100,
+    104,
+    1543
+  ],
+  "tags": [
+    1082,
+    1342,
+    1085,
+    1340,
+    834,
+    1338,
+    1339,
+    1341
+  ],
+  "recipeIds": [
+    1019
+  ],
+  "images": {
+    "hero": "/images/wordpress/d075b956af66.png",
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "Extra-Crispy Potato and Pancetta Croquettes with Thyme - Worth the Mess Kitchen",
+    "description": "These potato and pancetta croquettes are everything a good appetizer should be: crunchy on the outside, creamy on the inside and packed with savory flavor.",
+    "socialImage": "/images/wordpress/d075b956af66.png"
+  },
+  "discovery": {
+    "yumminess": null,
+    "effort": null,
+    "score": null,
+    "timeOverride": null,
+    "tags": [],
+    "migrationStatus": "needs WordPress custom-field export"
+  }
+}

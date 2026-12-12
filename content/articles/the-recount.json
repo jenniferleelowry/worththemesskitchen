@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 955,
+  "slug": "the-recount",
+  "title": "The Recount",
+  "date": "2026-10-25T20:28:39",
+  "modified": "2026-10-25T21:19:10",
+  "originalUrl": "https://worththemesskitchen.com/the-recount/",
+  "categories": [
+    563,
+    98
+  ],
+  "tags": [
+    1251,
+    1207,
+    1229,
+    1208,
+    1148,
+    1253,
+    1254,
+    1252
+  ],
+  "recipeIds": [
+    953
+  ],
+  "images": {
+    "hero": "/images/wordpress/004cb11f40c5.png",
+    "heroAlt": "The Recount recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "The Recount - Worth the Mess Kitchen",
+    "description": "When the numbers keep changing and everyone on television keeps insisting it is “too early to call,” The Recount gives you something more reliable to measure.",
+    "socialImage": "/images/wordpress/004cb11f40c5.png"
+  },
+  "discovery": {
+    "yumminess": null,
+    "effort": null,
+    "score": null,
+    "timeOverride": null,
+    "tags": [],
+    "migrationStatus": "needs WordPress custom-field export"
+  }
+}
