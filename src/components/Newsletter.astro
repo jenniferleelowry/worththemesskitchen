@@ -12,6 +12,6 @@ const endpoint=import.meta.env.PUBLIC_NEWSLETTER_ENDPOINT||read('content/newslet
 <label class="newsletter-consent"><input name="consent" type="checkbox" required/> <span>Yes, send me Worth the Mess Kitchen recipe updates. I can ask to be removed anytime.</span></label>
 <button type="submit" class="button">Join the list</button><p id="newsletter-message" role="status" aria-live="polite"></p>
 {!endpoint&&<p class="newsletter-setup">Signup is being connected. Please check back soon.</p>}
-</form><p class="newsletter-fineprint">No spam. Your name and email are stored privately using Google Sheets for Worth the Mess Kitchen updates.</p>
+</form><p class="newsletter-fineprint">No spam. We will never sell your information.</p>
 </dialog>
 <script src="../scripts/newsletter.ts"></script>
