@@ -1,0 +1,13 @@
+import vm from 'node:vm';import fs from 'node:fs';import assert from 'node:assert/strict';
+const headers=['Signed up at','First name','Email','Source page','Consent','Status','Request ID'];const rows=[headers];let fail=false;
+const sheet={getLastRow:()=>rows.length,appendRow:row=>{if(fail)throw Error('offline');rows.push(row);},getRange:(row,col,n=1,w=1)=>({getValues:()=>rows.slice(row-1,row-1+n).map(r=>r.slice(col-1,col-1+w)),getValue:()=>rows[row-1]?.[col-1],setValues:values=>{values.forEach((v,i)=>rows[row-1+i]=v);},createTextFinder:email=>({matchEntireCell(){return this;},matchCase(){return this;},findNext(){const index=rows.findIndex((r,i)=>i>0&&r[2].toLowerCase()===email);return index<0?null:{getRow:()=>index+1};}})})};
+const context=vm.createContext({console:{error(){}},PropertiesService:{getScriptProperties:()=>({getProperty:()=> 'test-sheet'})},LockService:{getScriptLock:()=>({waitLock(){},hasLock:()=>true,releaseLock(){}})},SpreadsheetApp:{openById:()=>({getSheetByName:()=>sheet}),flush(){}},HtmlService:{createHtmlOutput:html=>({html,setXFrameOptionsMode(){return this;}}),XFrameOptionsMode:{ALLOWALL:1}}});
+vm.runInContext(fs.readFileSync('integrations/google-apps-script/Code.gs','utf8'),context);
+const send=overrides=>context.doPost({parameter:{firstName:'Tester',email:'signup-test@example.com',origin:'http://127.0.0.1:4321',requestId:'00000000-0000-4000-8000-000000000001',consent:'true',source:'/recipes/',...overrides}}).html;
+assert.ok(send({}).includes('"ok":true'));assert.equal(rows.length,2);
+assert.ok(send({email:'SIGNUP-TEST@example.com'}).includes('"ok":true'));assert.equal(rows.length,2,'Duplicate must not append');
+assert.ok(send({email:'bad'}).includes('"ok":false'));assert.ok(send({consent:'false'}).includes('"ok":false'));assert.ok(send({website:'spam'}).includes('"ok":false'));assert.equal(send({origin:'https://untrusted.example'}),'Invalid signup request.');
+fail=true;assert.ok(send({email:'other@example.com'}).includes('"ok":false'),'Storage error must not report success');fail=false;
+rows[1][5]='Unsubscribed';assert.ok(send({firstName:'=IMPORTXML("bad")'}).includes('"ok":true'));assert.equal(rows[1][5],'Subscribed');assert.ok(rows[1][1].startsWith("'="));
+assert.ok(send({}).includes('</script>'),'Acknowledgment must be executable HTML');
+console.log('Newsletter receiver checks passed: save, deduplication, invalid email, consent, honeypot, origin, storage failure, consented reactivation, formula protection, and response HTML.');
