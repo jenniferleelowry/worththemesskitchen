@@ -1,0 +1,1 @@
+import {base} from '../lib/content';export function GET({site}){return new Response(import.meta.env.PUBLIC_INDEX_SITE==='true'?`User-agent: *\nAllow: /\nSitemap: ${new URL(base('/sitemap.xml'),site)}\n`:'User-agent: *\nDisallow: /\n');}

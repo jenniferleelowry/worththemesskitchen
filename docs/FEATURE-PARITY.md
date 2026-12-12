@@ -36,10 +36,10 @@ Reviewed December 12, 2026 against the public homepage and recipe index, live pa
 ## Remaining gaps
 
 - Private submission backend, signup popup form/storage/export, new comments/ratings and contact forms are not migrated. Current signup remains available through the visible live-site link.
-- WordPress Recent Comments sidebar, exact sidebar layout, previous-post navigation and ad placements are not yet reproduced. Related recipes are now available.
-- Production SEO/schema/sitemap, complete historical attachment URL/redirect handling, dashboard publishing and production deployment remain separate launch work.
+- Sidebars, previous/next post navigation and related carousel are implemented. Advertising is intentionally not integrated.
+- SEO/schema/sitemap and imported upload-path compatibility are implemented. Unknown historical URLs, dashboard publishing and production deployment remain launch work.
 - One source card, WordPress recipe 170 (Structural Gingerbread for Building), has empty ingredients and instructions. Its article is preserved; missing recipe data is not invented.
-- All imported content requires editorial reconciliation, including legacy notes and source-only shortcodes. This build does not mean every recipe is approved for production.
+- All imported content requires editorial reconciliation, including legacy notes and source-only shortcodes. This build does not mean every recipe is approved for production. See READER-EXPERIENCE-AUDIT.md for the implementation follow-up.
 - Preview remains noindex and no DNS or live-site changes were made.
 
 ### Recipe index sidebar (December 12)

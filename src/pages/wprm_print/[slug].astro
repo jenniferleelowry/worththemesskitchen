@@ -1,0 +1,4 @@
+---
+import {articles,base} from '../../lib/content';export function getStaticPaths(){return articles().map(post=>({params:{slug:post.slug},props:{post}}));}const {post}=Astro.props;const target=base(`/print/${post.slug}/`);
+---
+<html lang="en"><head><meta charset="utf-8"/><meta name="robots" content="noindex,follow"/><meta http-equiv="refresh" content={`0;url=${target}`}/><title>Print recipe</title></head><body><a href={target}>Continue to the printable recipe</a></body></html>

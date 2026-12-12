@@ -1,0 +1,5 @@
+---
+import Archive from '../../components/Archive.astro';import {tags,articles} from '../../lib/content';
+export function getStaticPaths(){return tags().flatMap(tag=>{const posts=articles().filter(p=>p.tags.includes(tag.id)).sort((a,b)=>b.date.localeCompare(a.date));return Array.from({length:Math.max(1,Math.ceil(posts.length/10))},(_,i)=>({params:{path:tag.slug+(i?`/page/${i+1}`:'')},props:{tag,posts,page:i+1}}));});}const {tag,posts,page}=Astro.props;
+---
+<Archive title={tag.name} description={tag.description} posts={posts} page={page} path={`/tag/${tag.slug}/`}/>

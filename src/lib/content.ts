@@ -1,3 +1,4 @@
+import {decodeHTML} from 'entities';
 import fs from 'node:fs';
 import path from 'node:path';
 import sanitizeHtml from 'sanitize-html';
@@ -5,7 +6,7 @@ export const root=process.cwd();
 export const read=(file:string)=>JSON.parse(fs.readFileSync(path.join(root,file),'utf8'));
 export const articles=()=>fs.readdirSync('content/articles').filter(f=>f.endsWith('.json')).map(f=>read('content/articles/'+f));
 export const base=(p:string)=>`${import.meta.env.BASE_URL.replace(/\/$/,'')}/${p.replace(/^\//,'')}`;
-export const clean=(text:string='')=>sanitizeHtml(text,{allowedTags:sanitizeHtml.defaults.allowedTags.concat(['img','figure','figcaption','details','summary']),allowedAttributes:{...sanitizeHtml.defaults.allowedAttributes,img:['src','alt','width','height','loading'],a:['href','title','rel'], '*':['id']},transformTags:{a:(tag,attrs)=>{let href=attrs.href||'';if(href.startsWith('https://worththemesskitchen.com/')){const u=new URL(href);if(u.pathname.startsWith('/wp-admin'))return {tagName:'span',attribs:{}};href=base(u.pathname)+u.search+u.hash;}return {tagName:tag,attribs:{...attrs,href}};},img:(tag,attrs)=>({tagName:tag,attribs:{...attrs,src:attrs.src?.startsWith('/images/')?base(attrs.src):attrs.src,loading:'lazy'}})}});
+export const clean=(text:string='')=>sanitizeHtml(text,{allowedTags:sanitizeHtml.defaults.allowedTags.concat(['img','figure','figcaption','details','summary']),allowedAttributes:{...sanitizeHtml.defaults.allowedAttributes,img:['src','alt','width','height','loading'],a:['href','title','rel'], '*':['id','class']},transformTags:{a:(tag,attrs)=>{let href=attrs.href||'';if(href.startsWith('/')&&!href.startsWith('//')&&!href.startsWith(import.meta.env.BASE_URL))href=base(href);if(href.startsWith('https://worththemesskitchen.com/')){const u=new URL(href);if(u.pathname.startsWith('/wp-admin'))return {tagName:'span',attribs:{}};href=base(u.pathname)+u.search+u.hash;}return {tagName:tag,attribs:{...attrs,href}};},img:(tag,attrs)=>({tagName:tag,attribs:{...attrs,src:attrs.src?.startsWith('/images/')?base(attrs.src):attrs.src,loading:'lazy'}})}});
 export const plain=(text:string='')=>sanitizeHtml(text,{allowedTags:[],allowedAttributes:{}});
 export const story=(slug:string)=>clean(fs.readFileSync(`content/articles/${slug}.html`,'utf8'));
 export const categories=()=>read('content/taxonomies/categories.json');
@@ -13,4 +14,11 @@ export const tags=()=>read('content/taxonomies/tags.json');
 export const categoryPath=(id:number):string=>{const cats=categories();const c=cats.find(c=>c.id===id);return c?'/category/'+(c.parent?categoryPath(c.parent).replace(/^\/category\//,''): '')+c.slug+'/':'';};
 export const categoryIds=(id:number):number[]=>[id,...categories().filter(c=>c.parent===id).flatMap(c=>categoryIds(c.id))];
 export const byCategory=(slug:string)=>{const c=categories().find(c=>c.slug===slug);return c?articles().filter(p=>p.categories.some(id=>categoryIds(c.id).includes(id))):[];};
-export const imageByAlt=(phrase:string)=>read('content/site-images.json').find(i=>i.alt.toLowerCase().includes(phrase.toLowerCase()));
+export const imageByAlt=(phrase:string)=>{const images=read('content/site-images.json');for(const file of fs.readdirSync('content/pages')){const source=read('content/pages/'+file).sourceHtml||'';for(const match of source.matchAll(/<img\b[^>]*>/g)){const src=match[0].match(/src="([^"]+)"/)?.[1];const alt=match[0].match(/alt="([^"]*)"/)?.[1]||'';if(src)images.push({src,alt:decodeHTML(alt)});}}return images.find(i=>i.alt.toLowerCase().includes(phrase.toLowerCase()));};
+
+export const text=(value:string='')=>decodeHTML(plain(value)).replace(/\*\*/g,'').replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'$1');
+export const duration=(value:unknown)=>{const minutes=Number(value);return [minutes>=60?`${Math.floor(minutes/60)} ${minutes>=120?'hours':'hour'}`:'',minutes%60?`${minutes%60} ${minutes%60===1?'minute':'minutes'}`:''].filter(Boolean).join(' ')||'0 minutes';};
+export const prose=(value:string='')=>clean(value.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2">$1</a>'));
+export const articleParts=(slug:string)=>{const raw=fs.readFileSync(`content/articles/${slug}.html`,'utf8');const reference=raw.indexOf('<details');return {before:prose(reference<0?raw:raw.slice(0,reference)),after:reference<0?'':prose(raw.slice(reference))};};
+export const excerpt=(post:any)=>{const raw=fs.readFileSync(`content/articles/${post.slug}.html`,'utf8');const first=raw.match(/<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/i)?.[1];const recipe=post.recipeIds[0]?read(`content/recipes/${post.recipeIds[0]}.json`):null;return text(post.excerpt||first||recipe?.summary||post.seo.description).slice(0,240);};
+export const searchText=(post:any)=>text(fs.readFileSync(`content/articles/${post.slug}.html`,'utf8')+' '+post.recipeIds.map((id:number)=>JSON.stringify(read(`content/recipes/${id}.json`))).join(' ')).toLowerCase();

@@ -1,0 +1,5 @@
+---
+import RecipeArticle from '../../components/RecipeArticle.astro';import {articles} from '../../lib/content';
+export function getStaticPaths(){return articles().map(post=>({params:{slug:post.slug},props:{post}}));}const {post}=Astro.props;
+---
+<RecipeArticle post={post} printView/>

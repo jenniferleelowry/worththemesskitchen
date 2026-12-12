@@ -76,3 +76,22 @@ Production Small Batch: /Users/jenniferleelowry/Downloads/wtm-audit-live-small-b
 New Small Batch: /Users/jenniferleelowry/Downloads/wtm-audit-new-small-batch.png
 
 The side-by-side difference is substantial: production begins with a large muffin photo and right sidebar; the new page begins with an oversized text heading and has no sidebar.
+
+## Implementation follow-up — December 12, 2026
+
+Implemented after approval of this audit:
+
+- Restored complete imported collection content and local artwork for Small Batch, Dinner, Cocktails and Small Bites. Hubs now share recent-post/comment sidebars and ingredient/body-aware search.
+- Kept category-accurate collections rather than copying the live Small Batch query's unrelated recent posts. Search results include all matching category members.
+- Restored recipe-index category descriptions, illustrated seasonal folders and six latest recipes; retained a separate searchable complete library.
+- Added chronological previous/next recipe navigation, post tags, Equipment navigation, original section anchors, readable durations, calories, post-recipe reference details and a six-item related carousel with arrow and numbered controls.
+- Added dedicated print pages and compatibility routes at `/wprm_print/<slug>/`. Print CSS suppresses website chrome; desktop print-page rendering was checked, but physical printer output is not certified.
+- Replaced visible SEO-description excerpts with imported public WordPress excerpts. Imported public bylines and dates for archives/related cards; email-style display names remain anonymized as Jennifer. Added safe entity decoding and formatting for legacy bold/link markdown.
+- Added archive metadata, date sorting and 10-entry pagination with original category/tag page paths.
+- Restored compact contextual headers on hubs/articles while keeping navigation available via Menu. Refined homepage discovery geometry/arrows and lower-section headings. This is a shared-layout correction, not a claim of pixel identity on every screen.
+- Added canonical/social metadata, recipe JSON-LD, sitemap and robots output. Preview stays noindex by default. Set `PUBLIC_INDEX_SITE=true` only for an approved production build, with the correct `SITE_URL` and `BASE_PATH`.
+- Preserve imported historical upload file paths in build output, without duplicate source assets in Git; added legacy `?p=<published-id>` and `?s=<search>` navigation. Unknown historic slugs, attachment metadata pages and server-side redirect rules still require the eventual host/domain decision.
+- Added `scripts/import-public-comments.py` for repeatable approved-comment refreshes while WordPress remains the source. This is manual refresh, not live synchronization.
+- User explicitly chose to select a submission backend later. Newsletter and comment/rating links therefore continue to the existing WordPress site. No inactive local submission forms are presented.
+
+Validation: default static build, generated links/media checks and `npm run check:parity`; browser checks for restored hub/recipe views, ingredient search (`raisins` => one Small Batch result), empty search, mobile menu/width, Equipment anchor, print page and related-carousel scrolling. Ads and analytics are intentionally not added. DNS/production WordPress unchanged.

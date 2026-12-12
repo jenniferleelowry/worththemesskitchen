@@ -17,3 +17,9 @@ WordPress currently separates posts from WP Recipe Maker custom post records. Th
 HTML is a transitional format because it preserves existing stories and photos more faithfully than automatic Markdown conversion. New authoring may use Markdown once the dashboard and format have been agreed. Astro renders static output only; no WordPress request occurs during a build or reader visit. Imported image bytes are in the repo.
 
 Submission endpoints and private storage are outside GitHub Pages. Their implementation is undecided and no Cloudflare dependency is required. Store no subscriber data in this repository.
+
+### Reader parity and publication controls
+
+Collection HTML/artwork is preserved in `content/pages/` and rendered through `Collection.astro`. Shared RecipeArticle renders article and print variants from the same recipe records. Archives paginate ten entries per page. Search is static, scoped to the displayed collection and includes ingredients/instructions. No backend is needed for those functions.
+
+`PUBLIC_INDEX_SITE=true` enables indexable metadata; it is **off by default**. Set `SITE_URL` and `BASE_PATH` for the destination before launch. Submissions continue on WordPress until a backend is selected. Approved comment refresh: `python3 scripts/import-public-comments.py`. After content/build changes, run `npm run build` followed by `npm run check:parity`. Build output preserves original upload paths; it does not include private dashboard code or subscriber data.

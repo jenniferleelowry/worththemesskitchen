@@ -1,7 +1,7 @@
 ---
-import Base from '../layouts/Base.astro';import RecipeGrid from './RecipeGrid.astro';import {read,byCategory,clean,base,imageByAlt} from '../lib/content';
+import Base from '../layouts/Base.astro';import RecipeGrid from './RecipeGrid.astro';import RecipeSidebar from './RecipeSidebar.astro';import RecipeSearch from './RecipeSearch.astro';import {read,byCategory,clean} from '../lib/content';
 const {slug}=Astro.props;const page=read(`content/pages/${slug}.json`);const mapping={'dinner-recipes':'dinner','small-batch-recipes':'small-batch-recipes','cocktails':'cocktails','small-bites-big-impressions':'small-bites-entertaining'};const posts=byCategory(mapping[slug]).sort((a,b)=>b.date.localeCompare(a.date));
-const intro=page.sourceHtml.split('</h1>')[1]?.split(/<h2|<!-- wp:query/)[0]||'';const paragraphs=[...intro.matchAll(/<p(?:\s[^>]*)?>[\s\S]*?<\/p>/g)].map(m=>m[0]).filter(s=>!s.includes('eyebrow'));
-const hero=slug==='small-bites-big-impressions'?imageByAlt('cranberry'):null;
+let source=page.sourceHtml;source=source.split('<!-- wp:query')[0].replace(/<h2[^>]*>Latest[^<]*<\/h2>/g,'').replace(/<!--[^]*?-->/g,'');
+const title=slug==='small-bites-big-impressions'?'Explore the collection':`Latest ${slug==='dinner-recipes'?'Dinner':slug==='cocktails'?'Cocktail':'Small-Batch'} Recipes`;
 ---
-<Base title={`${page.title} | Worth the Mess Kitchen`}><section class:list={['page-intro',{'collection-intro':hero}]}>{hero&&<img src={base(hero.src)} alt={hero.alt}/>}<div><p class="eyebrow">{hero?'THE ART OF ENTERTAINING':'RECIPES WORTH THE MESS'}</p><h1>{page.title}</h1>{paragraphs.length?<div set:html={clean(paragraphs.join(''))}/>:<p>Discover recipes worth making from scratch.</p>}</div></section><section><h2>Explore the collection</h2><RecipeGrid posts={posts}/>{!posts.length&&<p>More recipes are coming soon.</p>}</section></Base>
+<Base title={`${page.title} | Worth the Mess Kitchen`} bodyClass="hub-page"><div class="recipe-index-layout"><div class="hub-content"><div class="hub-source" set:html={clean(source)}/><section data-search-scope><h2>{title}</h2><RecipeSearch label={`Search ${page.title.toLowerCase()}`}/><RecipeGrid posts={posts}/></section></div><RecipeSidebar/></div></Base>

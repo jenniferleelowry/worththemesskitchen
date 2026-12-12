@@ -1,5 +1,5 @@
 ---
-import Base from '../../layouts/Base.astro';import RecipeGrid from '../../components/RecipeGrid.astro';import {categories,categoryPath,categoryIds,articles,plain} from '../../lib/content';
-export function getStaticPaths(){return categories().map(c=>({params:{path:categoryPath(c.id).replace(/^\/category\//,'').replace(/\/$/,'')},props:{category:c}}));}const {category}=Astro.props;const ids=categoryIds(category.id);const posts=articles().filter(p=>p.categories.some(id=>ids.includes(id))).sort((a,b)=>b.date.localeCompare(a.date));
+import Archive from '../../components/Archive.astro';import {categories,categoryPath,categoryIds,articles} from '../../lib/content';
+export function getStaticPaths(){return categories().flatMap(category=>{const ids=categoryIds(category.id);const posts=articles().filter(p=>p.categories.some(id=>ids.includes(id))).sort((a,b)=>b.date.localeCompare(a.date));return Array.from({length:Math.max(1,Math.ceil(posts.length/10))},(_,i)=>({params:{path:categoryPath(category.id).replace(/^\/category\//,'').replace(/\/$/,'')+(i?`/page/${i+1}`:'')},props:{category,posts,page:i+1}}));});}const {category,posts,page}=Astro.props;
 ---
-<Base title={`${plain(category.name)} | Worth the Mess Kitchen`}><section class="page-intro"><p class="eyebrow">BROWSE THE KITCHEN</p><h1 set:html={category.name}/><p set:html={category.description}/></section><RecipeGrid posts={posts}/>{!posts.length&&<p>More recipes are coming to this collection.</p>}</Base>
+<Archive title={category.name} description={category.description} posts={posts} page={page} path={categoryPath(category.id)}/>

@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const html=p=>fs.readFileSync(`dist/${p}/index.html`,'utf8');
+for(const [path,phrases] of Object.entries({'small-batch-recipes':['What Counts as Small Batch?','Recipes to Build First','Small-Batch Recipe Categories','Recipe index sidebar'],'dinner-recipes':['Dinner Ideas to Start With','Browse 6:15 Dinner','data-recipe-search'],'cocktails':['Cocktails to Build First','All Cocktail Recipes','data-recipe-search']}))for(const phrase of phrases)assert.ok(html(path).includes(phrase),`${path}: missing ${phrase}`);
+const pie=html('dutch-apple-pie-with-homemade-salted-caramel');
+assert.ok(pie.includes('5 hours 55 minutes'));
+assert.ok(pie.includes('510 kcal'));
+assert.ok(pie.includes('id="recipe-1148-equipment"'));
+assert.ok(pie.indexOf('Recipe reference details')>pie.indexOf('id="recipe-1148-notes"'),'Reference details must follow recipe');
+assert.ok(pie.includes('post-navigation')&&pie.includes('data-slide="5"'));
+const schema=JSON.parse(pie.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+assert.equal(schema[0]['@type'],'Recipe');assert.equal(schema[0].totalTime,'PT355M');assert.ok(schema[0].recipeIngredient.length>10);
+assert.ok(html('print/dutch-apple-pie-with-homemade-salted-caramel').includes('print-page'));
+assert.ok(html('category/recipes/desserts/page/2').includes('Previous Page'));
+assert.ok(fs.readFileSync('dist/robots.txt','utf8').includes('Disallow: /'),'Preview must stay blocked from indexing');
+assert.ok(!fs.readFileSync('content/comments.json','utf8').includes('@'),'Public comment display must not expose email-style names');
+console.log('Reader parity checks passed: complete hubs, recipe anchors/durations/nutrition, post-recipe ordering, related controls, schema, print routes, pagination and preview privacy.');

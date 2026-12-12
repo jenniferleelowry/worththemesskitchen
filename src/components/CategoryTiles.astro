@@ -1,5 +1,7 @@
 ---
 import {base,imageByAlt,byCategory,categories,categoryPath} from '../lib/content';
+const {descriptions=false}=Astro.props;
+const descriptionsByTitle={"Small Batch":"Recipes scaled for one or two people and smaller households.",Dinner:"Practical weeknight dinners and cozy meals for real evenings.",Desserts:"Cakes, cookies, pies and sweet recipes for holidays and regular Tuesdays.",Cocktails:"Fresh drinks with approachable home-bar measurements.",Sides:"Potatoes, vegetables, breads and sides that complete the meal."};
 const tiles=[['Small Batch','/small-batch-recipes/','small-batch lemon'],['Dinner','/dinner-recipes/','Korean ground'],['Desserts',categoryPath(categories().find(c=>c.slug==='desserts')?.id),'hummingbird'],['Cocktails','/cocktails/','Gin lime'],['Sides',categoryPath(categories().find(c=>c.slug==='sides')?.id),'Crispy roasted']];
 ---
-<div class="category-tiles">{tiles.map(([title,url,alt])=>{const im=imageByAlt(alt);return <a href={base(url||'/recipes/')}>{im&&<img src={base(im.src)} alt={im.alt} loading="lazy"/>}<span>{title}</span></a>})}</div>
+<div class="category-tiles">{tiles.map(([title,url,alt])=>{const im=imageByAlt(alt);return <a href={base(url||'/recipes/')}>{im&&<img src={base(im.src)} alt={im.alt} loading="lazy"/>}<span>{title}</span>{descriptions&&<p>{descriptionsByTitle[title]}</p>}</a>})}</div>
