@@ -34,7 +34,7 @@ if(dialog){
  for(const [name,value] of Object.entries(values)){const input=document.createElement('input');input.name=name;input.value=value;transport.append(input);}document.body.append(transport);
  let timeout:ReturnType<typeof setTimeout>;
  const cleanup=()=>{clearTimeout(timeout);window.removeEventListener('message',receive);transport.remove();frame.remove();pending=false;submit.disabled=false;};
- const receive=(event:MessageEvent)=>{let trusted=false;try{const host=new URL(event.origin).hostname;trusted=event.origin.startsWith('https://')&&(host==='script.google.com'||host==='script.googleusercontent.com'||host.endsWith('.script.googleusercontent.com'));}catch{}
+ const receive=(event:MessageEvent)=>{let trusted=false;try{const host=new URL(event.origin).hostname;trusted=event.origin.startsWith('https://')&&(host==='script.google.com'||host==='script.googleusercontent.com'||host.endsWith('.script.googleusercontent.com')||host.endsWith('-script.googleusercontent.com'));}catch{}
  if(!trusted||event.data?.type!=='wtm-newsletter'||event.data?.requestId!==requestId)return;
  if(event.data.ok===true){write(subscribed,'true');status.textContent='You’re on the list. Welcome to Worth the Mess Kitchen!';form.reset();}else{status.textContent='We couldn’t save your signup. Please try again.';}cleanup();};
  window.addEventListener('message',receive);timeout=setTimeout(()=>{status.textContent='We couldn’t confirm your signup. Please try again; duplicate signups won’t be added.';cleanup();},30000);

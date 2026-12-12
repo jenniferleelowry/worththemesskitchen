@@ -22,6 +22,6 @@ The receiver validates email, consent, permitted page origin, length limits and 
 
 ## Status
 
-Popup, receiver source, private Sheet and receiver tests are prepared. Live activation requires the Apps Script authorization/deployment and endpoint configuration. Until an endpoint is configured, Subscribe opens a truthful setup message and automatic prompting is disabled. This stores signups; it does not send bulk newsletters or provide automated unsubscribe emails. List removal is currently manual.
+Activated December 12, 2026. Apps Script setup and authorization completed; Web App Version 1 is deployed. `content/newsletter.json` holds the public endpoint; an environment or GitHub Actions variable may override it. A browser signup was saved to the private sheet and received a success acknowledgment. Repeating the signup created no duplicate. The synthetic test row was cleared after verification. This stores signups; it does not send bulk newsletters or provide automated unsubscribe emails. List removal is currently manual.
 
 Run `node scripts/check-newsletter.mjs` for receiver contract tests, plus `npm run build` and `npm run check:parity` for site checks.
