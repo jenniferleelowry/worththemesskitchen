@@ -1,0 +1,268 @@
+{
+  "name": "Dirty Dr Pepper Float",
+  "summary": "<p>A dirty Dr Pepper float with coconut, lime, vanilla ice cream, and a salty rim option. It is built for quick summer content: nostalgic, creamy, fizzy, and just odd enough to make people curious.</p>",
+  "type": "food",
+  "servings": "2",
+  "servings_unit": "floats",
+  "prep_time": "5",
+  "cook_time": "0",
+  "total_time": "5",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 168,
+        "name": "Drink",
+        "slug": "drink",
+        "term_group": 0,
+        "term_taxonomy_id": 168,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 169,
+        "name": "dirty dr pepper float",
+        "slug": "dirty-dr-pepper-float",
+        "term_group": 0,
+        "term_taxonomy_id": 169,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 170,
+        "name": "dirty soda float",
+        "slug": "dirty-soda-float",
+        "term_group": 0,
+        "term_taxonomy_id": 170,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 171,
+        "name": "dr pepper coconut lime float",
+        "slug": "dr-pepper-coconut-lime-float",
+        "term_group": 0,
+        "term_taxonomy_id": 171,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 159,
+      "amount": "",
+      "name": "tall glasses",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 160,
+      "amount": "",
+      "name": "ice cream scoop",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 161,
+      "amount": "",
+      "name": "citrus juicer",
+      "notes": "",
+      "uid": 2
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "2",
+          "unit": "cups",
+          "name": "Dr Pepper",
+          "notes": "cold",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 162
+        },
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "coconut cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 163
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "fresh lime juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 164
+        },
+        {
+          "uid": 4,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 5,
+          "amount": "4",
+          "unit": "",
+          "name": "scoops vanilla ice cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 165
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "Lime wedges",
+          "notes": "for serving",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 166
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "Flaky salt",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 167
+        }
+      ],
+      "name": "Floats",
+      "uid": 0
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Stir coconut cream, lime juice, and vanilla in a small cup until smooth.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Divide ice cream between two tall glasses.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Pour Dr Pepper over the ice cream.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Drizzle coconut-lime mixture into each glass.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Finish with lime and a tiny pinch of flaky salt if using.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Serve immediately with spoons and straws.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Photograph fast; carbonation drops quickly after the coconut cream hits the soda.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/db3efbb19427.png",
+  "wordpressId": 332,
+  "schemaVersion": 1
+}

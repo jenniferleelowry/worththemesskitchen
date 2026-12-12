@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 453,
+  "slug": "20-minute-creamy-lemon-chicken-orzo",
+  "title": "20-Minute Creamy Lemon Chicken Orzo",
+  "date": "2026-08-21T23:25:17",
+  "modified": "2026-08-25T22:39:44",
+  "originalUrl": "https://worththemesskitchen.com/20-minute-creamy-lemon-chicken-orzo/",
+  "categories": [
+    358,
+    103,
+    98
+  ],
+  "tags": [
+    424,
+    303,
+    425,
+    382,
+    426,
+    427
+  ],
+  "recipeIds": [
+    451
+  ],
+  "images": {
+    "hero": "/images/wordpress/3eb8e848df23.png",
+    "heroAlt": "20-Minute Creamy Lemon Chicken Orzo recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "20-Minute Creamy Lemon Chicken Orzo | Worth the Mess Kitchen",
+    "description": "Make creamy lemon chicken orzo in 20 minutes with tender chicken, bright lemon, spinach, and a cozy one-pan weeknight sauce.",
+    "socialImage": "/images/wordpress/3eb8e848df23.png"
+  },
+  "discovery": {
+    "id": 453,
+    "title": "20-Minute Creamy Lemon Chicken Orzo",
+    "url": "https://worththemesskitchen.com/20-minute-creamy-lemon-chicken-orzo/",
+    "image": "/images/wordpress/d5ff5ef978d5.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

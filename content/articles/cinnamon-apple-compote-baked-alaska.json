@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 113,
+  "slug": "cinnamon-apple-compote-baked-alaska",
+  "title": "Cinnamon apple compote baked Alaska",
+  "date": "2026-01-07T13:04:29",
+  "modified": "2026-11-26T15:10:28",
+  "originalUrl": "https://worththemesskitchen.com/cinnamon-apple-compote-baked-alaska/",
+  "categories": [
+    100,
+    98
+  ],
+  "tags": [
+    1514,
+    1513,
+    958,
+    1267,
+    1515
+  ],
+  "recipeIds": [
+    108
+  ],
+  "images": {
+    "hero": null,
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "Cinnamon Apple Baked Alaska | Worth the Mess Kitchen",
+    "description": "A cinnamon apple baked Alaska with warm compote, creamy ice cream, and toasted meringue for a dramatic dessert.",
+    "socialImage": "/images/wordpress/b8dee940b103.jpg"
+  },
+  "discovery": {
+    "id": 113,
+    "title": "Cinnamon apple compote baked Alaska",
+    "url": "https://worththemesskitchen.com/cinnamon-apple-compote-baked-alaska/",
+    "image": "",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

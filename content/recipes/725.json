@@ -1,0 +1,414 @@
+{
+  "name": "Crave-Inspired Fig & Pig Pizza from Buena Vista, Colorado",
+  "summary": "<p>A Crave-inspired Fig &amp; Pig Pizza with prosciutto, pancetta, goat cheese, slowly caramelized yellow onion, figs, arugula, and balsamic glaze.</p>",
+  "type": "food",
+  "servings": "2",
+  "servings_unit": "1 12-inch pizza",
+  "prep_time": "25",
+  "cook_time": "12",
+  "total_time": "37",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 349,
+        "name": "Italian-American",
+        "slug": "italian-american",
+        "term_group": 0,
+        "term_taxonomy_id": 349,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 885,
+        "name": "Buena Vista Colorado pizza",
+        "slug": "buena-vista-colorado-pizza",
+        "term_group": 0,
+        "term_taxonomy_id": 885,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 886,
+        "name": "Crave inspired pizza",
+        "slug": "crave-inspired-pizza",
+        "term_group": 0,
+        "term_taxonomy_id": 886,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 881,
+        "name": "fig and pig pizza",
+        "slug": "fig-and-pig-pizza",
+        "term_group": 0,
+        "term_taxonomy_id": 881,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 883,
+        "name": "fig pizza",
+        "slug": "fig-pizza",
+        "term_group": 0,
+        "term_taxonomy_id": 883,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 887,
+        "name": "fresh fig pizza",
+        "slug": "fresh-fig-pizza",
+        "term_group": 0,
+        "term_taxonomy_id": 887,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 884,
+        "name": "goat cheese pizza",
+        "slug": "goat-cheese-pizza",
+        "term_group": 0,
+        "term_taxonomy_id": 884,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 882,
+        "name": "prosciutto pizza",
+        "slug": "prosciutto-pizza",
+        "term_group": 0,
+        "term_taxonomy_id": 882,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 ball artisan pizza dough",
+          "notes": "enough for one 12-inch pizza",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 868
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon extra-virgin olive oil",
+          "notes": "plus more for the onion",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 813
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- **Choose one fig option:**",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 869
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons fig jam or fig preserves",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 870
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- **or** 5 to 6 ripe fresh figs",
+          "notes": "sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 871
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup freshly shredded low-moisture mozzarella",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 872
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 ounces goat cheese",
+          "notes": "crumbled",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 873
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup pancetta or thick-cut bacon",
+          "notes": "diced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 874
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 to 5 thin slices prosciutto",
+          "notes": "torn into loose ribbons",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 875
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 small yellow onion",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 876
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 generous handful baby arugula",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 877
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon balsamic glaze",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 878
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 to 2 teaspoons honey",
+          "notes": "optional if using fresh figs that are not very sweet",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 879
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- Flour or cornmeal",
+          "notes": "for dusting",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 880
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>**Heat the oven.** Place a pizza stone or pizza steel in the oven and preheat to **500°F** for at least 30 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>**Cook the pancetta.** Add the pancetta or diced bacon to a skillet over medium heat and cook until browned and crisp. Transfer to a paper towel-lined plate.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>**Slowly caramelize the onion.** Add a small drizzle of olive oil to a skillet and set it over **very low heat**. Add the sliced yellow onion and cook for about **20 minutes**, stirring occasionally so it softens and caramelizes slowly without burning. The onion should become soft, golden, and lightly jammy rather than deeply browned or crisp.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>**Shape the dough.** Lightly flour a piece of parchment paper or pizza peel. Stretch the dough into roughly a 12-inch round, leaving the outer edge a little thicker.</p>",
+          "image": 737,
+          "ingredients": [],
+          "image_url": "/images/wordpress/671cfe2dd113.jpeg"
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>**Build the base.** Brush the dough lightly with olive oil. If using fig jam, spread it in a thin layer over the dough, leaving about a 1/2-inch border. If using fresh figs, skip the jam.</p>",
+          "image": 740,
+          "ingredients": [],
+          "image_url": "/images/wordpress/34298b92e743.jpeg"
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>**Add the toppings.** Scatter the mozzarella over the base. Add the slowly caramelized yellow onion, crisp pancetta, and goat cheese. If using fresh figs, add about **two-thirds of the sliced figs before baking** and reserve the rest.</p>",
+          "image": 741,
+          "ingredients": [],
+          "image_url": "/images/wordpress/feb1ce739145.jpeg"
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>**Bake.** Transfer the pizza to the hot stone, steel, or sheet pan. Bake for **8 to 12 minutes**, until the crust is puffed and deeply golden and the cheese is bubbling.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>**Finish the pizza.** Remove from the oven and immediately drape the prosciutto loosely over the top. If using fresh figs, add the reserved slices now. Add the arugula and drizzle with balsamic glaze. If the figs are not especially sweet, finish with 1 to 2 teaspoons of honey.</p>",
+          "image": 736,
+          "ingredients": [],
+          "image_url": "/images/wordpress/aeacfa5c31ab.jpeg"
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>**Serve.** Rest for 1 to 2 minutes, then slice and serve.</p>",
+          "image": 724,
+          "ingredients": [],
+          "image_url": "/images/wordpress/6368c0e52166.png"
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "",
+  "nutrition": [],
+  "image_url": "/images/wordpress/6368c0e52166.png",
+  "wordpressId": 725,
+  "schemaVersion": 1
+}

@@ -1,23 +1,371 @@
 [
   {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-homebaked-hero-1024x768.png",
+    "path": "/images/wordpress/19c4ade0e5fe.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/meyer-lemon-tart-with-p-te-sucr-e-crust-featured-bc63684a-1024x950.png",
+    "path": "/images/wordpress/ec3a307f9063.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/sausage-and-fennel-cornbread-stuffing-featured-e7fd983a-757x1024.png",
+    "path": "/images/wordpress/134343cf664c.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/mom-s-thanksgiving-stuffing-featured-b9a5d973-768x1024.png",
+    "path": "/images/wordpress/e34a69e1f0a1.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/sweet-potato-bisque-featured-9741dd48-1024x576.png",
+    "path": "/images/wordpress/bd85920780cf.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/alex_margarita_banner-1-1024x576.png",
+    "path": "/images/wordpress/13428890d268.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/love-on-the-rocks-featured-fbbff43c-1024x768.png",
+    "path": "/images/wordpress/a5c05d12e907.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/feeling-tipsy-featured-18518b6d-1024x768.png",
+    "path": "/images/wordpress/cb8b91e5f06f.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/hot-toddy-featured-dc84288f-1024x768.png",
+    "path": "/images/wordpress/32e68c831d56.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/croquettes_pretty-1024x576.png",
+    "path": "/images/wordpress/cbd41a277b29.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/fondutelli-with-truffle-cream-braised-leeks-parmesan-featured-6ece0e32-1024x768.png",
+    "path": "/images/wordpress/5f1fe269024d.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/five-stages-of-grief-brownie-sundae-featured-8dbf69d3-768x1024.png",
+    "path": "/images/wordpress/0bdd28f8ebd1.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/the-recount-featured-1a80a7a1-1024x853.png",
+    "path": "/images/wordpress/e528c4568b4e.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/denial-dip-featured-40f20439-1024x853.png",
+    "path": "/images/wordpress/83b04beb2848.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/the-landslide-featured-49d88490-1024x853.png",
+    "path": "/images/wordpress/1f7bd48b87ba.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/the-polling-bump-orange-souffl-featured-93f31247-768x1024.png",
+    "path": "/images/wordpress/a26c1cb7cde7.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/winner-winner-chicken-dinner-featured-9a862f57-768x1024.png",
+    "path": "/images/wordpress/20ceeea1170d.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/too-close-to-call-blue-crab-cakes-featured-1f6ce72b-1024x768.png",
+    "path": "/images/wordpress/e8f8894adc77.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/rottnest-inspired-ricotta-leek-and-spinach-ravioli-with-thyme-butter-featured-af1d7d14-768x1024.png",
+    "path": "/images/wordpress/fa53ff73abfa.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/french-onion-soup-for-two-no-special-bowls-required-featured-0844b6e3-1024x559.png",
+    "path": "/images/wordpress/ba78d929ecd7.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/mushroom_crotini_goatcheese-768x1024.png",
+    "path": "/images/wordpress/c305bce5c595.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/sesame-crusted-salmon-with-hoisin-braised-baby-bok-choy-and-sauce-verte-featured-9379237b-768x1024.png",
+    "path": "/images/wordpress/1eecb07bf890.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/sesame-crusted-sea-bass-with-braised-baby-bok-choy-and-sauce-verte-featured-53849161-768x1024.png",
+    "path": "/images/wordpress/a9766725e623.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/Veloute_MushroomFriccassee-1024x768.png",
+    "path": "/images/wordpress/0d73ba794036.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/scallion-oil-featured-6676614e-768x1024.png",
+    "path": "/images/wordpress/ae99c409001e.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/butternut-squash-mac-and-cheese-with-sage-breadcrumbs-featured-e724b89d-1024x768.png",
+    "path": "/images/wordpress/1bc302bf58f3.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/brown-butter-apple-fritter-snack-cake-featured-9774e273-853x1024.png",
+    "path": "/images/wordpress/570c45a4b4b3.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/korean-bbq-meatball-bowls-with-cucumber-rice-gochujang-mayo-featured-20502e05-960x1024.png",
+    "path": "/images/wordpress/75b53720b8e8.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/caramelized-onion-and-gruy-re-meatloaf-featured-aaaa1c72-768x1024.png",
+    "path": "/images/wordpress/3ac50d381302.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/shepherd-s-pie-with-carrots-no-peas-featured-5f06913b-1024x768.png",
+    "path": "/images/wordpress/5d52faf871dd.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/crave-inspired-fig-pig-pizza-from-buena-vista-colorado-featured-e2d4a0ba-819x1024.png",
+    "path": "/images/wordpress/8bf13e8ec225.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/crispy-mashed-potato-hash-brown-cubes-featured-3f32ede6-1024x683.png",
+    "path": "/images/wordpress/cac86b1815fc.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/whipped-ricotta-crostini-with-wild-mushrooms-arugula-and-truffle-oil-featured-7a879aba-1024x768.png",
+    "path": "/images/wordpress/bf748a48db68.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/shortcut-beef-bouillon-demi-glace-featured-1622cd5f-1024x819.png",
+    "path": "/images/wordpress/ffb846a7f62e.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/traditional-french-demi-glace-featured-9d0dbceb-1024x768.png",
+    "path": "/images/wordpress/16cd0acd3a13.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/petit-beef-tenderloin-en-cro-te-with-berry-demi-glace-featured-1f0c3781-1024x768.png",
+    "path": "/images/wordpress/34e9c155d232.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/dirt-road-martini-dolly-parton-tribute-featured-95159629-819x1024.png",
+    "path": "/images/wordpress/6a6aaa7e0148.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/mediterranean-girl-dinner-whipped-feta-jammy-egg-plate-featured-0e6a14c3-1024x683.png",
+    "path": "/images/wordpress/4e0d514bbeb1.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/mediterranean-girl-dinner-crispy-chickpea-tzatziki-plate-featured-d4a0b902-1024x936.png",
+    "path": "/images/wordpress/e9feaceaa0de.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/julio-s-inspired-rice-bean-avocado-breakfast-tacos-featured-80dd1af8-1024x683.png",
+    "path": "/images/wordpress/afd259397dce.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/guero-s-inspired-mini-tacos-al-pastor-featured-8f47ee9f-768x1024.png",
+    "path": "/images/wordpress/2a33b18597d0.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_7643-768x1024.jpeg",
+    "path": "/images/wordpress/ae9d6e440b88.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/15-minute-korean-ground-beef-bowls-with-gochujang-fried-egg-featured-f52d9239-1024x768.png",
+    "path": "/images/wordpress/bdee0564c7ed.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/small-batch-lemon-tiramisu-featured-ade5513d-1024x819.png",
+    "path": "/images/wordpress/8539dcf6a334.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/south-congress-migas-for-one-featured-4b5432c6-768x1024.png",
+    "path": "/images/wordpress/472759b73a9c.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/green-chile-chicken-enchilada-casserole-featured-ad821717-768x1024.png",
+    "path": "/images/wordpress/50fe69c99d30.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/elizabeth-street-style-singapore-noodles-with-slow-cooker-chipotle-pork-featured-e875a585-768x1024.jpg",
+    "path": "/images/wordpress/3852f3a11e69.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/20-minute-creamy-lemon-chicken-orzo-featured-62c131a5-1024x768.png",
+    "path": "/images/wordpress/d5ff5ef978d5.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/one-pot-cheeseburger-pasta-with-hidden-veggies-featured-e6fa2404-1024x768.png",
+    "path": "/images/wordpress/94187950a6d5.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/shortcut-chicken-parmesan-featured-0d170af2-1024x768.png",
+    "path": "/images/wordpress/f43e38008725.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/sheet-pan-greek-chicken-potatoes-featured-6f6ad073-1024x768.png",
+    "path": "/images/wordpress/19a2463aab91.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/15-minute-beef-broccoli-featured-87421ff8-1024x768.png",
+    "path": "/images/wordpress/d601c13d90da.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/wholesome-bean-salad-with-salsa-macha-featured-05210b5a-1024x768.png",
+    "path": "/images/wordpress/f7eabbd9bad8.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/miso-honey-crock-pot-chicken-featured-7b184ced-1024x768.png",
+    "path": "/images/wordpress/f1a91f41eeb3.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/one-bowl-small-batch-banana-muffins-featured-1cff89d5-1024x768.png",
+    "path": "/images/wordpress/7a1530a86709.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/chicken_tzatki_bowl-1024x768.png",
+    "path": "/images/wordpress/a43a496c297c.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/small-batch-cinnamon-rolls-for-two-featured-b98cb4bc-1024x768.png",
+    "path": "/images/wordpress/4e23e3c18131.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/late-summer-blackberry-cobbler-featured-7a03502d-1024x768.png",
+    "path": "/images/wordpress/59bfdb464027.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/high-fiber-morning-glory-muffins-2-0-featured-3ade4a2b-1024x768.png",
+    "path": "/images/wordpress/f06cc4479b8a.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/black-sesame-no-churn-ice-cream-featured-005e98e9-1024x768.png",
+    "path": "/images/wordpress/3282e2f97db6.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/Rustic-Zucchini-Bread-Loaf-768x1024.png",
+    "path": "/images/wordpress/46c9a617a1cf.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/dirty-dr-pepper-float-featured-1024x768.png",
+    "path": "/images/wordpress/fc73cd10507e.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/small-batch-hummingbird-cake-featured-1024x768.png",
+    "path": "/images/wordpress/426bd00467da.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/cropped-ChatGPT_Image_Jan_14__2026_at_06_45_05_PM-removebg-preview-32x32.png",
+    "path": "/images/wordpress/d1593288c072.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/cropped-cropped-ChatGPT_Image_Jan_14__2026_at_06_45_05_PM-removebg-preview.png",
+    "path": "/images/wordpress/c9f085537d8a.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/wtm-inspo-logo-crop.png",
+    "path": "/images/wordpress/020d01eb832b.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/small-bites-collection-hero.png",
+    "path": "/images/wordpress/1facd69419d3.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/croquettes_pretty.png",
+    "path": "/images/wordpress/d075b956af66.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/too-close-to-call-blue-crab-cakes-featured-1f6ce72b.png",
+    "path": "/images/wordpress/f2036860fd7b.png"
+  },
+  {
+    "sourceUrl": "http://worththemesskitchen.com/wp-content/uploads/2026/08/small-batch-lemon-tiramisu-featured-ade5513d-1024x819.png",
+    "path": "/images/wordpress/ad711e8c7a7e.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/recipe-index-dinner-korean-beef-egg.png",
+    "path": "/images/wordpress/88ccdd1551db.png"
+  },
+  {
+    "sourceUrl": "http://worththemesskitchen.com/wp-content/uploads/2026/08/small-batch-hummingbird-cake-featured-1024x768.png",
+    "path": "/images/wordpress/38cc1b38e140.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/recipe-index-cocktails.png",
+    "path": "/images/wordpress/0fa807858266.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/recipe-index-meals-and-sides.png",
+    "path": "/images/wordpress/c336660047bb.png"
+  },
+  {
+    "sourceUrl": "http://worththemesskitchen.com/wp-content/uploads/2026/01/fortune-cookie-prep-2-1.jpg",
+    "path": "/images/wordpress/f76698e60888.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/ChatGPT-Image-Jan-2-2026-at-08_10_43-AM.jpg",
+    "path": "/images/wordpress/2db242111177.jpg"
+  },
+  {
+    "sourceUrl": "http://worththemesskitchen.com/wp-content/uploads/2026/01/meringue_2.jpg",
+    "path": "/images/wordpress/ec126b2a4915.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/bird-gingerbread-house-188x300.jpg",
+    "path": "/images/wordpress/531baba76762.jpg"
+  },
+  {
+    "sourceUrl": "http://worththemesskitchen.com/wp-content/uploads/2026/01/DSC_0388-scaled-1-683x1024.jpg",
+    "path": "/images/wordpress/f28015e46059.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/ChatGPT-Image-Jan-19-2026-at-10_05_04-AM-768x512.jpg",
+    "path": "/images/wordpress/5859de6f7944.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/SPR-luxury-kitchens-5211364-hero-688d716970544978bc12abdf17ce6f83-2-1024x683.jpg",
+    "path": "/images/wordpress/014f00fa24d7.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-homebaked-hero-300x225.png",
+    "path": "/images/wordpress/787024a9e4d3.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/meyer-lemon-tart-with-p-te-sucr-e-crust-featured-bc63684a-300x278.png",
+    "path": "/images/wordpress/55d6a644ea95.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/sausage-and-fennel-cornbread-stuffing-featured-e7fd983a-222x300.png",
+    "path": "/images/wordpress/6fded7180341.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/mom-s-thanksgiving-stuffing-featured-b9a5d973-225x300.png",
+    "path": "/images/wordpress/069fab1f94d6.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/sweet-potato-bisque-featured-9741dd48-300x169.png",
+    "path": "/images/wordpress/76eac9ba3d89.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/alex_margarita_banner-1-300x169.png",
+    "path": "/images/wordpress/ba98417602f3.png"
+  },
+  {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-homebaked-hero.png",
     "path": "/images/wordpress/b4fee0003ced.png"
-  },
-  {
-    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-pate-brisee-crimped-landscape-1024x768.jpg",
-    "path": "/images/wordpress/0e81ee087504.jpg"
-  },
-  {
-    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-streusel-bowl-rotated-landscape-1024x768.jpg",
-    "path": "/images/wordpress/e55d22f57e02.jpg"
   },
   {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-streusel-dry-mix-landscape-1024x768.jpg",
     "path": "/images/wordpress/cb66c75333f0.jpg"
   },
   {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-pate-brisee-crimped-landscape-1024x768.jpg",
+    "path": "/images/wordpress/0e81ee087504.jpg"
+  },
+  {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-streusel-ingredients-rotated-landscape-1024x768.jpg",
     "path": "/images/wordpress/9acef418a4cc.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-streusel-bowl-rotated-landscape-1024x768.jpg",
+    "path": "/images/wordpress/e55d22f57e02.jpg"
   },
   {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/dutch-apple-pie-pate-brisee-lined-rotated-landscape-1024x768.jpg",
@@ -32,8 +380,52 @@
     "path": "/images/wordpress/d08029635df4.png"
   },
   {
-    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/croquettes_pretty.png",
-    "path": "/images/wordpress/d075b956af66.png"
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/meyer-lemon-tart-with-p-te-sucr-e-crust-featured-bc63684a.png",
+    "path": "/images/wordpress/e92bdce24f35.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/meyer-lemon-harvest-brightened-approved-1024x768.png",
+    "path": "/images/wordpress/022a823485d4.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/meyer-lemon-tree-brightened-approved-768x1024.png",
+    "path": "/images/wordpress/1dfd7a0547a2.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/sausage-and-fennel-cornbread-stuffing-featured-e7fd983a.png",
+    "path": "/images/wordpress/956e525997c0.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/mom-s-thanksgiving-stuffing-featured-b9a5d973.png",
+    "path": "/images/wordpress/a02bae73afa1.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/IMG_6691-scaled-e1795653551717.jpeg",
+    "path": "/images/wordpress/7ac192e34a0f.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/sweet-potato-bisque-featured-9741dd48.png",
+    "path": "/images/wordpress/94fc94fc95f7.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/alex_margarita_banner-1.png",
+    "path": "/images/wordpress/25dd2c1a03d5.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/alex_margarita_banner.png",
+    "path": "/images/wordpress/5c51c573b529.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/love-on-the-rocks-featured-fbbff43c.png",
+    "path": "/images/wordpress/4c723cef326a.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/feeling-tipsy-featured-18518b6d.png",
+    "path": "/images/wordpress/38a6168847d0.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/hot-toddy-featured-dc84288f.png",
+    "path": "/images/wordpress/a0fca5211c3c.png"
   },
   {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/extra-crispy-potato-and-pancetta-croquettes-with-thyme-featured-2781f121.png",
@@ -44,6 +436,10 @@
     "path": "/images/wordpress/b0e850f29045.jpeg"
   },
   {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/potato-pancetta-croquettes-step-2-6645-768x1024.jpeg",
+    "path": "/images/wordpress/1efe5e5069d2.jpeg"
+  },
+  {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/potato-pancetta-croquettes-step-2-6647-768x1024.jpeg",
     "path": "/images/wordpress/bdd7d5dce194.jpeg"
   },
@@ -52,20 +448,16 @@
     "path": "/images/wordpress/97a070dfd772.jpeg"
   },
   {
-    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/potato-pancetta-croquettes-step-2-6645-768x1024.jpeg",
-    "path": "/images/wordpress/1efe5e5069d2.jpeg"
-  },
-  {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/potato-pancetta-croquettes-step-2-6655-scaled.jpeg",
     "path": "/images/wordpress/7cdc1df3ee82.jpeg"
   },
   {
-    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/potato-pancetta-croquettes-step-3-6656-768x576.jpeg",
-    "path": "/images/wordpress/0ba4b2813edc.jpeg"
-  },
-  {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/potato-pancetta-croquettes-step-3-6648-768x1024.jpeg",
     "path": "/images/wordpress/418fde392717.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/potato-pancetta-croquettes-step-3-6656-768x576.jpeg",
+    "path": "/images/wordpress/0ba4b2813edc.jpeg"
   },
   {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/11/potato-pancetta-croquettes-step-3-6657-scaled.jpeg",
@@ -96,7 +488,359 @@
     "path": "/images/wordpress/41d02fc64ed8.jpeg"
   },
   {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/fondutelli-with-truffle-cream-braised-leeks-parmesan-featured-6ece0e32.png",
+    "path": "/images/wordpress/5b9344a8cae4.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/five-stages-of-grief-brownie-sundae-featured-8dbf69d3.png",
+    "path": "/images/wordpress/20ce19f1039c.png"
+  },
+  {
     "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/the-recount-featured-1a80a7a1.png",
     "path": "/images/wordpress/004cb11f40c5.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/denial-dip-featured-40f20439.png",
+    "path": "/images/wordpress/7ed102658ca6.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/the-landslide-featured-49d88490.png",
+    "path": "/images/wordpress/13dd45b9375b.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/the-polling-bump-orange-souffl-featured-93f31247.png",
+    "path": "/images/wordpress/578d7eecd2a4.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/10/winner-winner-chicken-dinner-featured-9a862f57.png",
+    "path": "/images/wordpress/2b964884edad.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/rottnest-inspired-ricotta-leek-and-spinach-ravioli-with-thyme-butter-featured-af1d7d14.png",
+    "path": "/images/wordpress/6ef6d4a0dedf.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/french-onion-soup-for-two-no-special-bowls-required-featured-0844b6e3.png",
+    "path": "/images/wordpress/c9e7bc95a051.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/mushroom_crotini_goatcheese.png",
+    "path": "/images/wordpress/bc4757222da3.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/mushroom-fricassee-toasts-with-goat-cheese-b-chamel-featured-de2de9b5-scaled.jpeg",
+    "path": "/images/wordpress/ec63ef574ec5.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/sesame-crusted-salmon-with-hoisin-braised-baby-bok-choy-and-sauce-verte-featured-9379237b.png",
+    "path": "/images/wordpress/03a84b006872.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/sesame-crusted-sea-bass-with-braised-baby-bok-choy-and-sauce-verte-featured-53849161.png",
+    "path": "/images/wordpress/824e74c4a70d.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/Veloute_MushroomFriccassee.png",
+    "path": "/images/wordpress/014cb9737e1b.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5828-scaled.jpeg",
+    "path": "/images/wordpress/df19a3c17bc2.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5829-scaled.jpeg",
+    "path": "/images/wordpress/f5bd3e1b9c65.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5819-scaled.jpeg",
+    "path": "/images/wordpress/f279a29f2739.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5822-scaled.jpeg",
+    "path": "/images/wordpress/4040f8139f63.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5838-scaled.jpeg",
+    "path": "/images/wordpress/9ce0af89fbe4.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5849-scaled.jpeg",
+    "path": "/images/wordpress/22cab58df41d.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5850-scaled.jpeg",
+    "path": "/images/wordpress/880d68fb88a2.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5852-scaled.jpeg",
+    "path": "/images/wordpress/1f4b9d7f7a67.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/scallion-oil-featured-6676614e.png",
+    "path": "/images/wordpress/2355f2b9ec1b.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/butternut-squash-mac-and-cheese-with-sage-breadcrumbs-featured-e724b89d.png",
+    "path": "/images/wordpress/58e594b73bcf.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/brown-butter-apple-fritter-snack-cake-featured-9774e273.png",
+    "path": "/images/wordpress/27106e4a2ce4.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/korean-bbq-meatball-bowls-with-cucumber-rice-gochujang-mayo-featured-20502e05.png",
+    "path": "/images/wordpress/ce6a778721d6.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/caramelized-onion-and-gruy-re-meatloaf-featured-aaaa1c72.png",
+    "path": "/images/wordpress/02eaaf8e6a39.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/shepherd-s-pie-with-carrots-no-peas-featured-5f06913b.png",
+    "path": "/images/wordpress/21cdc42db5ce.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/crave-inspired-fig-pig-pizza-from-buena-vista-colorado-featured-e2d4a0ba.png",
+    "path": "/images/wordpress/6368c0e52166.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5477-scaled.jpeg",
+    "path": "/images/wordpress/671cfe2dd113.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5478-scaled.jpeg",
+    "path": "/images/wordpress/34298b92e743.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5480-scaled.jpeg",
+    "path": "/images/wordpress/feb1ce739145.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/09/IMG_5482-scaled.jpeg",
+    "path": "/images/wordpress/aeacfa5c31ab.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/crispy-mashed-potato-hash-brown-cubes-featured-3f32ede6.png",
+    "path": "/images/wordpress/b5c61a0247dd.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/whipped-ricotta-crostini-with-wild-mushrooms-arugula-and-truffle-oil-featured-7a879aba.png",
+    "path": "/images/wordpress/cf726eea9057.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/shortcut-beef-bouillon-demi-glace-featured-1622cd5f.png",
+    "path": "/images/wordpress/9b543f8f0988.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/traditional-french-demi-glace-featured-9d0dbceb.png",
+    "path": "/images/wordpress/c9685082814b.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/petit-beef-tenderloin-en-cro-te-with-berry-demi-glace-featured-1f0c3781.png",
+    "path": "/images/wordpress/fccfb679b198.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5386-scaled.jpeg",
+    "path": "/images/wordpress/8c0bcad8a4e0.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5389-scaled.jpeg",
+    "path": "/images/wordpress/11ca237dcb08.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5401-scaled.jpeg",
+    "path": "/images/wordpress/ebf2e1ec258d.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5410-scaled.jpeg",
+    "path": "/images/wordpress/fd3029926cb6.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5415-scaled.jpeg",
+    "path": "/images/wordpress/6d0b34a38693.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5417-scaled.jpeg",
+    "path": "/images/wordpress/1b93ae1773c6.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5418-scaled.jpeg",
+    "path": "/images/wordpress/f137f6904f17.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5419-scaled.jpeg",
+    "path": "/images/wordpress/f06d548a4d13.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5422-scaled.jpeg",
+    "path": "/images/wordpress/cb45004f697f.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5426-scaled.jpeg",
+    "path": "/images/wordpress/a313b4ce07b7.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5427-scaled.jpeg",
+    "path": "/images/wordpress/763a83c4c69b.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5438-scaled.jpeg",
+    "path": "/images/wordpress/0cfe9437b11d.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5437-scaled.jpeg",
+    "path": "/images/wordpress/8719bb601fa3.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5444-scaled.jpeg",
+    "path": "/images/wordpress/f9b4ab534acc.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_5433-scaled.jpeg",
+    "path": "/images/wordpress/515bdf707f42.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/dirt-road-martini-dolly-parton-tribute-featured-95159629.png",
+    "path": "/images/wordpress/379e909bbcac.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/mediterranean-girl-dinner-whipped-feta-jammy-egg-plate-featured-0e6a14c3.png",
+    "path": "/images/wordpress/674c60d7be08.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/mediterranean-girl-dinner-crispy-chickpea-tzatziki-plate-featured-d4a0b902.png",
+    "path": "/images/wordpress/3e044db37cd5.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/julio-s-inspired-rice-bean-avocado-breakfast-tacos-featured-80dd1af8.png",
+    "path": "/images/wordpress/165e15729a27.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/guero-s-inspired-mini-tacos-al-pastor-featured-8f47ee9f.png",
+    "path": "/images/wordpress/fcf33691b3d0.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/IMG_7643-scaled.jpeg",
+    "path": "/images/wordpress/4b48ce4db2f6.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/east-india-gimlet-inspired-by-dishoom-featured-58bc337f.png",
+    "path": "/images/wordpress/b3f90252812e.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/15-minute-korean-ground-beef-bowls-with-gochujang-fried-egg-featured-f52d9239.png",
+    "path": "/images/wordpress/771735faeda6.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/small-batch-lemon-tiramisu-featured-ade5513d.png",
+    "path": "/images/wordpress/f96aa9f88c07.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/south-congress-migas-for-one-featured-4b5432c6.png",
+    "path": "/images/wordpress/438e2334e8b3.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/green-chile-chicken-enchilada-casserole-featured-ad821717.png",
+    "path": "/images/wordpress/1564d855f296.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/elizabeth-street-style-singapore-noodles-with-slow-cooker-chipotle-pork-featured-e875a585.jpg",
+    "path": "/images/wordpress/fafdfc55a3c8.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/20-minute-creamy-lemon-chicken-orzo-featured-62c131a5.png",
+    "path": "/images/wordpress/3eb8e848df23.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/one-pot-cheeseburger-pasta-with-hidden-veggies-featured-e6fa2404.png",
+    "path": "/images/wordpress/38c7ab959c03.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/shortcut-chicken-parmesan-featured-0d170af2.png",
+    "path": "/images/wordpress/b9d51862b4ff.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/sheet-pan-greek-chicken-potatoes-featured-6f6ad073.png",
+    "path": "/images/wordpress/a8f8ae457e58.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/15-minute-beef-broccoli-featured-87421ff8.png",
+    "path": "/images/wordpress/b34413e9c562.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/wholesome-bean-salad-with-salsa-macha-featured-05210b5a.png",
+    "path": "/images/wordpress/666ca37f2516.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/miso-honey-crock-pot-chicken-featured-7b184ced.png",
+    "path": "/images/wordpress/818456b3a963.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/one-bowl-small-batch-banana-muffins-featured-1cff89d5.png",
+    "path": "/images/wordpress/651a489bc7a1.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/chicken_tzatki_bowl.png",
+    "path": "/images/wordpress/024a4cd4a514.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/tzatziki-chicken-dinner-bowls-featured-e65ba99b.png",
+    "path": "/images/wordpress/ee51bcd7a95b.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/small-batch-cinnamon-rolls-for-two-featured-b98cb4bc.png",
+    "path": "/images/wordpress/ad3f0c5fca6b.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/late-summer-blackberry-cobbler-featured-7a03502d.png",
+    "path": "/images/wordpress/1680ac1b0157.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/high-fiber-morning-glory-muffins-2-0-featured-3ade4a2b.png",
+    "path": "/images/wordpress/c9cd28205818.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/black-sesame-no-churn-ice-cream-featured-005e98e9.png",
+    "path": "/images/wordpress/4829a07ecf36.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/Rustic-Zucchini-Bread-Loaf.png",
+    "path": "/images/wordpress/eecc0f46fe29.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/dirty-dr-pepper-float-featured.png",
+    "path": "/images/wordpress/db3efbb19427.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/08/small-batch-hummingbird-cake-featured.png",
+    "path": "/images/wordpress/6783d07ded19.png"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/ChatGPT-Image-Jan-19-2026-at-10_05_04-AM.jpg",
+    "path": "/images/wordpress/f2bf3b6d6217.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/bird-gingerbread-house.jpg",
+    "path": "/images/wordpress/b740cc9ba5c6.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/Baked-Alaska-10.jpg",
+    "path": "/images/wordpress/b8dee940b103.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/Simply-Recipes-Cinnamon-Ice-Cream-LEAD-7-b2521994de79447b9fb08bae81d2362f.jpg",
+    "path": "/images/wordpress/e8cc3d2520a3.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/fortune-cookie-prep-2.jpg",
+    "path": "/images/wordpress/4879d153e44e.jpg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/IMG_8163-scaled.jpeg",
+    "path": "/images/wordpress/fcc69e32604f.jpeg"
+  },
+  {
+    "sourceUrl": "https://worththemesskitchen.com/wp-content/uploads/2026/01/IMG_8163-150x150.jpeg",
+    "path": "/images/wordpress/fdddec90965e.jpeg"
   }
 ]

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1070,
+  "slug": "sweet-potato-bisque",
+  "title": "Sweet Potato Bisque",
+  "date": "2026-11-26T00:25:32",
+  "modified": "2026-11-26T15:09:28",
+  "originalUrl": "https://worththemesskitchen.com/sweet-potato-bisque/",
+  "categories": [
+    98,
+    104
+  ],
+  "tags": [
+    1428,
+    1018,
+    1413,
+    1479,
+    1427,
+    1341
+  ],
+  "recipeIds": [
+    1068
+  ],
+  "images": {
+    "hero": "/images/wordpress/94fc94fc95f7.png",
+    "heroAlt": "Sweet Potato Bisque recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Sweet Potato Bisque - Worth the Mess Kitchen",
+    "description": "Make silky sweet potato bisque with thyme, ginger, and a swirl of cream. A warming soup for a Thanksgiving first course or a cozy dinner.",
+    "socialImage": "/images/wordpress/94fc94fc95f7.png"
+  },
+  "discovery": {
+    "id": 1070,
+    "title": "Sweet Potato Bisque",
+    "url": "https://worththemesskitchen.com/sweet-potato-bisque/",
+    "image": "/images/wordpress/bd85920780cf.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

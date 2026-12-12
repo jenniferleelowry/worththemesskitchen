@@ -1,0 +1,691 @@
+{
+  "name": "Korean BBQ Meatball Bowls with Cucumber, Rice & Gochujang Mayo",
+  "summary": "<p>These are exactly the kind of bowls I want on a weeknight: fast enough to make without turning dinner into a project, but interesting enough that nobody feels like they are eating the same old thing again. The meatballs are savory and tender, then tossed in a sticky Korean-inspired glaze with soy, brown sugar, sesame oil, garlic, ginger, and gochujang. They sit over hot rice with cool cucumber, shredded carrots, and cabbage for crunch, and the whole thing gets finished with a creamy gochujang mayo. It is the sort of dinner that looks like you did a lot more work than you actually did. And it is very customizable: put everything in bowls and let everyone build their own, or assemble them ahead of time if you want dinner to feel a little more put together.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "",
+  "prep_time": "25",
+  "cook_time": "20",
+  "total_time": "45",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 943,
+        "name": "6:15 Dinner",
+        "slug": "615-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 943,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 942,
+        "name": "Bowls",
+        "slug": "bowls",
+        "term_group": 0,
+        "term_taxonomy_id": 942,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [],
+    "keyword": []
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1 1/2",
+          "unit": "pounds",
+          "name": "ground beef",
+          "notes": "ground turkey, or ground chicken",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 24,
+          "id": 927
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "",
+          "name": "large egg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 111
+        },
+        {
+          "uid": 3,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "panko breadcrumbs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 928
+        },
+        {
+          "uid": 4,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "soy sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 144
+        },
+        {
+          "uid": 5,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "sesame oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 929
+        },
+        {
+          "uid": 6,
+          "amount": "2",
+          "unit": "",
+          "name": "cloves garlic",
+          "notes": "finely minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 148
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "freshly grated ginger",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 930
+        },
+        {
+          "uid": 8,
+          "amount": "2",
+          "unit": "",
+          "name": "scallions",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 150
+        },
+        {
+          "uid": 9,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        },
+        {
+          "uid": 10,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 661
+        }
+      ],
+      "name": "For the Meatballs",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "low-sodium soy sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 931
+        },
+        {
+          "uid": 12,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 79
+        },
+        {
+          "uid": 13,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "gochujang",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 932
+        },
+        {
+          "uid": 14,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "rice vinegar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 145
+        },
+        {
+          "uid": 15,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "sesame oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 929
+        },
+        {
+          "uid": 16,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "freshly grated ginger",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 930
+        },
+        {
+          "uid": 17,
+          "amount": "1",
+          "unit": "",
+          "name": "garlic clove",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 933
+        },
+        {
+          "uid": 18,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "cornstarch",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 53
+        },
+        {
+          "uid": 19,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 78
+        }
+      ],
+      "name": "For the Korean BBQ Glaze",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 20,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "mayonnaise",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 934
+        },
+        {
+          "uid": 21,
+          "amount": "1",
+          "unit": "",
+          "name": "to 2 tablespoons gochujang",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 935
+        },
+        {
+          "uid": 22,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "rice vinegar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 145
+        },
+        {
+          "uid": 23,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "sesame oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 929
+        },
+        {
+          "uid": 24,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "honey",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 143
+        }
+      ],
+      "name": "For the Gochujang Mayo",
+      "uid": 2
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 25,
+          "amount": "4",
+          "unit": "cups",
+          "name": "cooked jasmine or short-grain rice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 936
+        },
+        {
+          "uid": 26,
+          "amount": "1",
+          "unit": "",
+          "name": "English cucumber",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 937
+        },
+        {
+          "uid": 27,
+          "amount": "1",
+          "unit": "cup",
+          "name": "shredded carrots",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 938
+        },
+        {
+          "uid": 28,
+          "amount": "1",
+          "unit": "cup",
+          "name": "finely shredded red cabbage",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 939
+        },
+        {
+          "uid": 29,
+          "amount": "2",
+          "unit": "",
+          "name": "scallions",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 150
+        },
+        {
+          "uid": 30,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "sesame seeds",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 151
+        },
+        {
+          "uid": 31,
+          "amount": "",
+          "unit": "",
+          "name": "Fresh cilantro",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 940
+        },
+        {
+          "uid": 32,
+          "amount": "",
+          "unit": "",
+          "name": "Chili crisp",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 941
+        }
+      ],
+      "name": "For the Bowls",
+      "uid": 3
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Preheat the oven to 425°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Line a rimmed baking sheet with parchment paper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>In a large bowl, combine the ground meat, egg, panko, soy sauce, sesame oil, garlic, ginger, scallions, salt, and pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Mix gently just until combined.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Shape into about 18 meatballs and arrange them on the prepared baking sheet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Bake for 14 to 16 minutes, until browned and cooked through.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Ground beef should reach 160°F internally. Ground turkey or chicken should reach 165°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>While the meatballs cook, combine the soy sauce, brown sugar, gochujang, rice vinegar, sesame oil, ginger, and garlic in a small saucepan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>In a small bowl, stir together the cornstarch and water until smooth.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Bring the sauce to a gentle simmer over medium heat, then whisk in the cornstarch mixture.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Cook for 1 to 2 minutes, until glossy and slightly thickened.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Transfer the cooked meatballs to the saucepan or a large bowl.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Pour the warm glaze over the meatballs and toss gently until evenly coated.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>In a small bowl, stir together the mayonnaise, gochujang, rice vinegar, sesame oil, and honey.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>Taste and add more gochujang if you want it spicier.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Divide the hot rice among four bowls.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>Top with glazed meatballs, cucumber, carrots, and cabbage.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>Drizzle with gochujang mayo and finish with scallions, sesame seeds, cilantro if using, and a little chili crisp if you want extra heat.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Choose your meat: Ground beef gives the richest flavor, while turkey or chicken makes the bowls a little lighter.<br />Do not overmix: Mix the meatballs just until combined so they stay tender.<br />Make them ahead: The meatballs can be shaped up to one day in advance and refrigerated.<br />Shortcut vegetables: A bagged slaw mix works perfectly in place of shredded carrots and cabbage.<br />Spice level: Gochujang varies by brand. Start with less in both the glaze and mayo, then increase to taste.<br />Rice shortcut: Microwave jasmine rice makes this an especially easy 6:15 dinner.<br />For meal prep: Keep the cucumber and mayo separate until serving so everything stays fresh and crisp.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/ce6a778721d6.png",
+  "wordpressId": 761,
+  "schemaVersion": 1
+}

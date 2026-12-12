@@ -1,0 +1,327 @@
+{
+  "name": "Mom's Thanksgiving Stuffing",
+  "summary": "<p>A classic buttery bread stuffing with onions, celery and poultry seasoning, adapted from a handwritten family recipe card. Baked until golden on top and soft in the center, it is a traditional accompaniment to Thanksgiving turkey.</p>",
+  "type": "food",
+  "servings": "8",
+  "servings_unit": "servings",
+  "prep_time": "20",
+  "cook_time": "45",
+  "total_time": "65",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 6,
+        "name": "Side Dish",
+        "slug": "side-dish",
+        "term_group": 0,
+        "term_taxonomy_id": 6,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1424,
+        "name": "bread stuffing",
+        "slug": "bread-stuffing",
+        "term_group": 0,
+        "term_taxonomy_id": 1424,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1426,
+        "name": "homemade dressing",
+        "slug": "homemade-dressing",
+        "term_group": 0,
+        "term_taxonomy_id": 1426,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1423,
+        "name": "Thanksgiving stuffing",
+        "slug": "thanksgiving-stuffing",
+        "term_group": 0,
+        "term_taxonomy_id": 1423,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1425,
+        "name": "traditional stuffing",
+        "slug": "traditional-stuffing",
+        "term_group": 0,
+        "term_taxonomy_id": 1425,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "uid": 0,
+      "id": 273,
+      "amount": "",
+      "name": "large skillet",
+      "notes": ""
+    },
+    {
+      "uid": 1,
+      "id": 306,
+      "amount": "",
+      "name": "large mixing bowl",
+      "notes": ""
+    },
+    {
+      "uid": 2,
+      "id": 1414,
+      "amount": "",
+      "name": "9 x 13-inch baking dish",
+      "notes": ""
+    },
+    {
+      "uid": 3,
+      "id": 1415,
+      "amount": "",
+      "name": "Aluminum foil",
+      "notes": ""
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "minced onions",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1416
+        },
+        {
+          "uid": 2,
+          "amount": "1 1/2",
+          "unit": "cups",
+          "name": "chopped celery",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1417
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "cup",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 117
+        },
+        {
+          "uid": 4,
+          "amount": "9",
+          "unit": "cups",
+          "name": "soft bread cubes",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1418
+        },
+        {
+          "uid": 5,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "salt (start with 1 teaspoon and adjust to taste)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 1419
+        },
+        {
+          "uid": 6,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "poultry seasoning",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 1420
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1421
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "",
+          "name": "to 2 cups low-sodium chicken or turkey broth",
+          "notes": "as needed (added for the baked version)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1422
+        }
+      ],
+      "name": "Stuffing",
+      "uid": 0
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Preheat the oven to 350°F (175°C). Lightly butter a 9 x 13-inch baking dish.</p>",
+          "image": 1081,
+          "ingredients": [],
+          "equipment": [],
+          "image_url": "/images/wordpress/7ac192e34a0f.jpeg"
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Cut bread into roughly 3/4-inch cubes. If the bread is very fresh, spread the cubes on a baking sheet and allow them to air-dry while preparing the vegetables.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Melt the butter in a large skillet over medium-low heat. Add the onions and celery and cook for 8–10 minutes, stirring occasionally, until softened but not browned.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Stir in the poultry seasoning, black pepper and 1 teaspoon of salt.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Place the bread cubes in a large bowl. Pour the buttery vegetable mixture over the bread and toss gently.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Add broth a little at a time, starting with about 1 cup, until the bread is evenly moistened but not soggy. Taste and adjust the salt as needed, up to the original 2 teaspoons.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Transfer to the prepared baking dish without packing the mixture tightly. Cover with foil and bake for 25 minutes.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Remove the foil and bake for another 10–15 minutes, or until the top is golden and the center reaches 165°F (74°C). Serve warm.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "<ul>\n<li>Use ordinary white sandwich bread or a soft country loaf for the closest match to the original recipe.</li>\n<li>The amount of broth depends on how fresh or dry the bread is. Stop adding broth when the cubes are moist but still hold their shape.</li>\n<li>The original card appears to call for 2 teaspoons of salt; low-sodium broth and unsalted butter make it easier to control the seasoning.</li>\n<li>For make-ahead preparation, cube the bread and cook the vegetables separately a day in advance. Refrigerate the cooked vegetables, then combine and bake on Thanksgiving Day.</li>\n<li>The recipe is written for baking separately from the turkey.</li>\n</ul>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/a02bae73afa1.png",
+  "wordpressId": 1075,
+  "schemaVersion": 1
+}

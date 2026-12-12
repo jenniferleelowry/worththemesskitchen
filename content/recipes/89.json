@@ -1,0 +1,198 @@
+{
+  "name": "Strawberry Fortune Cookies",
+  "summary": "<p>Delicate, crisp fortune cookies lightly flavored with strawberry and can be optionally tinted pink—perfect for Valentine’s Day.</p>",
+  "type": "food",
+  "servings": "12",
+  "servings_unit": "",
+  "prep_time": "0",
+  "cook_time": "0",
+  "total_time": "0",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [],
+    "cuisine": [],
+    "keyword": []
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "",
+          "name": "large egg whites",
+          "notes": "room temperature",
+          "id": 42
+        },
+        {
+          "uid": 3,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "granulated sugar",
+          "notes": "",
+          "unit_id": 19,
+          "id": 43
+        },
+        {
+          "uid": 4,
+          "amount": "3",
+          "unit": "tablespoons",
+          "name": "water",
+          "notes": "",
+          "unit_id": 44,
+          "id": 78
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "strawberry extract",
+          "notes": "",
+          "unit_id": 46,
+          "id": 48
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "",
+          "name": "–2 drops pink food coloring",
+          "notes": "optional",
+          "id": 49
+        }
+      ],
+      "name": "Wet Ingredients",
+      "uid": 15
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 9,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "all-purpose flour",
+          "notes": "",
+          "unit_id": 19,
+          "id": 51
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "cornstarch",
+          "notes": "",
+          "unit_id": 52,
+          "id": 53
+        },
+        {
+          "uid": 11,
+          "amount": "1/8",
+          "unit": "teaspoon",
+          "name": "salt",
+          "notes": "",
+          "unit_id": 46,
+          "id": 54
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "<strong>Optional Natural Strawberry Option</strong>",
+          "notes": "",
+          "id": 55
+        },
+        {
+          "uid": 13,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "finely ground freeze-dried strawberries",
+          "notes": "",
+          "unit_id": 44,
+          "id": 56
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "Replace 1 tablespoon of flour with strawberry powder",
+          "notes": "",
+          "id": 57
+        }
+      ],
+      "name": "Dry Ingredients",
+      "uid": 16
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Preheat oven to 350°F (175°C). Line a baking sheets with parchment paper or use a silicone mat. Prepare fortunes in advance.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>An important step that helps to make uniform fortune cookies.  You can print out a 4 inch circle repeating template that you put underneath the parchment paper.  You can use that as a guide when spreading out your fortune cookies. </p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p><strong>Mix Batter - </strong>Whisk egg whites and sugar until foamy but not stiff. Whisk in vanilla extract, strawberry extract, and food coloring if using. Sift dry ingredients together and gently fold into the wet mixture until smooth. Batter should be thin and pourable.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Spoon about 1½ tablespoons of batter per cookie onto the baking sheet. Spread into a 4-inch circle using the back of a spoon. Bake for 6–8 minutes, until edges are lightly golden and centers are set.  You will only want to bake 1 to 2 cookies per time as you first get the hang of shaping the cookies.  </p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p><strong>How to Shape</strong></p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p><strong>How to Shape -</strong> Working quickly, place a fortune in the center of the cookie. Fold in half, then bend over the rim of a mug or glass to form the classic shape. Transfer to a muffin tin to cool and hold shape. Repeat one cookie at a time.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "Allow cookies to cool completely until crisp.",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "<p>Yield<br />\n12–15 cookies<br />\nPrep Time<br />\n15 minutes<br />\nCook Time<br />\n6–8 minutes</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/4879d153e44e.jpg",
+  "wordpressId": 89,
+  "schemaVersion": 1
+}

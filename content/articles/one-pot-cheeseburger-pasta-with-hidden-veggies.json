@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 447,
+  "slug": "one-pot-cheeseburger-pasta-with-hidden-veggies",
+  "title": "One-Pot Cheeseburger Pasta with Hidden Veggies",
+  "date": "2026-08-21T23:19:56",
+  "modified": "2026-08-25T22:40:26",
+  "originalUrl": "https://worththemesskitchen.com/one-pot-cheeseburger-pasta-with-hidden-veggies/",
+  "categories": [
+    358,
+    103,
+    98
+  ],
+  "tags": [
+    303,
+    406,
+    382,
+    408,
+    405,
+    407
+  ],
+  "recipeIds": [
+    445
+  ],
+  "images": {
+    "hero": "/images/wordpress/38c7ab959c03.png",
+    "heroAlt": "One-Pot Cheeseburger Pasta with Hidden Veggies recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "One-Pot Cheeseburger Pasta with Hidden Veggies | Worth the Mess Kitchen",
+    "description": "Make one-pot cheeseburger pasta with hidden veggies, tender noodles, ground beef, and a creamy family-friendly sauce.",
+    "socialImage": "/images/wordpress/38c7ab959c03.png"
+  },
+  "discovery": {
+    "id": 447,
+    "title": "One-Pot Cheeseburger Pasta with Hidden Veggies",
+    "url": "https://worththemesskitchen.com/one-pot-cheeseburger-pasta-with-hidden-veggies/",
+    "image": "/images/wordpress/94187950a6d5.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

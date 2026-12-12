@@ -1,0 +1,25 @@
+{
+  "name": "Structural Gingerbread for Building",
+  "summary": "",
+  "type": "food",
+  "servings": "1",
+  "servings_unit": "",
+  "prep_time": "20",
+  "cook_time": "15",
+  "total_time": "1",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [],
+    "cuisine": [],
+    "keyword": []
+  },
+  "equipment": [],
+  "ingredients": [],
+  "instructions": [],
+  "notes": "",
+  "nutrition": [],
+  "image_url": "/images/wordpress/b740cc9ba5c6.jpg",
+  "wordpressId": 170,
+  "schemaVersion": 1
+}

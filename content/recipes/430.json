@@ -1,0 +1,439 @@
+{
+  "name": "Shortcut Chicken Parmesan",
+  "summary": "<p>This Shortcut Chicken Parmesan is exactly the kind of dinner that saves a weeknight: crispy chicken, melty cheese, and warm marinara without a huge mess or a long prep session.</p>\n<p>Using thin chicken cutlets, jarred marinara, pre-shredded mozzarella, and seasoned breadcrumbs keeps everything practical and fast. It still delivers all the cozy chicken parm flavor you want, but in a version that feels manageable even on a busy night.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "10",
+  "cook_time": "20",
+  "total_time": "30",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 349,
+        "name": "Italian-American",
+        "slug": "italian-american",
+        "term_group": 0,
+        "term_taxonomy_id": 349,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 297,
+        "name": "6:15 dinner",
+        "slug": "615-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 297,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 9,
+        "filter": "raw"
+      },
+      {
+        "term_id": 353,
+        "name": "baked chicken parm",
+        "slug": "baked-chicken-parm",
+        "term_group": 0,
+        "term_taxonomy_id": 353,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 351,
+        "name": "easy chicken parmesan",
+        "slug": "easy-chicken-parmesan",
+        "term_group": 0,
+        "term_taxonomy_id": 351,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 296,
+        "name": "quick family dinner",
+        "slug": "quick-family-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 296,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 350,
+        "name": "shortcut chicken parmesan",
+        "slug": "shortcut-chicken-parmesan",
+        "term_group": 0,
+        "term_taxonomy_id": 350,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 352,
+        "name": "weeknight chicken parmesan",
+        "slug": "weeknight-chicken-parmesan",
+        "term_group": 0,
+        "term_taxonomy_id": 352,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 333,
+      "amount": "",
+      "name": "large oven-safe skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 334,
+      "amount": "",
+      "name": "shallow bowls",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 335,
+      "amount": "",
+      "name": "tongs",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 275,
+      "amount": "",
+      "name": "measuring cups",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 336,
+      "amount": "",
+      "name": "oven",
+      "notes": "",
+      "uid": 4
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 thin chicken cutlets",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 337
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- Salt and black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 338
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup Italian-seasoned breadcrumbs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 339
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup grated Parmesan cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 340
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 egg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 341
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 342
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 343
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 cups marinara sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 344
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 cups shredded mozzarella cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 345
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup grated Parmesan cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 340
+        }
+      ],
+      "name": "Chicken Parmesan",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- Chopped fresh basil or parsley",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 346
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- Cooked spaghetti or pasta",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 347
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- Caesar salad or green salad",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 348
+        }
+      ],
+      "name": "Optional for Serving",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oven to 425°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Season the chicken cutlets lightly with salt and black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>In a shallow bowl, mix the breadcrumbs with 1/4 cup grated Parmesan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>In a second shallow bowl, whisk together the egg and 1 tablespoon water.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Dip each chicken cutlet in the egg mixture, then coat it in the breadcrumb mixture.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Heat the olive oil in a large oven-safe skillet over medium-high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Cook the chicken for about 3 minutes per side, until golden brown.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Spoon the marinara sauce around and lightly over the chicken.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Top the chicken with the mozzarella and remaining 1/4 cup Parmesan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Transfer the skillet to the oven and bake for 8 to 10 minutes, until the chicken is cooked through to 165°F and the cheese is melted and bubbly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Top with basil or parsley if desired and serve hot.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: classic comfort food made easier for a busy weeknight.</p>\n<p>6:15 shortcut: use thin-sliced chicken breasts, jarred marinara, pre-shredded mozzarella, and seasoned breadcrumbs.</p>\n<p>Even-faster variation: use frozen breaded chicken cutlets, bake according to package directions, then add sauce and cheese for the last 5 minutes.</p>\n<p>Suggested sides: bagged Caesar salad, pasta with extra marinara, garlic bread, or microwaved green beans.</p>\n<p>Suggested featured image filename: shortcut-chicken-parmesan-approved-featured.png</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/b9d51862b4ff.png",
+  "wordpressId": 430,
+  "schemaVersion": 1
+}

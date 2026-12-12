@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 475,
+  "slug": "green-chile-chicken-enchilada-casserole",
+  "title": "Green Chile Chicken Enchilada Casserole",
+  "date": "2026-08-22T15:52:46",
+  "modified": "2026-08-25T22:40:09",
+  "originalUrl": "https://worththemesskitchen.com/green-chile-chicken-enchilada-casserole/",
+  "categories": [
+    358,
+    103,
+    98
+  ],
+  "tags": [
+    303,
+    487,
+    468,
+    486,
+    488,
+    467
+  ],
+  "recipeIds": [
+    473
+  ],
+  "images": {
+    "hero": "/images/wordpress/1564d855f296.png",
+    "heroAlt": "Green Chile Chicken Enchilada Casserole recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Green Chile Chicken Enchilada Casserole | Worth the Mess Kitchen",
+    "description": "Make green chile chicken enchilada casserole with tortillas, tender chicken, cheese, and a creamy shortcut sauce for an easy dinner.",
+    "socialImage": "/images/wordpress/1564d855f296.png"
+  },
+  "discovery": {
+    "id": 475,
+    "title": "Green Chile Chicken Enchilada Casserole",
+    "url": "https://worththemesskitchen.com/green-chile-chicken-enchilada-casserole/",
+    "image": "/images/wordpress/50fe69c99d30.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

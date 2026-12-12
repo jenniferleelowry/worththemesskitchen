@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 318,
+  "slug": "small-batch-hummingbird-cake",
+  "title": "Small-Batch Hummingbird Cake",
+  "date": "2026-08-20T17:29:12",
+  "modified": "2026-11-26T15:10:15",
+  "originalUrl": "https://worththemesskitchen.com/small-batch-hummingbird-cake/",
+  "categories": [
+    101,
+    100,
+    98,
+    99
+  ],
+  "tags": [
+    1505,
+    1504,
+    1506,
+    1374,
+    1503
+  ],
+  "recipeIds": [
+    283
+  ],
+  "images": {
+    "hero": "/images/wordpress/6783d07ded19.png",
+    "heroAlt": "Small-Batch Hummingbird Cake recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Small-Batch Hummingbird Cake | Worth the Mess Kitchen",
+    "description": "A small-batch hummingbird cake with banana, pineapple, toasted pecans, soft spice, and cream cheese frosting.",
+    "socialImage": "/images/wordpress/6783d07ded19.png"
+  },
+  "discovery": {
+    "id": 318,
+    "title": "Small-Batch Hummingbird Cake",
+    "url": "https://worththemesskitchen.com/small-batch-hummingbird-cake/",
+    "image": "/images/wordpress/426bd00467da.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

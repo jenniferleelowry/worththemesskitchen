@@ -1,0 +1,534 @@
+{
+  "name": "Winner Winner Chicken Dinner",
+  "summary": "<p>A celebration dinner should feel special without requiring you to miss half the evening in the kitchen. This crisp-skinned roast chicken gets a champagne-shallot pan sauce that makes a familiar dinner feel properly occasion-worthy.</p>\n<p>Crisp-skinned herb-roasted chicken served with a champagne-shallot pan sauce. It is celebratory without being fussy, and the sauce makes an ordinary roast chicken feel worthy of election-night victory.</p>\n<p>*Because subtlety has no place in an election-night celebration.*</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "15",
+  "cook_time": "40",
+  "total_time": "55",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 5,
+        "name": "Main Course",
+        "slug": "main-course",
+        "term_group": 0,
+        "term_taxonomy_id": 5,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1161,
+        "name": "champagne chicken",
+        "slug": "champagne-chicken",
+        "term_group": 0,
+        "term_taxonomy_id": 1161,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1164,
+        "name": "champagne shallot sauce",
+        "slug": "champagne-shallot-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 1164,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1162,
+        "name": "chicken dinner",
+        "slug": "chicken-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 1162,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1165,
+        "name": "crispy skin chicken",
+        "slug": "crispy-skin-chicken",
+        "term_group": 0,
+        "term_taxonomy_id": 1165,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1163,
+        "name": "election night dinner",
+        "slug": "election-night-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 1163,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1160,
+        "name": "roast chicken",
+        "slug": "roast-chicken",
+        "term_group": 0,
+        "term_taxonomy_id": 1160,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 333,
+      "amount": "",
+      "name": "large oven-safe skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 335,
+      "amount": "",
+      "name": "tongs",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 256,
+      "amount": "",
+      "name": "chef's knife",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 430,
+      "amount": "",
+      "name": "whisk",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 1040,
+      "amount": "",
+      "name": "instant-read thermometer",
+      "notes": "",
+      "uid": 5
+    },
+    {
+      "id": 1133,
+      "amount": "",
+      "name": "measuring cups and spoons",
+      "notes": "",
+      "uid": 6
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "4",
+          "unit": "",
+          "name": "bone-in",
+          "notes": "skin-on chicken thighs",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1153
+        },
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "",
+          "name": "bone-in",
+          "notes": "skin-on chicken breasts",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1153
+        },
+        {
+          "uid": 3,
+          "amount": "1 1/2",
+          "unit": "teaspoons",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 226
+        },
+        {
+          "uid": 4,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 432
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 228
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "chopped fresh thyme",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1154
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "chopped fresh parsley",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1155
+        },
+        {
+          "uid": 8,
+          "amount": "2",
+          "unit": "",
+          "name": "shallots",
+          "notes": "halved",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1156
+        },
+        {
+          "uid": 9,
+          "amount": "4",
+          "unit": "",
+          "name": "garlic cloves",
+          "notes": "lightly crushed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 36
+        }
+      ],
+      "name": "Chicken",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 117
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "",
+          "name": "small shallot",
+          "notes": "finely minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1157
+        },
+        {
+          "uid": 12,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "dry sparkling wine",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1158
+        },
+        {
+          "uid": 13,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "chicken stock",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1159
+        },
+        {
+          "uid": 14,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "Dijon mustard",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 964
+        },
+        {
+          "uid": 15,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "heavy cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 60
+        },
+        {
+          "uid": 16,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "cold unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 132
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "Salt and black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 338
+        }
+      ],
+      "name": "Champagne-Shallot Sauce",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oven to 425°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Pat the chicken very dry. Season with salt, pepper, thyme, and parsley.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Heat the olive oil in a large oven-safe skillet over medium-high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Place the chicken skin-side down and cook without moving until the skin is deeply golden, about 6 to 8 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Turn the chicken. Add the halved shallots and garlic to the skillet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Transfer the skillet to the oven and roast until the chicken reaches 165°F in the thickest part, about 18 to 25 minutes depending on the pieces.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Transfer the chicken to a platter and loosely tent with foil.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Pour off all but about 1 tablespoon of fat from the skillet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Add 1 tablespoon butter and the minced shallot. Cook over medium heat for 1 to 2 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Add the sparkling wine and scrape up the browned bits. Simmer until reduced by roughly half.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Add the chicken stock and Dijon. Simmer for 3 to 4 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Stir in the cream, then remove from the heat and whisk in the cold butter.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Taste and adjust seasoning. Spoon the sauce around the chicken and serve.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/2b964884edad.png",
+  "wordpressId": 925,
+  "schemaVersion": 1
+}

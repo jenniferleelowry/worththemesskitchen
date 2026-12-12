@@ -1,0 +1,276 @@
+{
+  "name": "The Landslide",
+  "summary": "<p>Election night calls for something festive, fast, and easy to refill between result checks. The Landslide is a bright sparkling cocktail made with gin, elderflower, lemon, and dry bubbles—celebratory without becoming cloying.</p>\n<p>A bright, celebratory election-night cocktail with gin, elderflower, lemon, and sparkling wine. It is festive without being syrupy and easy enough to assemble while watching returns roll in.</p>\n<p>*Pairs beautifully with premature confidence.*</p>",
+  "type": "food",
+  "servings": "1",
+  "servings_unit": "cocktail",
+  "prep_time": "5",
+  "cook_time": "0",
+  "total_time": "5",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 576,
+        "name": "Cocktail",
+        "slug": "cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 576,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1205,
+        "name": "celebration cocktail",
+        "slug": "celebration-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1205,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1204,
+        "name": "elderflower cocktail",
+        "slug": "elderflower-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1204,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1201,
+        "name": "election night cocktail",
+        "slug": "election-night-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1201,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1203,
+        "name": "gin cocktail",
+        "slug": "gin-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1203,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1202,
+        "name": "sparkling wine cocktail",
+        "slug": "sparkling-wine-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1202,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1206,
+        "name": "The Landslide",
+        "slug": "the-landslide",
+        "term_group": 0,
+        "term_taxonomy_id": 1206,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 564,
+      "amount": "",
+      "name": "cocktail shaker",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 1193,
+      "amount": "",
+      "name": "jigger or measuring cup",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 1194,
+      "amount": "",
+      "name": "strainer",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 1195,
+      "amount": "",
+      "name": "coupe or champagne flute",
+      "notes": "",
+      "uid": 3
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "ounce",
+          "name": "gin",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 1196,
+          "id": 1197
+        },
+        {
+          "uid": 2,
+          "amount": "1/2",
+          "unit": "ounce",
+          "name": "elderflower liqueur",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 1196,
+          "id": 1198
+        },
+        {
+          "uid": 3,
+          "amount": "1/2",
+          "unit": "ounce",
+          "name": "fresh lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 1196,
+          "id": 1048
+        },
+        {
+          "uid": 4,
+          "amount": "3",
+          "unit": "ounces",
+          "name": "chilled dry sparkling wine",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 1199
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "",
+          "name": "lemon twist",
+          "notes": "for garnish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1200
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Add the gin, elderflower liqueur, and lemon juice to a cocktail shaker filled with ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Shake for about 10 seconds, until well chilled.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Strain into a coupe or flute.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Top with sparkling wine.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Garnish with a lemon twist and serve immediately.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/13dd45b9375b.png",
+  "wordpressId": 939,
+  "schemaVersion": 1
+}

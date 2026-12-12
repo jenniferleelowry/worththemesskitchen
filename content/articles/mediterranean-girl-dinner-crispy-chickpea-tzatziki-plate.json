@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 596,
+  "slug": "mediterranean-girl-dinner-crispy-chickpea-tzatziki-plate",
+  "title": "Mediterranean Girl Dinner: Crispy Chickpea + Tzatziki Plate",
+  "date": "2026-08-27T23:04:26",
+  "modified": "2026-11-26T15:10:01",
+  "originalUrl": "https://worththemesskitchen.com/mediterranean-girl-dinner-crispy-chickpea-tzatziki-plate/",
+  "categories": [
+    100,
+    103,
+    98
+  ],
+  "tags": [
+    1496,
+    1495,
+    662,
+    1492,
+    1497
+  ],
+  "recipeIds": [
+    594
+  ],
+  "images": {
+    "hero": "/images/wordpress/3e044db37cd5.png",
+    "heroAlt": "Mediterranean Girl Dinner: Crispy Chickpea + Tzatziki Plate recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Mediterranean Girl Dinner: Crispy Chickpea + Tzatziki Plate - Worth the Mess Kitchen",
+    "description": "Girl Dinner does not have to mean a handful of crackers and whatever cheese happens to be left in the refrigerator.",
+    "socialImage": "/images/wordpress/3e044db37cd5.png"
+  },
+  "discovery": {
+    "id": 596,
+    "title": "Mediterranean Girl Dinner: Crispy Chickpea + Tzatziki Plate",
+    "url": "https://worththemesskitchen.com/mediterranean-girl-dinner-crispy-chickpea-tzatziki-plate/",
+    "image": "/images/wordpress/e9feaceaa0de.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

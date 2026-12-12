@@ -1,0 +1,326 @@
+{
+  "name": "Black Sesame No-Churn Ice Cream",
+  "summary": "<p>A no-churn black sesame ice cream with a deep toasted flavor, creamy condensed-milk base, and a salty-sweet finish. It is dramatic enough for a dinner-party dessert but simple enough to make in a loaf pan without an ice cream machine.</p>",
+  "type": "food",
+  "servings": "8",
+  "servings_unit": "scoops",
+  "prep_time": "20",
+  "cook_time": "5",
+  "total_time": "385",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 154,
+        "name": "Asian-inspired",
+        "slug": "asian-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 154,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 189,
+        "name": "black sesame ice cream",
+        "slug": "black-sesame-ice-cream",
+        "term_group": 0,
+        "term_taxonomy_id": 189,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 188,
+        "name": "black sesame no churn ice cream",
+        "slug": "black-sesame-no-churn-ice-cream",
+        "term_group": 0,
+        "term_taxonomy_id": 188,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 190,
+        "name": "no churn sesame ice cream",
+        "slug": "no-churn-sesame-ice-cream",
+        "term_group": 0,
+        "term_taxonomy_id": 190,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 182,
+      "amount": "",
+      "name": "skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 183,
+      "amount": "",
+      "name": "food processor",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 108,
+      "amount": "",
+      "name": "hand mixer",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 184,
+      "amount": "",
+      "name": "loaf pan",
+      "notes": "",
+      "uid": 3
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "black sesame seeds",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 185
+        },
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "honey",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 143
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "toasted sesame oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 149
+        },
+        {
+          "uid": 4,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "fine salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 113
+        }
+      ],
+      "name": "Sesame Base",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 5,
+          "amount": "2",
+          "unit": "cups",
+          "name": "cold heavy cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 186
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "",
+          "name": "14-ounce can sweetened condensed milk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 187
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "black sesame seeds",
+          "notes": "toasted, for topping",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 185
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "Flaky salt",
+          "notes": "for finishing",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 167
+        }
+      ],
+      "name": "Ice Cream",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Toast black sesame seeds in a dry skillet until fragrant, 3 to 5 minutes. Cool slightly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Process sesame seeds, honey, sesame oil, and salt until the mixture becomes a rough paste.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Whisk condensed milk, vanilla, and sesame paste until smooth.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Whip cold cream to firm peaks.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Fold one third of the whipped cream into the sesame mixture, then fold in the rest.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Spread into a loaf pan and top with sesame seeds.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Cover and freeze until scoopable, at least 6 hours.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Finish scoops with a tiny pinch of flaky salt.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>This has already been tested through the posting flow once. Use final photos and any taste notes before republishing or updating.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/4829a07ecf36.png",
+  "wordpressId": 289,
+  "schemaVersion": 1
+}

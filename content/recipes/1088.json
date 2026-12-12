@@ -1,0 +1,271 @@
+{
+  "name": "Sausage and Fennel Cornbread Stuffing",
+  "summary": "<p>A savory Thanksgiving stuffing featuring buttermilk cornbread, sweet Italian sausage, fresh fennel, thyme and tarragon, baked until golden on top and tender underneath.</p>\n<ul><li>Prep time: 25 minutes</li><li>Cook time: 1 hour 35 minutes</li><li>Total time: 2 hours</li><li>Servings: 10–12 (estimated side-dish portions)</li><li>Course: Side Dish</li><li>Cuisine: American</li><li>Keywords: Thanksgiving, cornbread stuffing, sausage stuffing, fennel, holiday side dish, make-ahead</li></ul>",
+  "type": "food",
+  "servings": "0",
+  "servings_unit": "",
+  "prep_time": "0",
+  "cook_time": "0",
+  "total_time": "0",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [],
+    "cuisine": [],
+    "keyword": []
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "7",
+          "unit": "cups",
+          "name": "coarsely crumbled buttermilk cornbread",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1435
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "pound",
+          "name": "sweet Italian sausage",
+          "notes": "casings removed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 227,
+          "id": 1436
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "½ cup unsalted butter (1 stick)",
+          "notes": "divided, plus extra for greasing the baking dish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1437
+        },
+        {
+          "uid": 4,
+          "amount": "2",
+          "unit": "",
+          "name": "medium onions",
+          "notes": "finely chopped (about 2 cups)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1438
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "1½ pounds fresh fennel (about 2 medium fennel bulbs before trimming)",
+          "notes": "stalks removed and bulbs coarsely chopped",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1439
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "½ teaspoon salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1440
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "¼ teaspoon ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1441
+        },
+        {
+          "uid": 8,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "fennel seeds",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 1442
+        },
+        {
+          "uid": 9,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "dried thyme",
+          "notes": "crumbled",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 1443
+        },
+        {
+          "uid": 10,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "dried tarragon",
+          "notes": "crumbled",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 1444
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "cup",
+          "name": "turkey giblet stock or low-sodium chicken broth",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1445
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Preheat the oven to 325°F. Grease a shallow 3- to 3½-quart baking dish with butter.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Divide the crumbled cornbread between two shallow baking pans. Toast for about 15 minutes, until dry and lightly golden. Allow to cool, then place in a large mixing bowl.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Heat a dry skillet over medium heat. Add the sausage and break it into small pieces as it cooks. Cook until browned and fully cooked through, approximately 6–8 minutes. Use a slotted spoon to transfer the sausage to the bowl with the cornbread.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Melt 6 tablespoons of butter in the skillet over medium heat. Add the onions, chopped fennel, salt and pepper. Cook for 10–15 minutes, stirring frequently, until softened.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Finely grind the fennel seeds. Stir them into the vegetables along with the thyme and tarragon and cook for another minute, until fragrant.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Add the vegetable mixture to the cornbread and sausage. Gently toss until evenly distributed, taking care not to crush the cornbread excessively.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Transfer the mixture to the prepared baking dish. Drizzle the stock evenly over the stuffing. Cut the remaining 2 tablespoons of butter into small pieces and scatter them over the top.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Cover with foil and bake on the middle oven rack for 30 minutes. Remove the foil and continue baking for approximately 30 minutes, until golden brown and the center reaches 165°F.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Serve warm.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<ul>\n<li>Use savory or lightly sweetened buttermilk cornbread according to your preference.</li>\n<li>Make ahead: Toast the cornbread and cook the sausage and vegetable mixture in advance. Cool and refrigerate the cooked components separately, then assemble with the stock just before baking. Allow extra baking time if the ingredients are cold.</li>\n<li>The recipe is designed to be baked separately from the turkey.</li>\n<li>Prep time, total time and serving count are editorial estimates.</li>\n</ul>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/956e525997c0.png",
+  "wordpressId": 1088,
+  "schemaVersion": 1
+}

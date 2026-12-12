@@ -1,0 +1,503 @@
+{
+  "name": "Sesame-Crusted Sea Bass with Braised Baby Bok Choy and Sauce Verte",
+  "summary": "<p>The September 2026 White House state dinner paired sesame-crusted sea bass with braised baby bok choy, roasted eggplant, and sauce verte. This home version skips the eggplant and uses a bright blended herb sauce. Cook the skin-on fish mostly on its skin side, then briefly turn it to toast the sesame crust. This is an original adaptation, not the White House kitchen&#x27;s recipe.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "20",
+  "cook_time": "15",
+  "total_time": "35",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 5,
+        "name": "Main Course",
+        "slug": "main-course",
+        "term_group": 0,
+        "term_taxonomy_id": 5,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1050,
+        "name": "Chinese-inspired",
+        "slug": "chinese-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 1050,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 792,
+        "name": "French-Inspired",
+        "slug": "french-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 792,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1052,
+        "name": "baby bok choy",
+        "slug": "baby-bok-choy",
+        "term_group": 0,
+        "term_taxonomy_id": 1052,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1053,
+        "name": "sauce verte",
+        "slug": "sauce-verte",
+        "term_group": 0,
+        "term_taxonomy_id": 1053,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1051,
+        "name": "sesame-crusted sea bass",
+        "slug": "sesame-crusted-sea-bass",
+        "term_group": 0,
+        "term_taxonomy_id": 1051,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1054,
+        "name": "skin-on fish",
+        "slug": "skin-on-fish",
+        "term_group": 0,
+        "term_taxonomy_id": 1054,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1055,
+        "name": "state dinner inspired",
+        "slug": "state-dinner-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 1055,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 1036,
+      "amount": "",
+      "name": "nonstick skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 1037,
+      "amount": "",
+      "name": "large skillet with lid",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 1038,
+      "amount": "",
+      "name": "small blender or immersion blender",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 1039,
+      "amount": "",
+      "name": "fish spatula",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 1040,
+      "amount": "",
+      "name": "instant-read thermometer",
+      "notes": "",
+      "uid": 4
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "4",
+          "unit": "",
+          "name": "skin-on sea bass fillets (5–6 ounces each)",
+          "notes": "pin bones removed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1041
+        },
+        {
+          "uid": 2,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "white sesame seeds",
+          "notes": "or a mix of white and black",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1042
+        },
+        {
+          "uid": 3,
+          "amount": "3/4",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "neutral oil",
+          "notes": "such as avocado oil",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 45
+        }
+      ],
+      "name": "Fish",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 6,
+          "amount": "4",
+          "unit": "",
+          "name": "–6 baby bok choy",
+          "notes": "halved lengthwise",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1043
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "neutral oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 45
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "",
+          "name": "garlic clove",
+          "notes": "finely minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 933
+        },
+        {
+          "uid": 9,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "low-sodium vegetable or chicken broth",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1044
+        },
+        {
+          "uid": 10,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 54
+        }
+      ],
+      "name": "Baby bok choy",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "packed flat-leaf parsley leaves",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1045
+        },
+        {
+          "uid": 12,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "chopped chives",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1046
+        },
+        {
+          "uid": 13,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "finely minced shallot",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1030
+        },
+        {
+          "uid": 14,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "finely grated lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1047
+        },
+        {
+          "uid": 15,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "fresh lemon juice",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1048
+        },
+        {
+          "uid": 16,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "extra-virgin olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 672
+        },
+        {
+          "uid": 17,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        },
+        {
+          "uid": 18,
+          "amount": "1",
+          "unit": "",
+          "name": "–2 teaspoons cold water",
+          "notes": "only if needed for blending",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1049
+        }
+      ],
+      "name": "Sauce verte",
+      "uid": 2
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p><strong>Blend the sauce.</strong> Combine parsley, chives, shallot, lemon zest, lemon juice, olive oil, and salt in a narrow cup or small blender. Blend until mostly smooth and bright green. Add cold water 1 teaspoon at a time only if needed. Taste for lemon and salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p><strong>Prepare the bok choy.</strong> Rinse between the leaves and dry well. Heat its oil in a large skillet over medium-high heat. Sear cut-side down for 2–3 minutes. Add garlic to an open spot for about 20 seconds, then pour in broth. Cover and cook 2–3 minutes, until tender-crisp. Season and keep warm.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p><strong>Crust the fish.</strong> Pat the fillets thoroughly dry, especially the skin. Season both sides with salt and pepper. Press the flesh side into the sesame seeds; leave the skin bare.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p><strong>Cook skin-side down.</strong> Heat the fish oil in a nonstick or well-seasoned skillet over medium heat. Add fish skin-side down, pressing gently with a spatula for the first 15–20 seconds. Cook about 5–7 minutes for average-thickness fillets, until the skin is crisp and the sides are mostly opaque.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p><strong>Toast the crust.</strong> Flip carefully and cook sesame-side down for 1–2 minutes, until golden. For a thick fillet, flip back skin-side down and finish gently, or use a 350°F oven. Timing depends on thickness; 145°F in the thickest part is the food-safety benchmark.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p><strong>Serve.</strong> Place fish skin-side down, sesame-side up, beside the bok choy. Spoon the blended sauce around the fish so its crust stays crisp.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>- <strong>Fish-counter substitution:</strong> If you buy thick Chilean sea bass, allow considerably more time at gentle heat, or finish the seared fillets in a 350°F oven until cooked through. Keep an eye on the sesame crust.<br />- <strong>Make ahead:</strong> Blend the sauce up to 4 hours ahead and refrigerate; bring to room temperature and stir before serving. Wash, halve, and dry bok choy earlier in the day. Mince garlic and measure broth. Crust and cook the fish just before serving.<br />- <strong>One skillet:</strong> Cook the bok choy first, hold loosely covered on a warm plate, and wipe the skillet dry before cooking fish.<br />- <strong>Serving idea:</strong> Steamed rice makes this a more substantial meal.<br /><strong>Menu inspiration:</strong> <a href=\"https://www.whitehouse.gov/briefings-statements/2026/09/first-lady-melania-trump-releases-details-on-the-state-dinner-with-his-excellency-xi-jinping-president-of-the-peoples-republic-of-china-and-madame-peng-liyuan/\">The White House state dinner menu, September 24, 2026</a>.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/824e74c4a70d.png",
+  "wordpressId": 868,
+  "schemaVersion": 1
+}

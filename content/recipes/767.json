@@ -1,0 +1,657 @@
+{
+  "name": "Brown Butter Apple Fritter Snack Cake",
+  "summary": "<p>Apple fritters are one of those things that feel instantly nostalgic: warm apples, cinnamon, fried edges, and a glaze that somehow always ends up on your fingers. This snack cake takes everything I love about an apple fritter and turns it into something easier to make at home. Brown butter gives the cake a deeper, nuttier flavor, the apples stay soft and jammy, and a cinnamon-brown sugar swirl runs through the middle and across the top. It is casual enough for an afternoon snack, but good enough to put out for brunch or dessert. Basically, it is apple fritter energy without standing over a pot of hot oil.</p>",
+  "type": "food",
+  "servings": "9",
+  "servings_unit": "",
+  "prep_time": "25",
+  "cook_time": "40",
+  "total_time": "65",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 951,
+        "name": "Baking",
+        "slug": "baking",
+        "term_group": 0,
+        "term_taxonomy_id": 951,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [],
+    "keyword": []
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "10",
+          "unit": "tablespoons",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 117
+        },
+        {
+          "uid": 2,
+          "amount": "1 3/4",
+          "unit": "cups",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 51
+        },
+        {
+          "uid": 3,
+          "amount": "1 1/2",
+          "unit": "teaspoons",
+          "name": "baking powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 131
+        },
+        {
+          "uid": 4,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "baking soda",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 87
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "ground cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 88
+        },
+        {
+          "uid": 7,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "ground nutmeg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 945
+        },
+        {
+          "uid": 8,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 43
+        },
+        {
+          "uid": 9,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "light brown sugar",
+          "notes": "packed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 946
+        },
+        {
+          "uid": 10,
+          "amount": "2",
+          "unit": "",
+          "name": "large eggs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 947
+        },
+        {
+          "uid": 11,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 47
+        },
+        {
+          "uid": 12,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "sour cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 175
+        },
+        {
+          "uid": 13,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "whole milk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 948
+        }
+      ],
+      "name": "For the Brown Butter Cake",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 14,
+          "amount": "2",
+          "unit": "",
+          "name": "medium apples",
+          "notes": "peeled, cored, and diced small",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 949
+        },
+        {
+          "uid": 15,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 117
+        },
+        {
+          "uid": 16,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 79
+        },
+        {
+          "uid": 17,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "ground cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 88
+        },
+        {
+          "uid": 18,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 129
+        },
+        {
+          "uid": 19,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        }
+      ],
+      "name": "For the Apple Filling",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 20,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "light brown sugar",
+          "notes": "packed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 946
+        },
+        {
+          "uid": 21,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "ground cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 88
+        },
+        {
+          "uid": 22,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 51
+        },
+        {
+          "uid": 23,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "melted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 177
+        }
+      ],
+      "name": "For the Cinnamon Swirl",
+      "uid": 2
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 24,
+          "amount": "1",
+          "unit": "cup",
+          "name": "powdered sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 118
+        },
+        {
+          "uid": 25,
+          "amount": "1 1/2",
+          "unit": "",
+          "name": "to 2 tablespoons milk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 950
+        },
+        {
+          "uid": 26,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 27,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        }
+      ],
+      "name": "For the Glaze",
+      "uid": 3
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Place the 10 tablespoons of butter in a light-colored saucepan over medium heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Cook, swirling occasionally, until the butter foams and the milk solids turn golden brown and smell nutty, about 5 to 7 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Immediately pour the browned butter into a heatproof bowl, scraping in all of the browned bits. Let cool for 10 to 15 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>In a skillet over medium heat, melt 1 tablespoon butter.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Add the diced apples, brown sugar, cinnamon, lemon juice, and a pinch of salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Cook for 5 to 7 minutes, stirring occasionally, until the apples are just tender and glossy but still hold their shape.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Set aside to cool slightly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Preheat the oven to 350°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Grease an 8-inch square baking pan and line it with parchment paper, leaving a little overhang on two sides.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>In a medium bowl, whisk together the flour, baking powder, baking soda, salt, cinnamon, and nutmeg.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>In a large bowl, whisk together the cooled brown butter, granulated sugar, brown sugar, eggs, and vanilla until smooth.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Whisk in the sour cream and milk.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Add the dry ingredients and fold just until combined. Do not overmix.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>In a small bowl, stir together the brown sugar, cinnamon, flour, and melted butter until it forms a thick, spoonable paste.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>Spread half of the cake batter into the prepared pan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Scatter half of the cooked apples over the batter.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>Drop small spoonfuls of half of the cinnamon swirl over the apples.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>Spread the remaining batter on top, then add the rest of the apples and the remaining cinnamon swirl.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 19,
+          "name": "",
+          "text": "<p>Use the tip of a knife to gently swirl the top once or twice. Do not overmix the layers.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 20,
+          "name": "",
+          "text": "<p>Bake for 36 to 42 minutes, or until the center is set and a toothpick inserted into the cake comes out with a few moist crumbs but no wet batter.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 21,
+          "name": "",
+          "text": "<p>Let the cake cool in the pan for about 20 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 22,
+          "name": "",
+          "text": "<p>Whisk together the powdered sugar, milk, vanilla, and salt until smooth.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 23,
+          "name": "",
+          "text": "<p>The glaze should be pourable but not watery.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 24,
+          "name": "",
+          "text": "<p>Drizzle it over the cake while the cake is still slightly warm so some of it melts into the cinnamon-apple top.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 25,
+          "name": "",
+          "text": "<p>Let the glaze set for 10 to 15 minutes before slicing.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Best apples: Honeycrisp, Pink Lady, Braeburn, or Granny Smith all work well because they hold their shape while baking.</p>\n<p>Brown butter matters: Do not skip the browned bits at the bottom of the pan. They carry most of the nutty flavor.</p>\n<p>Do not overcook the apples: They will continue cooking in the cake, so stop once they are just tender.</p>\n<p>Make ahead: The cake keeps well covered at room temperature for 2 days or refrigerated for up to 4 days.</p>\n<p>Reheating: A slice warmed for about 10 seconds in the microwave brings back the soft apple-fritter feel.</p>\n<p>Glaze consistency: Add milk a teaspoon at a time. You want a thick glaze that settles into the top instead of disappearing into the cake.</p>\n<p>Pan size: An 8-inch square pan gives a taller, more snack-cake-like result. A 9-inch square pan will bake a little faster.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/27106e4a2ce4.png",
+  "wordpressId": 767,
+  "schemaVersion": 1
+}

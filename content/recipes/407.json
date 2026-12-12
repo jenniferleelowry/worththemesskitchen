@@ -1,0 +1,358 @@
+{
+  "name": "Wholesome Bean Salad With Salsa Macha",
+  "summary": "<p>A wholesome bean salad with creamy beans, crunchy vegetables, herbs, lime, and smoky salsa macha. It is meal-prep friendly but louder and more interesting than a standard vinaigrette bean salad.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "lunch servings",
+  "prep_time": "20",
+  "cook_time": "0",
+  "total_time": "20",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 265,
+        "name": "Lunch",
+        "slug": "lunch",
+        "term_group": 0,
+        "term_taxonomy_id": 265,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 266,
+        "name": "Mexican-inspired",
+        "slug": "mexican-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 266,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 269,
+        "name": "meal prep bean salad",
+        "slug": "meal-prep-bean-salad",
+        "term_group": 0,
+        "term_taxonomy_id": 269,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 268,
+        "name": "salsa macha bean salad",
+        "slug": "salsa-macha-bean-salad",
+        "term_group": 0,
+        "term_taxonomy_id": 268,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 267,
+        "name": "wholesome bean salad salsa macha",
+        "slug": "wholesome-bean-salad-salsa-macha",
+        "term_group": 0,
+        "term_taxonomy_id": 267,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 65,
+      "amount": "",
+      "name": "Mixing bowl",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 255,
+      "amount": "",
+      "name": "jar",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 256,
+      "amount": "",
+      "name": "chef's knife",
+      "notes": "",
+      "uid": 2
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "",
+          "name": "15-ounce can chickpeas",
+          "notes": "drained and rinsed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 257
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "",
+          "name": "15-ounce can cannellini beans",
+          "notes": "drained and rinsed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 258
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "cup",
+          "name": "chopped cucumber",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 232
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "cup",
+          "name": "cherry tomatoes",
+          "notes": "halved",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 233
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "corn kernels",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 259
+        },
+        {
+          "uid": 6,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "diced red onion",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 260
+        },
+        {
+          "uid": 7,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "chopped cilantro",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 261
+        },
+        {
+          "uid": 8,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "crumbled cotija or feta",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 262
+        }
+      ],
+      "name": "Salad",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 9,
+          "amount": "3",
+          "unit": "tablespoons",
+          "name": "salsa macha",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 263
+        },
+        {
+          "uid": 10,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "lime juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 264
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 228
+        },
+        {
+          "uid": 12,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "honey",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 143
+        },
+        {
+          "uid": 13,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        }
+      ],
+      "name": "Dressing",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Combine chickpeas, cannellini beans, cucumber, tomatoes, corn, red onion, cilantro, and cheese.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Whisk salsa macha, lime juice, olive oil, honey, and salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Pour dressing over salad and toss until everything is glossy.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Rest 15 minutes before serving so the beans absorb the dressing.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Taste and adjust lime, salt, or salsa macha.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>If using a very spicy salsa macha, start with 2 tablespoons and add more after resting.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/666ca37f2516.png",
+  "wordpressId": 407,
+  "schemaVersion": 1
+}

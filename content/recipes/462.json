@@ -1,0 +1,1007 @@
+{
+  "name": "Elizabeth Street–Style Singapore Noodles with Slow-Cooker Chipotle Pork",
+  "summary": "<p>Elizabeth Street Café is one of those Austin spots that somehow makes noodles feel glamorous. It’s a little French bakery, a little Vietnamese café, and exactly the kind of place where you can order a croissant and a spicy bowl of noodles without questioning any of your choices.<br/>Their Singapore noodles are the kind of dish that sticks with you: thin rice noodles, curry, shrimp, pork, egg, chiles, herbs, and just enough heat to keep you going back for another bite. This version is my own at-home spin, with smoky slow-cooker chipotle pork worked into the mix. It’s not a copy so much as a very enthusiastic tribute to one of my favorite Austin noodle bowls.</p>",
+  "type": "food",
+  "servings": "6",
+  "servings_unit": "servings",
+  "prep_time": "25",
+  "cook_time": "380",
+  "total_time": "405",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 5,
+        "name": "Main Course",
+        "slug": "main-course",
+        "term_group": 0,
+        "term_taxonomy_id": 5,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 154,
+        "name": "Asian-inspired",
+        "slug": "asian-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 154,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 470,
+        "name": "austin texas",
+        "slug": "austin-texas",
+        "term_group": 0,
+        "term_taxonomy_id": 470,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 456,
+        "name": "chipotle pork",
+        "slug": "chipotle-pork",
+        "term_group": 0,
+        "term_taxonomy_id": 456,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 458,
+        "name": "curry noodles",
+        "slug": "curry-noodles",
+        "term_group": 0,
+        "term_taxonomy_id": 458,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 469,
+        "name": "elizabeth street cafe",
+        "slug": "elizabeth-street-cafe",
+        "term_group": 0,
+        "term_taxonomy_id": 469,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 460,
+        "name": "family dinner",
+        "slug": "family-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 460,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 454,
+        "name": "rice vermicelli",
+        "slug": "rice-vermicelli",
+        "term_group": 0,
+        "term_taxonomy_id": 454,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 457,
+        "name": "shrimp noodles",
+        "slug": "shrimp-noodles",
+        "term_group": 0,
+        "term_taxonomy_id": 457,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 453,
+        "name": "Singapore noodles",
+        "slug": "singapore-noodles",
+        "term_group": 0,
+        "term_taxonomy_id": 453,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 455,
+        "name": "slow-cooker pork",
+        "slug": "slow-cooker-pork",
+        "term_group": 0,
+        "term_taxonomy_id": 455,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 459,
+        "name": "weeknight dinner",
+        "slug": "weeknight-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 459,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 3,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 138,
+      "amount": "",
+      "name": "slow cooker",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 273,
+      "amount": "",
+      "name": "large skillet",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 428,
+      "amount": "",
+      "name": "wok or very large skillet",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 65,
+      "amount": "",
+      "name": "Mixing bowl",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 429,
+      "amount": "",
+      "name": "small bowl",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 430,
+      "amount": "",
+      "name": "whisk",
+      "notes": "",
+      "uid": 5
+    },
+    {
+      "id": 335,
+      "amount": "",
+      "name": "tongs",
+      "notes": "",
+      "uid": 6
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 pound pork butt or pork shoulder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 431
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- Kosher salt",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- Black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 432
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon neutral oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 280
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 can chipotles in adobo",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 433
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 to 1 1/2 cups chicken broth",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 434
+        }
+      ],
+      "name": "For the Slow-Cooker Chipotle Pork",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon Madras curry powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 435
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 3/4 teaspoon ground turmeric",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 436
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 teaspoons fish sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 437
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon Sriracha",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 438
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon minced garlic",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 439
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 440
+        }
+      ],
+      "name": "For the Curry Sauce",
+      "uid": 26
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- 8 ounces thin rice vermicelli noodles",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 441
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 to 3 tablespoons neutral oil",
+          "notes": "divided",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 442
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 large white onion",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 443
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 jalapeño",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 444
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 Fresno chile or other mild red chile",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 445
+        },
+        {
+          "uid": 18,
+          "amount": "",
+          "unit": "",
+          "name": "- 12 medium shrimp",
+          "notes": "peeled and deveined",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 446
+        },
+        {
+          "uid": 19,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 large eggs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 447
+        },
+        {
+          "uid": 20,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 generous cup cilantro leaves and tender stems",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 448
+        },
+        {
+          "uid": 21,
+          "amount": "",
+          "unit": "",
+          "name": "- 6 scallions",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 449
+        },
+        {
+          "uid": 22,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 to 2 cups fresh watercress",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 450
+        },
+        {
+          "uid": 23,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 lime",
+          "notes": "cut into wedges",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 451
+        },
+        {
+          "uid": 24,
+          "amount": "",
+          "unit": "",
+          "name": "- Sriracha",
+          "notes": "for serving",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 452
+        },
+        {
+          "uid": 25,
+          "amount": "",
+          "unit": "",
+          "name": "---",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 20
+        }
+      ],
+      "name": "For the Singapore Noodles",
+      "uid": 27
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Season the pork butt generously on all sides with kosher salt and black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Heat 1 tablespoon neutral oil in a large skillet over medium-high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Add the pork and sear it on all sides until deeply browned. Take your time with this step. The pork does not need to cook through; the goal is to create a flavorful browned crust before it goes into the slow cooker.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Transfer the browned pork to the slow cooker.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Add the can of chipotles in adobo and pour in enough chicken broth to come partway up the sides of the pork, approximately 1 to 1 1/2 cups.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Cover and cook on **LOW for 4 to 6 hours**, or until the pork is very tender and pulls apart easily with a fork.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Remove the pork from the slow cooker and allow it to cool slightly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Shred the pork into large bite-size pieces or roughly chop it. Set aside until you are ready to make the noodles.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>&gt; **Make-Ahead Tip:** The pork can be cooked a day or two ahead and refrigerated. This makes the final Singapore noodles a very fast weeknight dinner.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    },
+    {
+      "instructions": [
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>In a small bowl, whisk together:</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>- Madras curry powder</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>- turmeric</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>- fish sauce</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>- Sriracha</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>- garlic</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>- water</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>Set the sauce aside while you prepare the remaining ingredients.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Madras Slurry",
+      "uid": 68
+    },
+    {
+      "instructions": [
+        {
+          "uid": 20,
+          "name": "",
+          "text": "<p>Place the rice vermicelli noodles in a large bowl.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 21,
+          "name": "",
+          "text": "<p>Cover them with very hot tap water and soak for about **5 minutes**, or just until the noodles are flexible and pliable.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 22,
+          "name": "",
+          "text": "<p>Do not fully cook the noodles at this stage. They will finish cooking in the skillet or wok.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 23,
+          "name": "",
+          "text": "<p>Drain the noodles very well.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 24,
+          "name": "",
+          "text": "<p>Wet noodles will steam instead of stir-fry, so allow as much excess water as possible to drain away.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Soaking the Noodles",
+      "uid": 69
+    },
+    {
+      "instructions": [
+        {
+          "uid": 26,
+          "name": "",
+          "text": "<p>Heat a large wok or very large skillet over high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 27,
+          "name": "",
+          "text": "<p>Add about 1 tablespoon neutral oil.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 28,
+          "name": "",
+          "text": "<p>Add the shredded or chopped chipotle pork in a single layer.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 29,
+          "name": "",
+          "text": "<p>Allow the pork to sit undisturbed for 2 to 3 minutes so that the edges become browned and slightly crispy.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 30,
+          "name": "",
+          "text": "<p>Stir and cook for another minute if needed.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 32,
+          "name": "",
+          "text": "<p>Add the sliced onion, jalapeño, and Fresno chile to the hot pan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 33,
+          "name": "",
+          "text": "<p>Stir-fry for approximately **3 to 5 minutes**, until the onion begins to soften and the vegetables develop some browned or lightly charred edges.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 34,
+          "name": "",
+          "text": "<p>The vegetables should still retain some texture.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 36,
+          "name": "",
+          "text": "<p>Add the shrimp to the skillet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 37,
+          "name": "",
+          "text": "<p>Cook for approximately **1 to 2 minutes per side**, just until the shrimp turn pink and are almost cooked through.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 38,
+          "name": "",
+          "text": "<p>Avoid overcooking them because they will remain in the skillet while the noodles finish.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 40,
+          "name": "",
+          "text": "<p>Add the drained rice noodles to the skillet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 41,
+          "name": "",
+          "text": "<p>Drizzle in another tablespoon of neutral oil if the pan seems dry.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 42,
+          "name": "",
+          "text": "<p>Using tongs or chopsticks, gently lift and toss the noodles with the pork, shrimp, onions, and peppers.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 43,
+          "name": "",
+          "text": "<p>If your skillet is not large enough to comfortably toss everything together, cook the noodles in two batches rather than overcrowding the pan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 45,
+          "name": "",
+          "text": "<p>Push the noodles and other ingredients toward the outside edges of the skillet, leaving an open area in the center.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 46,
+          "name": "",
+          "text": "<p>Crack the eggs directly into the center of the skillet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 47,
+          "name": "",
+          "text": "<p>Scramble the eggs against the hot surface until they are mostly cooked.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 48,
+          "name": "",
+          "text": "<p>Then toss the scrambled egg through the noodles so that small pieces of egg are distributed throughout the dish.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 50,
+          "name": "",
+          "text": "<p>Give the curry sauce another quick stir.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 51,
+          "name": "",
+          "text": "<p>Pour it evenly over the noodles.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 52,
+          "name": "",
+          "text": "<p>Using tongs, toss the noodles continuously until the sauce is evenly distributed and the rice noodles turn a rich golden-yellow color.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 53,
+          "name": "",
+          "text": "<p>Continue cooking for another **1 to 2 minutes**.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 54,
+          "name": "",
+          "text": "<p>Allow portions of the noodles to sit against the hot skillet for a few seconds at a time so they can develop a little wok-fried texture.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 56,
+          "name": "",
+          "text": "<p>Add most of the cilantro and scallions.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 57,
+          "name": "",
+          "text": "<p>Toss briefly, just until the herbs are distributed throughout the noodles.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 58,
+          "name": "",
+          "text": "<p>Taste the noodles before adding any additional salt. The fish sauce, chipotle pork, and cooking liquid already contribute a good amount of seasoning.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 60,
+          "name": "",
+          "text": "<p>Transfer the Singapore noodles to a large serving platter or shallow bowl.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Putting it all Together in the Wok!",
+      "uid": 70
+    },
+    {
+      "instructions": [
+        {
+          "uid": 62,
+          "name": "",
+          "text": "<p>- Remaining cilantro</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 63,
+          "name": "",
+          "text": "<p>- Remaining sliced scallions</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 64,
+          "name": "",
+          "text": "<p>- Fresh watercress</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 65,
+          "name": "",
+          "text": "<p>Serve with lime wedges and Sriracha on the side.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 66,
+          "name": "",
+          "text": "<p>Squeeze fresh lime over the noodles just before eating.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Top With:",
+      "uid": 71
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/fafdfc55a3c8.jpg",
+  "wordpressId": 462,
+  "schemaVersion": 1
+}

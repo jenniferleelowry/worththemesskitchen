@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 630,
+  "slug": "petit-beef-tenderloin-en-cro-te-with-berry-demi-glace",
+  "title": "Petit Beef Tenderloin En Croûte with Berry Demi-Glace",
+  "date": "2026-08-29T16:35:54",
+  "modified": "2026-08-30T17:36:35",
+  "originalUrl": "https://worththemesskitchen.com/petit-beef-tenderloin-en-cro-te-with-berry-demi-glace/",
+  "categories": [
+    103,
+    98
+  ],
+  "tags": [
+    743,
+    742,
+    744,
+    837,
+    747,
+    748,
+    746,
+    749,
+    745
+  ],
+  "recipeIds": [
+    628
+  ],
+  "images": {
+    "hero": "/images/wordpress/fccfb679b198.png",
+    "heroAlt": "Petit Beef Tenderloin En Croûte with Berry Demi-Glace recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Petit Beef Tenderloin En Croûte with Berry Demi-Glace - Worth the Mess Kitchen",
+    "description": "Make beef tenderloin en croûte with prosciutto, mushrooms, puff pastry, and berry demi-glace. A special-occasion take on Beef Wellington.",
+    "socialImage": "/images/wordpress/fccfb679b198.png"
+  },
+  "discovery": {
+    "id": 630,
+    "title": "Petit Beef Tenderloin En Croûte with Berry Demi-Glace",
+    "url": "https://worththemesskitchen.com/petit-beef-tenderloin-en-cro-te-with-berry-demi-glace/",
+    "image": "/images/wordpress/34e9c155d232.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

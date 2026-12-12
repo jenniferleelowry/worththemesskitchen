@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 172,
+  "slug": "gingerbread-for-humans",
+  "title": "Gingerbread for humans",
+  "date": "2026-01-14T13:13:27",
+  "modified": "2026-11-26T15:10:24",
+  "originalUrl": "https://worththemesskitchen.com/gingerbread-for-humans/",
+  "categories": [
+    106,
+    100,
+    22,
+    98
+  ],
+  "tags": [
+    1501,
+    1512,
+    1511
+  ],
+  "recipeIds": [
+    170
+  ],
+  "images": {
+    "hero": null,
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "Gingerbread for Humans | Worth the Mess Kitchen",
+    "description": "A playful gingerbread recipe made for people, not construction, with cozy spice, holiday flavor, and a softer bite.",
+    "socialImage": ""
+  },
+  "discovery": {
+    "id": 172,
+    "title": "Gingerbread for humans",
+    "url": "https://worththemesskitchen.com/gingerbread-for-humans/",
+    "image": "",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

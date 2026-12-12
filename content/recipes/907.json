@@ -1,0 +1,452 @@
+{
+  "name": "Rottnest-Inspired Ricotta, Leek, and Spinach Ravioli with Thyme Butter",
+  "summary": "<p>Some of my favorite ideas for Worth the Mess Kitchen come home with me from travels around the world. Earlier this spring, I visited Australia and took the ferry to Wadjemup / Rottnest Island, a small island off the coast of Western Australia. The beaches and the impossibly cute quokkas were memorable enough. I was also struck by how good the food was on this little island.</p>\n<p>At <a href=\"https://isolabarecibo.com.au/\">Isola Bar e Cibo</a>, I had a ravioli dish I kept thinking about after the trip: creamy ricotta, sweet leek, and spinach inside tender pasta, with zucchini, thyme butter, and a smoky cheese finish. This is my home-kitchen interpretation of that memory, using U.S. measurements and ingredients I can find here. It is inspired by the dish I ate, not the restaurant&#x27;s recipe.</p>\n<p>The filling is gentle and creamy; the thyme butter, tender zucchini, and smoked scamorza bring the contrast. Making the pasta is a project, but the filling can be prepared ahead and the finished ravioli can go straight into the freezer. When you want that restaurant-dinner feeling at home, this one is worth the mess.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "105",
+  "cook_time": "15",
+  "total_time": "120",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 374,
+        "name": "Italian-Inspired",
+        "slug": "italian-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 374,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1120,
+        "name": "homemade ravioli",
+        "slug": "homemade-ravioli",
+        "term_group": 0,
+        "term_taxonomy_id": 1120,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1118,
+        "name": "isola bar",
+        "slug": "isola-bar",
+        "term_group": 0,
+        "term_taxonomy_id": 1118,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1119,
+        "name": "ricotta leek and spinach ravioli",
+        "slug": "ricotta-leek-and-spinach-ravioli",
+        "term_group": 0,
+        "term_taxonomy_id": 1119,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1122,
+        "name": "smoked scamorza pasta",
+        "slug": "smoked-scamorza-pasta",
+        "term_group": 0,
+        "term_taxonomy_id": 1122,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1121,
+        "name": "thyme butter ravioli",
+        "slug": "thyme-butter-ravioli",
+        "term_group": 0,
+        "term_taxonomy_id": 1121,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 1107,
+      "amount": "",
+      "name": "pasta roller or rolling pin",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 1108,
+      "amount": "",
+      "name": "pastry wheel or sharp knife",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 838,
+      "amount": "",
+      "name": "Large pot",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 273,
+      "amount": "",
+      "name": "large skillet",
+      "notes": "",
+      "uid": 3
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1 2/3",
+          "unit": "cups",
+          "name": "unbleached all-purpose flour (about 7 ounces or 200 grams)",
+          "notes": "plus more for dusting",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1109
+        },
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "",
+          "name": "large eggs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 947
+        }
+      ],
+      "name": "Pasta dough",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "cup",
+          "name": "whole-milk ricotta (about 9 ounces)",
+          "notes": "drained if wet",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1110
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "",
+          "name": "medium leek",
+          "notes": "white and light green parts only, halved lengthwise, rinsed, and thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1111
+        },
+        {
+          "uid": 5,
+          "amount": "3",
+          "unit": "",
+          "name": "packed cups baby spinach (about 3 1/2 ounces)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1112
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 228
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 117
+        },
+        {
+          "uid": 8,
+          "amount": "1/8",
+          "unit": "teaspoon",
+          "name": "ground nutmeg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 945
+        },
+        {
+          "uid": 9,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        },
+        {
+          "uid": 10,
+          "amount": "1/8",
+          "unit": "teaspoon",
+          "name": "freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 661
+        }
+      ],
+      "name": "Ricotta, leek, and spinach filling",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "4",
+          "unit": "tablespoons",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 117
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "Leaves from 3 fresh thyme sprigs (about 1 teaspoon)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1113
+        },
+        {
+          "uid": 13,
+          "amount": "1",
+          "unit": "",
+          "name": "small zucchini",
+          "notes": "about 6 ounces, sliced into thin half-moons or ribbons",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1114
+        },
+        {
+          "uid": 14,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "reserved pasta cooking water",
+          "notes": "plus more as needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1115
+        },
+        {
+          "uid": 15,
+          "amount": "2",
+          "unit": "ounces",
+          "name": "smoked scamorza",
+          "notes": "finely shaved or grated",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 1116
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "Kosher salt for the pasta water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1117
+        }
+      ],
+      "name": "Thyme butter, zucchini, and cheese",
+      "uid": 2
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p><strong>Mix and rest the dough.</strong> Put the flour on a clean work surface and make a wide well. Add the eggs and beat them with a fork, gradually drawing in flour. Knead for 8–10 minutes until smooth and elastic. If dry flour will not incorporate, wet your hands lightly and keep kneading; if sticky, dust sparingly with flour. Wrap tightly and rest at room temperature for 60 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p><strong>Cook the filling.</strong> While the dough rests, heat the olive oil and 1 tablespoon butter in a skillet over medium heat. Add the leek and cook gently for 8–10 minutes, stirring, until soft and sweet but not browned. Add the spinach and cook for 1–2 minutes until wilted. Let cool, then chop finely and squeeze out any excess moisture. Mix with the drained ricotta, nutmeg, 1/4 teaspoon salt, and pepper. Taste and adjust the salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p><strong>Roll the pasta.</strong> Divide the rested dough into 4 pieces and keep the pieces you are not using covered. Roll each piece through a pasta roller, reducing the setting gradually, or use a rolling pin, until thin enough that you can faintly see your hand through it. Dust lightly as needed. Work with two sheets at a time so they do not dry out.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p><strong>Fill and cut the ravioli.</strong> Place level teaspoons of filling about 2 inches apart on one sheet, leaving room for borders. Lightly moisten the pasta around each mound with water. Lay a second sheet over it and press from the filling outward to expel air and seal the edges. Cut into individual squares with a pastry wheel, a ravioli (or small circular cookie) cutter or knife. Place on a lightly floured tray in a single layer. Repeat with the remaining dough and filling; expect about 24–32 ravioli, depending on size.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p><strong>Boil the ravioli.</strong> Bring a large pot of well-salted water to a gentle boil. Cook the ravioli in two batches for about 2–4 minutes, until the pasta is tender; floating is a cue to check, not the sole test of doneness. Reserve at least 1/2 cup cooking water before draining or transferring the ravioli.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p><strong>Make the thyme butter.</strong> While the ravioli cook, melt the 4 tablespoons butter in a large skillet over medium heat. Add the thyme and zucchini and cook for 2–3 minutes, until the zucchini is just tender. Add the cooked ravioli and 2 tablespoons pasta water. Swirl and toss gently for about 30 seconds to make a light butter sauce, adding another splash of water if needed.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p><strong>Finish and serve.</strong> Divide among 4 plates and scatter the shaved smoked scamorza over the hot ravioli. Serve immediately.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<ul>\n<li><strong>Substitution:</strong> Smoked provolone or smoked mozzarella can stand in for smoked scamorza. Smoked Gouda will taste sweeter and melt differently but can work in a pinch. Regular all-purpose flour is used in place of Italian 00 flour.</li>\n<li><strong>Timing:</strong> The 105-minute prep time includes the 60-minute dough rest, with the filling prepared during that rest. The 15-minute cook time covers boiling the ravioli and finishing the sauce, which overlap. Hand rolling or a first attempt may take longer.</li>\n<li><strong>Nutrition estimate:</strong> About 550 kcal per serving, estimated using 7 ounces flour, 2 eggs, 9 ounces whole-milk ricotta, 1 tablespoon olive oil, 5 tablespoons butter total, 2 ounces smoked scamorza, and the listed vegetables, divided into 4 servings. Brands, draining, flour used for dusting, and the amount of butter left in the pan will change the result.</li>\n<li><strong>Serving idea:</strong> A crisp green salad alongside the ravioli balances the rich butter and cheese.</li>\n<li><strong>Pasta yield:</strong> Ravioli count varies with how thinly the dough is rolled and how much filling goes into each piece. Seal well and avoid trapping air so the ravioli are less likely to burst.</li>\n</ul>\n",
+  "nutrition": {
+    "calories": 550
+  },
+  "image_url": "/images/wordpress/6ef6d4a0dedf.png",
+  "wordpressId": 907,
+  "schemaVersion": 1
+}

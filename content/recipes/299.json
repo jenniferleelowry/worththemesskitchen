@@ -1,0 +1,396 @@
+{
+  "name": "Late-Summer Blackberry Cobbler",
+  "summary": "<p>A small-batch blackberry cobbler for the end of summer, with jammy berries, lemon, crisp sugar edges, and a biscuit-style topping that serves two to four instead of a crowd.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "small servings",
+  "prep_time": "15",
+  "cook_time": "32",
+  "total_time": "47",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 137,
+        "name": "blackberry cobbler for two",
+        "slug": "blackberry-cobbler-for-two",
+        "term_group": 0,
+        "term_taxonomy_id": 137,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 136,
+        "name": "late summer blackberry cobbler",
+        "slug": "late-summer-blackberry-cobbler",
+        "term_group": 0,
+        "term_taxonomy_id": 136,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 135,
+        "name": "small batch blackberry cobbler",
+        "slug": "small-batch-blackberry-cobbler",
+        "term_group": 0,
+        "term_taxonomy_id": 135,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 125,
+      "amount": "",
+      "name": "1-quart baking dish",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 65,
+      "amount": "",
+      "name": "Mixing bowl",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 126,
+      "amount": "",
+      "name": "microplane",
+      "notes": "",
+      "uid": 2
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "3",
+          "unit": "cups",
+          "name": "fresh blackberries",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 127
+        },
+        {
+          "uid": 2,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 43
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "cornstarch",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 53
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 128
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 129
+        },
+        {
+          "uid": 6,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        }
+      ],
+      "name": "Filling",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 7,
+          "amount": "2/3",
+          "unit": "cup",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 51
+        },
+        {
+          "uid": 8,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "cornmeal",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 130
+        },
+        {
+          "uid": 9,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 43
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "baking powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 131
+        },
+        {
+          "uid": 11,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "fine salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 113
+        },
+        {
+          "uid": 12,
+          "amount": "3",
+          "unit": "tablespoons",
+          "name": "cold unsalted butter",
+          "notes": "cubed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 132
+        },
+        {
+          "uid": 13,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "cold buttermilk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 133
+        },
+        {
+          "uid": 14,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "coarse sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 134
+        }
+      ],
+      "name": "Topping",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat oven to 375 F. Butter a 1-quart baking dish.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Toss blackberries, sugar, cornstarch, lemon zest, lemon juice, and vanilla in the dish.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Whisk flour, cornmeal, sugar, baking powder, and salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Cut in butter until the mixture looks shaggy.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Stir in buttermilk just until a soft dough forms.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Dollop topping over berries and sprinkle with coarse sugar.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Bake 30 to 35 minutes, until bubbling and golden.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Cool 15 minutes before serving.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Test with frozen berries separately; they may need 1 extra teaspoon cornstarch and 5 extra minutes.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/1680ac1b0157.png",
+  "wordpressId": 299,
+  "schemaVersion": 1
+}

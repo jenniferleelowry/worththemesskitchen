@@ -1,0 +1,418 @@
+{
+  "name": "Green Chile Chicken Enchilada Casserole",
+  "summary": "<p>It’s 6:15. Everyone is hungry, you are tired, and nobody needs you standing over the counter individually rolling enchiladas.</p>\n<p>This Green Chile Chicken Enchilada Casserole has all the creamy, cheesy, tangy goodness of enchiladas without turning dinner into a craft project. Rotisserie chicken, canned green chiles, tortillas, cheese, and one bowl get you most of the way there.</p>\n<p>It is warm, filling, family-friendly, and on the table in about 35 minutes. Which, on a weeknight, counts as winning.</p>",
+  "type": "food",
+  "servings": "6",
+  "servings_unit": "servings",
+  "prep_time": "10",
+  "cook_time": "25",
+  "total_time": "35",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 482,
+        "name": "Tex-Mex",
+        "slug": "tex-mex",
+        "term_group": 0,
+        "term_taxonomy_id": 482,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 297,
+        "name": "6:15 dinner",
+        "slug": "615-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 297,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 9,
+        "filter": "raw"
+      },
+      {
+        "term_id": 484,
+        "name": "easy chicken casserole",
+        "slug": "easy-chicken-casserole",
+        "term_group": 0,
+        "term_taxonomy_id": 484,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 460,
+        "name": "family dinner",
+        "slug": "family-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 460,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 483,
+        "name": "green chile chicken enchilada casserole",
+        "slug": "green-chile-chicken-enchilada-casserole",
+        "term_group": 0,
+        "term_taxonomy_id": 483,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 485,
+        "name": "rotisserie chicken dinner",
+        "slug": "rotisserie-chicken-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 485,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 459,
+        "name": "weeknight dinner",
+        "slug": "weeknight-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 459,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 3,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 471,
+      "amount": "",
+      "name": "9x13-inch baking dish",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 306,
+      "amount": "",
+      "name": "large mixing bowl",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 277,
+      "amount": "",
+      "name": "knife",
+      "notes": "",
+      "uid": 3
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 3 cups shredded cooked chicken",
+          "notes": "preferably rotisserie chicken",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 472
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 10-ounce can green enchilada sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 473
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 4-ounce can diced green chiles",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 474
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 cup sour cream or plain Greek yogurt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 475
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon ground cumin",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 476
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon garlic powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 367
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 8 small flour or corn tortillas",
+          "notes": "cut into strips or quarters",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 477
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 cups shredded Monterey Jack or Mexican-blend cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 478
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup frozen corn",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 479
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- Salt and black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 338
+        }
+      ],
+      "name": "Casserole",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- Chopped cilantro",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 261
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- Diced avocado",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 480
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- Salsa",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 481
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- Sliced green onions",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 291
+        }
+      ],
+      "name": "Optional Toppings",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oven to 400°F and lightly grease a 9x13-inch baking dish.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>In a large bowl, stir together the shredded chicken, green enchilada sauce, green chiles, sour cream or Greek yogurt, cumin, garlic powder, optional corn, and 1 cup of the shredded cheese. Taste and add salt and black pepper as needed.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Spread a thin layer of the chicken mixture across the bottom of the baking dish.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Add half of the tortilla pieces, then half of the remaining chicken mixture. Repeat with another layer of tortillas and the rest of the chicken mixture.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Sprinkle the remaining 1 cup of cheese over the top.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Bake uncovered for 20 to 25 minutes, until the casserole is bubbling around the edges and the cheese is melted and golden in spots.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Let the casserole rest for 5 minutes before serving. Top with cilantro, avocado, salsa, or green onions if desired.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: comforting family dinner with about 10 minutes of hands-on prep.</p>\n<p>6:15 shortcut: use rotisserie chicken, pre-shredded cheese, and canned green enchilada sauce.</p>\n<p>Lighter variation: use plain Greek yogurt instead of sour cream, reduce the cheese to 1 1/2 cups, and add black beans or extra corn for more volume.</p>\n<p>Even-faster variation: cut the tortillas into strips and stir them directly into the chicken mixture instead of layering.</p>\n<p>Suggested sides: sliced avocado, bagged salad, microwave rice, or black beans with lime juice and salt.</p>\n<p>Suggested featured image filename: green-chile-chicken-enchilada-casserole-approved-featured.png</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/1564d855f296.png",
+  "wordpressId": 473,
+  "schemaVersion": 1
+}

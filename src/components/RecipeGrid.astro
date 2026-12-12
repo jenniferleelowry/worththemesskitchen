@@ -1,0 +1,4 @@
+---
+import {base,plain} from '../lib/content';const {posts=[],limit=posts.length}=Astro.props;
+---
+<div class="grid recipe-grid">{posts.slice(0,limit).map(p=><a class="tile" href={base('/'+p.slug+'/')} data-title={p.title.toLowerCase()}>{p.images.hero&&<img src={base(p.images.hero)} alt={p.images.heroAlt||p.title} loading="lazy"/>}<h3>{p.title}</h3><p>{plain(p.seo.description).slice(0,220)}</p><span class="view-recipe">View recipe</span></a>)}</div>

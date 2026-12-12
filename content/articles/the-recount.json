@@ -33,11 +33,18 @@
     "socialImage": "/images/wordpress/004cb11f40c5.png"
   },
   "discovery": {
-    "yumminess": null,
-    "effort": null,
-    "score": null,
-    "timeOverride": null,
-    "tags": [],
-    "migrationStatus": "needs WordPress custom-field export"
+    "id": 955,
+    "title": "The Recount",
+    "url": "https://worththemesskitchen.com/the-recount/",
+    "image": "/images/wordpress/e528c4568b4e.png",
+    "yum": 5,
+    "effort": 1,
+    "score": "10.0",
+    "time": "",
+    "tags": [
+      "election-night",
+      "cocktails",
+      "under-30-minutes"
+    ]
   }
 }

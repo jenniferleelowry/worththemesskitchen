@@ -1,0 +1,455 @@
+{
+  "name": "Shortcut Beef Bouillon Demi-Glace",
+  "summary": "<p>An easy (easier than old school, anyway) demi-glace-style sauce made with beef bouillon cubes, red wine, shallot, tomato paste, and aromatics, reduced until rich and glossy.</p>",
+  "type": "food",
+  "servings": "8",
+  "servings_unit": "tablespoon",
+  "prep_time": "10",
+  "cook_time": "45",
+  "total_time": "55",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 767,
+        "name": "Sauce",
+        "slug": "sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 767,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 792,
+        "name": "French-Inspired",
+        "slug": "french-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 792,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 795,
+        "name": "beef bouillon demi-glace",
+        "slug": "beef-bouillon-demi-glace",
+        "term_group": 0,
+        "term_taxonomy_id": 795,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 774,
+        "name": "beef sauce",
+        "slug": "beef-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 774,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 799,
+        "name": "Beef Wellington sauce",
+        "slug": "beef-wellington-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 799,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 796,
+        "name": "bouillon cube sauce",
+        "slug": "bouillon-cube-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 796,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 797,
+        "name": "demi-glace substitute",
+        "slug": "demi-glace-substitute",
+        "term_group": 0,
+        "term_taxonomy_id": 797,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 794,
+        "name": "easy demi-glace",
+        "slug": "easy-demi-glace",
+        "term_group": 0,
+        "term_taxonomy_id": 794,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 798,
+        "name": "red wine sauce",
+        "slug": "red-wine-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 798,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 793,
+        "name": "shortcut demi-glace",
+        "slug": "shortcut-demi-glace",
+        "term_group": 0,
+        "term_taxonomy_id": 793,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 777,
+        "name": "steak sauce",
+        "slug": "steak-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 777,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 786,
+      "amount": "",
+      "name": "Medium saucepan",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 275,
+      "amount": "",
+      "name": "measuring cups",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 430,
+      "amount": "",
+      "name": "whisk",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 384,
+      "amount": "",
+      "name": "wooden spoon",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 694,
+      "amount": "",
+      "name": "Fine-mesh sieve",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 752,
+      "amount": "",
+      "name": "Heatproof bowl",
+      "notes": "",
+      "uid": 5
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 3 cups water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 807
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 beef bouillon cubes",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 808
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 cup dry red wine",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 789
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 small shallot",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 705
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon tomato paste",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 391
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon Worcestershire sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 790
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 bay leaf",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 759
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 sprigs fresh thyme",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 760
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 black peppercorns",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 791
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon balsamic vinegar",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 712
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon cold unsalted butter",
+          "notes": "optional, for finishing",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 714
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Add the water and bouillon cubes to a medium saucepan and heat until the cubes dissolve completely.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the red wine, shallot, tomato paste, Worcestershire sauce, bay leaf, thyme, and peppercorns.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Whisk well to dissolve the tomato paste.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Bring to a boil over medium-high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Reduce the heat to maintain a steady but gentle simmer.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Simmer uncovered for 35 to 45 minutes, or until the liquid has reduced to approximately 1 cup.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Stir occasionally and watch more closely toward the end, when the sauce becomes concentrated quickly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Strain through a fine-mesh sieve into a clean saucepan or heatproof bowl.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Taste before adding anything else. Bouillon cubes vary widely in saltiness.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>If you want a little more acidity and complexity, stir in the balsamic vinegar.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>For a silkier, glossier finish, whisk in the cold butter just before serving.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Do not add additional salt unless the finished reduction truly needs it.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "<p>- Bouillon cube brands differ significantly in saltiness and flavor, so taste before making any adjustments.<br />- Do not use extra-strength bouillon; the sauce will reduce enough on its own.<br />- Use a dry red wine you would be happy to drink.<br />- If making this specifically for berry demi-glace, stop reducing when the sauce is rich but still slightly loose because it will reduce again with the fruit.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/9b543f8f0988.png",
+  "wordpressId": 651,
+  "schemaVersion": 1
+}

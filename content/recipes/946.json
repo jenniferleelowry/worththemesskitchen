@@ -1,0 +1,444 @@
+{
+  "name": "Denial & Dip",
+  "summary": "<p>Nothing has been called. Nobody knows anything. The only rational response is hot spinach-artichoke dip.</p>\n<p>Creamy, cheesy, and bubbling at the edges, Denial &amp; Dip is built for passing around with toasted bread while everyone insists they are absolutely not checking the results again.</p>\n<p>*Nothing has been called. Pass the dip.*</p>",
+  "type": "food",
+  "servings": "8",
+  "servings_unit": "servings",
+  "prep_time": "15",
+  "cook_time": "25",
+  "total_time": "40",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 3,
+        "name": "Appetizer",
+        "slug": "appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 3,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 6,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1225,
+        "name": "artichoke dip",
+        "slug": "artichoke-dip",
+        "term_group": 0,
+        "term_taxonomy_id": 1225,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1224,
+        "name": "baked spinach dip",
+        "slug": "baked-spinach-dip",
+        "term_group": 0,
+        "term_taxonomy_id": 1224,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1223,
+        "name": "cheesy dip",
+        "slug": "cheesy-dip",
+        "term_group": 0,
+        "term_taxonomy_id": 1223,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1144,
+        "name": "election night appetizer",
+        "slug": "election-night-appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 1144,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1222,
+        "name": "hot party dip",
+        "slug": "hot-party-dip",
+        "term_group": 0,
+        "term_taxonomy_id": 1222,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1221,
+        "name": "spinach artichoke dip",
+        "slug": "spinach-artichoke-dip",
+        "term_group": 0,
+        "term_taxonomy_id": 1221,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 65,
+      "amount": "",
+      "name": "Mixing bowl",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 1214,
+      "amount": "",
+      "name": "8-inch baking dish or small casserole",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 1173,
+      "amount": "",
+      "name": "rubber spatula",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 256,
+      "amount": "",
+      "name": "chef's knife",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 1133,
+      "amount": "",
+      "name": "measuring cups and spoons",
+      "notes": "",
+      "uid": 5
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "8",
+          "unit": "ounces",
+          "name": "cream cheese",
+          "notes": "softened",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 116
+        },
+        {
+          "uid": 2,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "sour cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 175
+        },
+        {
+          "uid": 3,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "mayonnaise",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 934
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "cup",
+          "name": "shredded low-moisture mozzarella",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1215
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "finely grated Parmesan",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 968
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "cup",
+          "name": "chopped frozen spinach",
+          "notes": "thawed and squeezed very dry",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1216
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "cup",
+          "name": "chopped artichoke hearts",
+          "notes": "drained well",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1217
+        },
+        {
+          "uid": 8,
+          "amount": "2",
+          "unit": "",
+          "name": "garlic cloves",
+          "notes": "finely grated or minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 36
+        },
+        {
+          "uid": 9,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "fresh lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1048
+        },
+        {
+          "uid": 10,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "red pepper flakes",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1218
+        },
+        {
+          "uid": 11,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        },
+        {
+          "uid": 13,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "Parmesan",
+          "notes": "for topping",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1219
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "Toasted baguette slices",
+          "notes": "crackers, or pita chips, for serving",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1220
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oven to 375°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>In a large bowl, mix the cream cheese, sour cream, and mayonnaise until smooth.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Stir in the mozzarella, 1/2 cup Parmesan, spinach, artichokes, garlic, lemon juice, red pepper flakes, salt, and black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Spread into a small baking dish.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Sprinkle with the remaining 2 tablespoons Parmesan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Bake for 20 to 25 minutes, until hot and bubbling around the edges.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Broil for 1 to 2 minutes if you want a more browned top.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Let rest for 5 minutes and serve warm.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/7ed102658ca6.png",
+  "wordpressId": 946,
+  "schemaVersion": 1
+}

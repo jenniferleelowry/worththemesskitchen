@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 341,
+  "slug": "zucchini-bread-coffee-cake",
+  "title": "Zucchini Bread Coffee Cake",
+  "date": "2026-08-20T17:50:25",
+  "modified": "2026-11-26T15:10:07",
+  "originalUrl": "https://worththemesskitchen.com/zucchini-bread-coffee-cake/",
+  "categories": [
+    98,
+    102,
+    101,
+    100
+  ],
+  "tags": [
+    1501,
+    958,
+    1500,
+    1499
+  ],
+  "recipeIds": [
+    339
+  ],
+  "images": {
+    "hero": "/images/wordpress/eecc0f46fe29.png",
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "Zucchini Bread Coffee Cake | Worth the Mess Kitchen",
+    "description": "A zucchini bread coffee cake with a cinnamon ribbon and crumb topping for late-summer breakfast or snacking.",
+    "socialImage": "/images/wordpress/eecc0f46fe29.png"
+  },
+  "discovery": {
+    "id": 341,
+    "title": "Zucchini Bread Coffee Cake",
+    "url": "https://worththemesskitchen.com/zucchini-bread-coffee-cake/",
+    "image": "/images/wordpress/46c9a617a1cf.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

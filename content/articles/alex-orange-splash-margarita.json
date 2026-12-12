@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1058,
+  "slug": "alex-orange-splash-margarita",
+  "title": "Alex’s Orange-Splash Margarita",
+  "date": "2026-11-26T00:01:53",
+  "modified": "2026-11-26T00:43:05",
+  "originalUrl": "https://worththemesskitchen.com/alex-orange-splash-margarita/",
+  "categories": [
+    98
+  ],
+  "tags": [
+    1399,
+    1207,
+    1400,
+    1397,
+    1357,
+    1189,
+    1398,
+    1373
+  ],
+  "recipeIds": [
+    1056
+  ],
+  "images": {
+    "hero": "/images/wordpress/25dd2c1a03d5.png",
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "Alex’s Orange-Splash Margarita - Worth the Mess Kitchen",
+    "description": "A margarita on the rocks with tequila, fresh lime, triple sec and a splash of orange juice—no salt rim.",
+    "socialImage": "/images/wordpress/25dd2c1a03d5.png"
+  },
+  "discovery": {
+    "id": 1058,
+    "title": "Alex’s Orange-Splash Margarita",
+    "url": "https://worththemesskitchen.com/alex-orange-splash-margarita/",
+    "image": "/images/wordpress/13428890d268.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 934,
+  "slug": "the-polling-bump-orange-souffl",
+  "title": "The Polling-Bump Orange Soufflé",
+  "date": "2026-10-25T19:36:55",
+  "modified": "2026-10-25T21:19:30",
+  "originalUrl": "https://worththemesskitchen.com/the-polling-bump-orange-souffl/",
+  "categories": [
+    98,
+    100
+  ],
+  "tags": [
+    1150,
+    1187,
+    1148,
+    1190,
+    1192,
+    1189,
+    1191,
+    1188
+  ],
+  "recipeIds": [
+    932
+  ],
+  "images": {
+    "hero": "/images/wordpress/578d7eecd2a4.png",
+    "heroAlt": "The Polling-Bump Orange Soufflé recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "The Polling-Bump Orange Soufflé - Worth the Mess Kitchen",
+    "description": "Bake a light orange soufflé scented with fresh orange zest and Grand Marnier. A dramatic citrus dessert for a special dinner or election-night menu.",
+    "socialImage": "/images/wordpress/578d7eecd2a4.png"
+  },
+  "discovery": {
+    "id": 934,
+    "title": "The Polling-Bump Orange Soufflé",
+    "url": "https://worththemesskitchen.com/the-polling-bump-orange-souffl/",
+    "image": "/images/wordpress/a26c1cb7cde7.png",
+    "yum": 5,
+    "effort": 4,
+    "score": "9.0",
+    "time": "",
+    "tags": [
+      "election-night",
+      "weekend-project",
+      "vegetarian",
+      "restaurant-inspired"
+    ]
+  }
+}

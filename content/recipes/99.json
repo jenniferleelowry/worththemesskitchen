@@ -1,0 +1,146 @@
+{
+  "name": "Low-Sugar Cinnamon Ice Cream (No-Churn)",
+  "summary": "Best for: Baked Alaska, clean slices, gentle sweetness\nAdded sugar: ~1–2 teaspoons total",
+  "type": "food",
+  "servings": "0",
+  "servings_unit": "",
+  "prep_time": "0",
+  "cook_time": "0",
+  "total_time": "0",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [],
+    "cuisine": [],
+    "keyword": []
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 0,
+          "amount": "",
+          "unit": "",
+          "name": "Ingredients",
+          "notes": "",
+          "id": 40
+        },
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "quart",
+          "name": "high-quality vanilla ice cream",
+          "notes": "no corn syrup if possible",
+          "unit_id": 58,
+          "id": 59
+        },
+        {
+          "uid": 2,
+          "amount": "½",
+          "unit": "cup",
+          "name": "heavy cream",
+          "notes": "",
+          "unit_id": 19,
+          "id": 60
+        },
+        {
+          "uid": 3,
+          "amount": "2",
+          "unit": "",
+          "name": "–3 cinnamon sticks",
+          "notes": "cracked",
+          "id": 61
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "",
+          "name": "–2 teaspoons maple syrup or honey",
+          "notes": "optional",
+          "id": 62
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "Pinch",
+          "name": "of salt",
+          "notes": "",
+          "unit_id": 63,
+          "id": 64
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 0,
+          "name": "",
+          "text": "Instructions",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 1,
+          "name": "",
+          "text": "In a small saucepan, gently warm the heavy cream with the cinnamon sticks and salt until steaming (do not boil).",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "Remove from heat and steep 30 minutes.",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "Strain out cinnamon sticks and chill the infused cream completely.",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "Soften vanilla ice cream until scoopable but not melted.",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "Fold the chilled cinnamon cream into the ice cream gently.",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "Taste and add up to 2 teaspoons maple syrup or honey if needed.",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "Spread into a loaf pan, cover tightly, and freeze 2–3 hours until firm.",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "<p>Why This Works<br />\n•\tCinnamon flavor comes from aromatic oils, not sugar<br />\n•\tFat carries flavor → less sweetener required<br />\n•\tFreezes firm and slices clean (ideal for Baked Alaska)</p>\n<p>Flavor Profile<br />\nWarm cinnamon · subtle vanilla · lightly sweet · not icy<br />\nMore bakery spice, less dessert sugar</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/e8cc3d2520a3.jpg",
+  "wordpressId": 99,
+  "schemaVersion": 1
+}

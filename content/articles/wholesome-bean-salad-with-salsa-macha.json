@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 409,
+  "slug": "wholesome-bean-salad-with-salsa-macha",
+  "title": "Wholesome Bean Salad With Salsa Macha",
+  "date": "2026-08-20T23:53:35",
+  "modified": "2026-08-25T22:40:59",
+  "originalUrl": "https://worththemesskitchen.com/wholesome-bean-salad-with-salsa-macha/",
+  "categories": [
+    103,
+    98
+  ],
+  "tags": [
+    272,
+    271,
+    270
+  ],
+  "recipeIds": [
+    407
+  ],
+  "images": {
+    "hero": "/images/wordpress/666ca37f2516.png",
+    "heroAlt": "Wholesome Bean Salad With Salsa Macha recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Wholesome Bean Salad With Salsa Macha | Worth the Mess Kitchen",
+    "description": "A meal-prep bean salad with chickpeas, cannellini beans, crunchy vegetables, herbs, lime, and smoky salsa macha.",
+    "socialImage": "/images/wordpress/666ca37f2516.png"
+  },
+  "discovery": {
+    "id": 409,
+    "title": "Wholesome Bean Salad With Salsa Macha",
+    "url": "https://worththemesskitchen.com/wholesome-bean-salad-with-salsa-macha/",
+    "image": "/images/wordpress/f7eabbd9bad8.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

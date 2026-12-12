@@ -1,0 +1,351 @@
+{
+  "name": "Dirt Road Martini: Dolly Parton Tribute",
+  "summary": "<p>In memory of Dolly Parton, who died on August 25, 2026, this is a toast to a woman who somehow managed to be glamorous, funny, generous, sharp, and completely herself all at once.</p>\n<p>The Dirt Road Martini appears in *Good Lookin&#x27; Cookin&#x27;*, the cookbook Dolly wrote with her sister Rachel Parton George. It is not a traditional martini at all, which somehow makes it feel especially fitting: vodka, unsweetened iced tea, and a little giardiniera brine, poured over ice and garnished with olives and pickled vegetables.</p>\n<p>The tea gives the drink a soft tannic backbone, while the giardiniera brine brings salt, vinegar, and just enough bite. The result is savory, refreshing, and a little unexpected.</p>\n<p>Below are two versions: the vodka version, which stays closest to Dolly and Rachel&#x27;s published recipe, and a gin variation for anyone who likes a more botanical martini.</p>",
+  "type": "food",
+  "servings": "1",
+  "servings_unit": "cockail",
+  "prep_time": "0",
+  "cook_time": "15",
+  "total_time": "15",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 684,
+        "name": "cocktails",
+        "slug": "cocktails",
+        "term_group": 0,
+        "term_taxonomy_id": 684,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 685,
+        "name": "cocktails",
+        "slug": "cocktails",
+        "term_group": 0,
+        "term_taxonomy_id": 685,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 686,
+        "name": "dolly dirt road martini",
+        "slug": "dolly-dirt-road-martini",
+        "term_group": 0,
+        "term_taxonomy_id": 686,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 676,
+      "amount": "",
+      "name": "shaker",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 677,
+      "amount": "",
+      "name": "ice",
+      "notes": "",
+      "uid": 1
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 ounces vodka",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 678
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 ounces unsweetened iced tea",
+          "notes": "chilled",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 679
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 ounce giardiniera brine",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 680
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- Ice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 573
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 to 2 green olives",
+          "notes": "for garnish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 681
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 to 3 pieces giardiniera vegetables",
+          "notes": "for garnish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 682
+        }
+      ],
+      "name": "Vodka Dirt Road Martini",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 ounces London dry gin",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 683
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 ounces unsweetened iced tea",
+          "notes": "chilled",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 679
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 ounce giardiniera brine",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 680
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- Ice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 573
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 to 2 green olives",
+          "notes": "for garnish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 681
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 to 3 pieces giardiniera vegetables",
+          "notes": "for garnish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 682
+        }
+      ],
+      "name": "Gin Dirt Road Martini",
+      "uid": 13
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Fill a mixing glass with ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the vodka, chilled unsweetened tea, and giardiniera brine.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Stir for about 15 to 20 seconds, until very cold.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Fill a rocks glass with fresh ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Strain the cocktail over the ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Garnish with green olives and a few pieces of giardiniera on a cocktail pick.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Fill a mixing glass with ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Add the gin, chilled unsweetened tea, and giardiniera brine.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Stir for about 15 to 20 seconds, until very cold.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Fill a rocks glass with fresh ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Strain the cocktail over the ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Garnish with green olives and giardiniera vegetables.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "",
+  "nutrition": [],
+  "image_url": "/images/wordpress/379e909bbcac.png",
+  "wordpressId": 618,
+  "schemaVersion": 1
+}

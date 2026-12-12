@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1117,
+  "slug": "meyer-lemon-tart-with-p-te-sucr-e-crust",
+  "title": "Meyer Lemon Tart with Pâte Sucrée Crust",
+  "date": "2026-11-26T14:55:11",
+  "modified": "2026-11-26T15:05:40",
+  "originalUrl": "https://worththemesskitchen.com/meyer-lemon-tart-with-p-te-sucr-e-crust/",
+  "categories": [
+    98,
+    100
+  ],
+  "tags": [
+    1475,
+    1473,
+    1474,
+    1471,
+    1472
+  ],
+  "recipeIds": [
+    1115
+  ],
+  "images": {
+    "hero": "/images/wordpress/e92bdce24f35.png",
+    "heroAlt": "Meyer Lemon Tart with Pâte Sucrée Crust recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Meyer Lemon Tart with Pâte Sucrée Crust - Worth the Mess Kitchen",
+    "description": "Make a Meyer lemon tart with silky citrus curd and a buttery pâte sucrée crust. A French-inspired dessert celebrating homegrown lemons.",
+    "socialImage": "/images/wordpress/e92bdce24f35.png"
+  },
+  "discovery": {
+    "id": 1117,
+    "title": "Meyer Lemon Tart with Pâte Sucrée Crust",
+    "url": "https://worththemesskitchen.com/meyer-lemon-tart-with-p-te-sucr-e-crust/",
+    "image": "/images/wordpress/ec3a307f9063.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

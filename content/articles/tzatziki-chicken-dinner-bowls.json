@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 389,
+  "slug": "tzatziki-chicken-dinner-bowls",
+  "title": "Tzatziki Chicken Dinner Bowls",
+  "date": "2026-08-20T23:48:24",
+  "modified": "2026-11-25T23:55:24",
+  "originalUrl": "https://worththemesskitchen.com/tzatziki-chicken-dinner-bowls/",
+  "categories": [
+    98,
+    103
+  ],
+  "tags": [
+    242,
+    243,
+    241
+  ],
+  "recipeIds": [
+    387
+  ],
+  "images": {
+    "hero": "/images/wordpress/024a4cd4a514.png",
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "Tzatziki Chicken Dinner Bowls | Worth the Mess Kitchen",
+    "description": "Weeknight chicken tzatziki bowls with warm chicken, crisp cucumber tomato salad, grains, feta, and lemon-dill yogurt sauce.",
+    "socialImage": "/images/wordpress/024a4cd4a514.png"
+  },
+  "discovery": {
+    "id": 389,
+    "title": "Tzatziki Chicken Dinner Bowls",
+    "url": "https://worththemesskitchen.com/tzatziki-chicken-dinner-bowls/",
+    "image": "/images/wordpress/a43a496c297c.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

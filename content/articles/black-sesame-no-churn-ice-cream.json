@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 361,
+  "slug": "black-sesame-no-churn-ice-cream",
+  "title": "Black Sesame No-Churn Ice Cream",
+  "date": "2026-08-20T23:33:10",
+  "modified": "2026-08-25T22:39:47",
+  "originalUrl": "https://worththemesskitchen.com/black-sesame-no-churn-ice-cream/",
+  "categories": [
+    100,
+    98
+  ],
+  "tags": [
+    191,
+    181,
+    192
+  ],
+  "recipeIds": [
+    289
+  ],
+  "images": {
+    "hero": "/images/wordpress/4829a07ecf36.png",
+    "heroAlt": "Black Sesame No-Churn Ice Cream recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Black Sesame No-Churn Ice Cream | Worth the Mess Kitchen",
+    "description": "A creamy no-churn black sesame ice cream with toasted sesame, condensed milk, honey, and a salty-sweet finish.",
+    "socialImage": "/images/wordpress/4829a07ecf36.png"
+  },
+  "discovery": {
+    "id": 361,
+    "title": "Black Sesame No-Churn Ice Cream",
+    "url": "https://worththemesskitchen.com/black-sesame-no-churn-ice-cream/",
+    "image": "/images/wordpress/3282e2f97db6.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

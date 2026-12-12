@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1077,
+  "slug": "mom-s-thanksgiving-stuffing",
+  "title": "Mom’s Thanksgiving Stuffing",
+  "date": "2026-11-26T00:37:33",
+  "modified": "2026-11-26T00:37:35",
+  "originalUrl": "https://worththemesskitchen.com/mom-s-thanksgiving-stuffing/",
+  "categories": [
+    98,
+    104
+  ],
+  "tags": [
+    1432,
+    1430,
+    1428,
+    1434,
+    1429,
+    1427,
+    1431,
+    1433
+  ],
+  "recipeIds": [
+    1075
+  ],
+  "images": {
+    "hero": "/images/wordpress/a02bae73afa1.png",
+    "heroAlt": "Mom's Thanksgiving Stuffing recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Mom's Thanksgiving Stuffing - Worth the Mess Kitchen",
+    "description": "A classic buttery bread stuffing with onions, celery and poultry seasoning, adapted from a handwritten family recipe card.",
+    "socialImage": "/images/wordpress/a02bae73afa1.png"
+  },
+  "discovery": {
+    "id": 1077,
+    "title": "Mom’s Thanksgiving Stuffing",
+    "url": "https://worththemesskitchen.com/mom-s-thanksgiving-stuffing/",
+    "image": "/images/wordpress/e34a69e1f0a1.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

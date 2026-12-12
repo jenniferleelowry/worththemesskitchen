@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 749,
+  "slug": "shepherd-s-pie-with-carrots-no-peas",
+  "title": "Shepherd’s Pie with Carrots, No Peas",
+  "date": "2026-09-10T13:06:51",
+  "modified": "2026-11-26T15:09:46",
+  "originalUrl": "https://worththemesskitchen.com/shepherd-s-pie-with-carrots-no-peas/",
+  "categories": [
+    100,
+    103,
+    98
+  ],
+  "tags": [
+    1489,
+    975,
+    1488,
+    1487,
+    1339,
+    913
+  ],
+  "recipeIds": [
+    747
+  ],
+  "images": {
+    "hero": "/images/wordpress/21cdc42db5ce.png",
+    "heroAlt": "Shepherd’s Pie with Carrots, No Peas recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Shepherd’s Pie with Carrots, No Peas - Worth the Mess Kitchen",
+    "description": "Make shepherd’s pie with savory lamb, carrots, herbs, and a rustic mashed potato topping. A comforting family dinner made without peas.",
+    "socialImage": "/images/wordpress/21cdc42db5ce.png"
+  },
+  "discovery": {
+    "id": 749,
+    "title": "Shepherd’s Pie with Carrots, No Peas",
+    "url": "https://worththemesskitchen.com/shepherd-s-pie-with-carrots-no-peas/",
+    "image": "/images/wordpress/5d52faf871dd.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 620,
+  "slug": "dirt-road-martini-dolly-parton-tribute",
+  "title": "Dirt Road Martini: Dolly Parton Tribute",
+  "date": "2026-08-28T13:04:30",
+  "modified": "2026-11-26T15:09:51",
+  "originalUrl": "https://worththemesskitchen.com/dirt-road-martini-dolly-parton-tribute/",
+  "categories": [
+    98,
+    563
+  ],
+  "tags": [
+    1207,
+    687,
+    688,
+    1210,
+    1491,
+    1490
+  ],
+  "recipeIds": [
+    618
+  ],
+  "images": {
+    "hero": "/images/wordpress/379e909bbcac.png",
+    "heroAlt": "Dirt Road Martini: Dolly Parton Tribute recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Dirt Road Martini: Dolly Parton Tribute - Worth the Mess Kitchen",
+    "description": "Mix a Dirt Road Martini with vodka, unsweetened iced tea, and giardiniera brine. Includes a gin variation and savory pickled-vegetable garnishes.",
+    "socialImage": "/images/wordpress/379e909bbcac.png"
+  },
+  "discovery": {
+    "id": 620,
+    "title": "Dirt Road Martini: Dolly Parton Tribute",
+    "url": "https://worththemesskitchen.com/dirt-road-martini-dolly-parton-tribute/",
+    "image": "/images/wordpress/6a6aaa7e0148.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "name": "Sheet-Pan Greek Chicken & Potatoes",
+  "summary": "<p>This Sheet-Pan Greek Chicken &amp; Potatoes is the kind of dinner that works when 6:15 sneaks up on you and everyone is already hungry. The prep is simple, the oven does most of the work, and one sheet pan means there is very little cleanup afterward.</p>\n<p>Chicken, baby potatoes, peppers, red onion, lemon, oregano, feta, and olives roast together into a bright, savory dinner that feels much more put-together than the effort involved. Store-bought tzatziki finishes it off and makes the whole thing feel fresh without adding another task to the evening.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "10",
+  "cook_time": "30",
+  "total_time": "40",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 322,
+        "name": "Greek-Inspired",
+        "slug": "greek-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 322,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 297,
+        "name": "6:15 dinner",
+        "slug": "615-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 297,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 9,
+        "filter": "raw"
+      },
+      {
+        "term_id": 325,
+        "name": "easy chicken and potatoes",
+        "slug": "easy-chicken-and-potatoes",
+        "term_group": 0,
+        "term_taxonomy_id": 325,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 327,
+        "name": "family chicken dinner",
+        "slug": "family-chicken-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 327,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 324,
+        "name": "Greek chicken sheet pan dinner",
+        "slug": "greek-chicken-sheet-pan-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 324,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 323,
+        "name": "sheet-pan Greek chicken and potatoes",
+        "slug": "sheet-pan-greek-chicken-and-potatoes",
+        "term_group": 0,
+        "term_taxonomy_id": 323,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 326,
+        "name": "weeknight sheet pan dinner",
+        "slug": "weeknight-sheet-pan-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 326,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 305,
+      "amount": "",
+      "name": "large rimmed sheet pan",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 306,
+      "amount": "",
+      "name": "large mixing bowl",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 277,
+      "amount": "",
+      "name": "knife",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 276,
+      "amount": "",
+      "name": "measuring spoons",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 307,
+      "amount": "",
+      "name": "measuring cup",
+      "notes": "",
+      "uid": 5
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 pounds boneless",
+          "notes": "skinless chicken thighs or breasts, cut into large pieces",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 308
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 pounds baby potatoes",
+          "notes": "halved",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 309
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 red bell pepper",
+          "notes": "cut into chunks",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 310
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 red onion",
+          "notes": "cut into wedges",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 311
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 3 tablespoons olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 312
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- Juice of 1 lemon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 313
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 3 cloves garlic",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 314
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 teaspoons dried oregano",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 315
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 316
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 317
+        }
+      ],
+      "name": "Chicken and Vegetables",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup crumbled feta",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 318
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/3 cup Kalamata olives",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 319
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- Chopped parsley or dill",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 320
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- Store-bought tzatziki",
+          "notes": "for serving",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 321
+        }
+      ],
+      "name": "Finishing Toppings",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oven to 450°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Place the halved baby potatoes on a large rimmed sheet pan. Toss with 1 tablespoon olive oil and a small pinch of salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Roast the potatoes for 10 minutes while you prepare the chicken and vegetables.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>In a large bowl, toss the chicken, red bell pepper, red onion, remaining 2 tablespoons olive oil, lemon juice, garlic, oregano, kosher salt, and black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Remove the sheet pan from the oven and add the chicken mixture to the potatoes. Spread everything into a mostly even single layer.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Roast for another 18 to 22 minutes, until the chicken reaches 165°F and the potatoes are tender and browned around the edges.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Sprinkle the hot sheet pan with feta, olives, and chopped parsley or dill if using.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Serve with tzatziki on the side.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a complete family dinner with about 10 minutes of hands-on work and one-pan cleanup.</p>\n<p>6:15 shortcut: use baby potatoes, pre-cut chicken, and store-bought tzatziki.</p>\n<p>Faster potato variation: microwave the halved potatoes for 4 to 5 minutes first, then add everything to the sheet pan at once and roast for about 20 minutes, checking that the chicken reaches 165°F.</p>\n<p>Make-it-a-bowl variation: serve over microwave rice with cucumber, tomato, feta, and tzatziki.</p>\n<p>Kid-friendly note: keep olives and feta mostly on one side of the pan if some family members prefer simpler flavors.</p>\n<p>Suggested featured image filename: sheet-pan-greek-chicken-and-potatoes-approved-featured.png</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/a8f8ae457e58.png",
+  "wordpressId": 423,
+  "schemaVersion": 1
+}

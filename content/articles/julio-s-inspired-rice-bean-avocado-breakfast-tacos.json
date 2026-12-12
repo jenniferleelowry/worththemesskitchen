@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 587,
+  "slug": "julio-s-inspired-rice-bean-avocado-breakfast-tacos",
+  "title": "Julio’s-Inspired Rice, Bean & Avocado Breakfast Tacos",
+  "date": "2026-08-27T00:26:57",
+  "modified": "2026-08-27T00:26:57",
+  "originalUrl": "https://worththemesskitchen.com/julio-s-inspired-rice-bean-avocado-breakfast-tacos/",
+  "categories": [
+    359,
+    102,
+    98
+  ],
+  "tags": [
+    642,
+    643,
+    646,
+    647,
+    644,
+    645,
+    648
+  ],
+  "recipeIds": [
+    585
+  ],
+  "images": {
+    "hero": "/images/wordpress/165e15729a27.png",
+    "heroAlt": "Julio's-Inspired Rice, Bean & Avocado Breakfast Tacos recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Julio's-Inspired Rice, Bean & Avocado Breakfast Tacos - Worth the Mess Kitchen",
+    "description": "Make Austin-inspired breakfast tacos with rice, refried beans, melted cheese, and avocado. A hearty, egg-free combination inspired by Julio’s.",
+    "socialImage": "/images/wordpress/165e15729a27.png"
+  },
+  "discovery": {
+    "id": 587,
+    "title": "Julio’s-Inspired Rice, Bean & Avocado Breakfast Tacos",
+    "url": "https://worththemesskitchen.com/julio-s-inspired-rice-bean-avocado-breakfast-tacos/",
+    "image": "/images/wordpress/afd259397dce.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

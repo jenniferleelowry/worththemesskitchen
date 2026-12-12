@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1036,
+  "slug": "feeling-tipsy-money-well-studio",
+  "title": "Feeling Tipsy",
+  "date": "2026-11-25T23:56:46",
+  "modified": "2026-11-25T23:56:48",
+  "originalUrl": "https://worththemesskitchen.com/feeling-tipsy-money-well-studio/",
+  "categories": [
+    98
+  ],
+  "tags": [
+    1207,
+    1375,
+    1357,
+    1374,
+    1376,
+    1377,
+    1209,
+    1373
+  ],
+  "recipeIds": [
+    1034
+  ],
+  "images": {
+    "hero": "/images/wordpress/38a6168847d0.png",
+    "heroAlt": "Feeling Tipsy recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Feeling Tipsy - Worth the Mess Kitchen",
+    "description": "A sparkling tequila cocktail with pineapple, lime, jalapeño and a brut rosé finish.",
+    "socialImage": "/images/wordpress/38a6168847d0.png"
+  },
+  "discovery": {
+    "id": 1036,
+    "title": "Feeling Tipsy",
+    "url": "https://worththemesskitchen.com/feeling-tipsy-money-well-studio/",
+    "image": "/images/wordpress/cb8b91e5f06f.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

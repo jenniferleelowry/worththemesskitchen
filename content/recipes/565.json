@@ -1,0 +1,329 @@
+{
+  "name": "East India Gimlet (inspired by Dishoom)",
+  "summary": "<p>This East India Gimlet is a fresh-lime, simple-syrup adaptation inspired by the spirit of Dishoom and its Permit Room bar: crisp London Dry gin, bright lime, a gentle herbal lift from dill, and a savory snap from celery bitters.</p>\n<p>Instead of leaning on bottled lime cordial, this version uses the more traditional sour-style balance of fresh lime juice and simple syrup. The result is clean, cold, and polished, with just enough green, savory intrigue to make it feel restaurant-worthy without being fussy.</p>",
+  "type": "food",
+  "servings": "1",
+  "servings_unit": "cocktail",
+  "prep_time": "5",
+  "cook_time": "0",
+  "total_time": "5",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 576,
+        "name": "Cocktail",
+        "slug": "cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 576,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 577,
+        "name": "Indian-Inspired",
+        "slug": "indian-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 577,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 581,
+        "name": "celery bitters cocktail",
+        "slug": "celery-bitters-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 581,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 580,
+        "name": "dill gimlet",
+        "slug": "dill-gimlet",
+        "term_group": 0,
+        "term_taxonomy_id": 580,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 579,
+        "name": "Dishoom gimlet",
+        "slug": "dishoom-gimlet",
+        "term_group": 0,
+        "term_taxonomy_id": 579,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 578,
+        "name": "East India Gimlet",
+        "slug": "east-india-gimlet",
+        "term_group": 0,
+        "term_taxonomy_id": 578,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 582,
+        "name": "gin lime cocktail",
+        "slug": "gin-lime-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 582,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 564,
+      "amount": "",
+      "name": "cocktail shaker",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 565,
+      "amount": "",
+      "name": "jigger",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 566,
+      "amount": "",
+      "name": "muddler",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 67,
+      "amount": "",
+      "name": "Fine-mesh strainer",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 567,
+      "amount": "",
+      "name": "coupe glass or Nick &amp; Nora glass",
+      "notes": "",
+      "uid": 4
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 ounces London Dry gin",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 568
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 3/4 ounce fresh lime juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 569
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 ounce simple syrup",
+          "notes": "or up to 3/4 ounce for a sweeter version",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 570
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 dashes celery bitters",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 571
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 small sprig fresh dill",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 572
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- Ice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 573
+        }
+      ],
+      "name": "Cocktail",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 delicate sprig fresh dill",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 574
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 small lime wedge",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 575
+        }
+      ],
+      "name": "Garnish",
+      "uid": 9
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Chill a coupe or Nick &amp; Nora glass.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the dill sprig to a cocktail shaker and lightly press it with a muddler or the back of a spoon. Do not pulverize it.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Add the gin, fresh lime juice, simple syrup, celery bitters, and a generous scoop of ice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Shake very well until the shaker feels thoroughly cold, about 12 to 15 seconds.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Double-strain into the chilled glass through a fine mesh strainer.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Garnish with a delicate sprig of dill and, if you like, a small lime wedge.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Taste and adjust future rounds with up to 3/4 ounce simple syrup if you prefer a sweeter, cordial-style gimlet.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "",
+  "nutrition": [],
+  "image_url": "/images/wordpress/b3f90252812e.png",
+  "wordpressId": 565,
+  "schemaVersion": 1
+}

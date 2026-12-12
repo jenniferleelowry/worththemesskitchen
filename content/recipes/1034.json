@@ -1,0 +1,295 @@
+{
+  "name": "Feeling Tipsy",
+  "summary": "<p>A sparkling tequila cocktail with pineapple, lime, jalapeño and a brut rosé finish.</p>",
+  "type": "food",
+  "servings": "1",
+  "servings_unit": "cocktail",
+  "prep_time": "5",
+  "cook_time": "0",
+  "total_time": "5",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 576,
+        "name": "Cocktail",
+        "slug": "cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 576,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [],
+    "keyword": [
+      {
+        "term_id": 1369,
+        "name": "Feeling Tipsy cocktail",
+        "slug": "feeling-tipsy-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1369,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1372,
+        "name": "jalapeno cocktail",
+        "slug": "jalapeno-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1372,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1354,
+        "name": "Money Well Studio",
+        "slug": "money-well-studio",
+        "term_group": 0,
+        "term_taxonomy_id": 1354,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 4,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1370,
+        "name": "pineapple tequila cocktail",
+        "slug": "pineapple-tequila-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1370,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1371,
+        "name": "sparkling rose cocktail",
+        "slug": "sparkling-rose-cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 1371,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "uid": 0,
+      "id": 564,
+      "amount": "",
+      "name": "cocktail shaker",
+      "notes": ""
+    },
+    {
+      "uid": 1,
+      "id": 565,
+      "amount": "",
+      "name": "jigger",
+      "notes": ""
+    },
+    {
+      "uid": 2,
+      "id": 67,
+      "amount": "",
+      "name": "Fine-mesh strainer",
+      "notes": ""
+    },
+    {
+      "uid": 3,
+      "id": 1361,
+      "amount": "",
+      "name": "Large coupe glass",
+      "notes": ""
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "1½ ounces reposado tequila",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1362
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "ounce",
+          "name": "pineapple juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 1196,
+          "id": 1363
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "½ ounce fresh lime juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1364
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "¼ ounce agave syrup",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1365
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "",
+          "name": "thin jalapeño slice",
+          "notes": "plus 1 more for garnish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1366
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "1½ ounces chilled brut sparkling rosé",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1367
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "",
+          "name": "small pinch salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1368
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "Ice",
+          "notes": "for shaking",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 573
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Chill a large coupe glass.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the tequila, pineapple juice, lime juice, agave syrup, one jalapeño slice and salt to a shaker with ice.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Shake until cold, then double-strain into the coupe.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Pour the chilled sparkling rosé in gently. Do not shake after adding the sparkling wine.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Float the remaining thin jalapeño slice on top.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<ul>\n<li>Use brut sparkling rosé to keep the finish dry.</li>\n<li>Jalapeño heat varies; start with the single thin slice specified.</li>\n<li>Ice for shaking is a preparation aid made explicit here; the source cocktail measurements are unchanged.</li>\n<li>Preparation time is an editorial estimate, not a timing published by the source.</li>\n</ul>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/38a6168847d0.png",
+  "wordpressId": 1034,
+  "schemaVersion": 1
+}

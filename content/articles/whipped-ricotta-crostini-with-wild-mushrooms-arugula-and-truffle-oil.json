@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 666,
+  "slug": "whipped-ricotta-crostini-with-wild-mushrooms-arugula-and-truffle-oil",
+  "title": "Whipped Ricotta Crostini with Wild Mushrooms, Arugula and Truffle Oil",
+  "date": "2026-08-29T20:01:26",
+  "modified": "2026-08-29T20:01:26",
+  "originalUrl": "https://worththemesskitchen.com/whipped-ricotta-crostini-with-wild-mushrooms-arugula-and-truffle-oil/",
+  "categories": [
+    98
+  ],
+  "tags": [
+    833,
+    834,
+    829,
+    831,
+    832,
+    835,
+    828,
+    830
+  ],
+  "recipeIds": [
+    664
+  ],
+  "images": {
+    "hero": "/images/wordpress/cf726eea9057.png",
+    "heroAlt": "Whipped Ricotta Crostini with Wild Mushrooms, Arugula and Truffle Oil recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Whipped Ricotta Crostini with Wild Mushrooms, Arugula and Truffle Oil - Worth the Mess Kitchen",
+    "description": "Crisp crostini topped with lemony whipped ricotta, roasted wild mushrooms, peppery arugula, shaved Parmesan, and a tiny drizzle of truffle oil.",
+    "socialImage": "/images/wordpress/cf726eea9057.png"
+  },
+  "discovery": {
+    "id": 666,
+    "title": "Whipped Ricotta Crostini with Wild Mushrooms, Arugula and Truffle Oil",
+    "url": "https://worththemesskitchen.com/whipped-ricotta-crostini-with-wild-mushrooms-arugula-and-truffle-oil/",
+    "image": "/images/wordpress/bf748a48db68.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

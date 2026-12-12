@@ -1,0 +1,518 @@
+{
+  "name": "Shepherd’s Pie with Carrots, No Peas",
+  "summary": "<p>This one is pure nostalgia for me. When I was a kid in preschool, life was good when shepherd’s pie was on the menu. It was warm, comforting, familiar, and exactly the kind of meal that felt like a treat without being fancy. And because we were kids, peas were not exactly welcome guests at the table. So the shepherd’s pie I remember didn’t have peas in it, and neither does this one.</p>\n<p>This version keeps that same cozy feel, with a savory lamb filling, carrots, onion, Worcestershire, tomato paste, herbs, and a splash of red wine, all tucked under a thick layer of creamy mashed potatoes.<br/>The potato topping is intentionally a little rustic. Drag a fork or spoon across the top before baking so you get plenty of craggy edges that turn beautifully golden in the oven.<br/>If you prefer beef, you can absolutely use it, though technically that makes it cottage pie. Either way, the method works.</p>",
+  "type": "food",
+  "servings": "6",
+  "servings_unit": "",
+  "prep_time": "25",
+  "cook_time": "45",
+  "total_time": "70",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 912,
+        "name": "Comfort Food",
+        "slug": "comfort-food",
+        "term_group": 0,
+        "term_taxonomy_id": 912,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 3,
+        "filter": "raw"
+      },
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [],
+    "keyword": []
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 1/2 pounds Yukon Gold or russet potatoes",
+          "notes": "peeled and cut into chunks",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 896
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 tablespoons unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 753
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup whole milk or half-and-half",
+          "notes": "warmed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 897
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup sour cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 898
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon kosher salt",
+          "notes": "plus more for the cooking water",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 316
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 899
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup finely grated Parmesan",
+          "notes": "divided",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 846
+        }
+      ],
+      "name": "For the Potato Topping",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 385
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 pounds ground lamb or ground beef",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 900
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 medium yellow onion",
+          "notes": "finely diced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 901
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 medium carrots",
+          "notes": "peeled and diced small",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 902
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 3 garlic cloves",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 903
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons tomato paste",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 904
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon Worcestershire sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 905
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon dried thyme",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 906
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon chopped fresh rosemary",
+          "notes": "or 1/2 teaspoon dried",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 907
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 368
+        },
+        {
+          "uid": 18,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 899
+        },
+        {
+          "uid": 19,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 908
+        },
+        {
+          "uid": 20,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup dry red wine",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 909
+        },
+        {
+          "uid": 21,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/4 cups beef broth",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 910
+        },
+        {
+          "uid": 22,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon Dijon mustard",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 911
+        }
+      ],
+      "name": "For the Filling",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Place the potatoes in a large pot and cover with cold, well-salted water. Bring to a boil, then reduce to a steady simmer and cook for 15 to 18 minutes, or until the potatoes are very tender.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Drain well and return the potatoes to the hot pot for a minute to let excess moisture evaporate.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Add the butter, warm milk, sour cream, salt, pepper, and 1/4 cup of the Parmesan. Mash until creamy but still slightly rustic. Set aside.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Preheat the oven to 400°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Heat the olive oil in a large skillet over medium-high heat. Add the ground lamb or ground beef and cook, breaking it into small pieces, until deeply browned, about 6 to 8 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>If the meat gives off a large amount of fat, spoon off the excess, leaving about 1 tablespoon in the pan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Add the onion and carrots to the skillet. Reduce the heat to medium and cook for 7 to 9 minutes, stirring occasionally, until the vegetables begin to soften.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Add the garlic and cook for 30 seconds.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Stir in the tomato paste, Worcestershire, thyme, rosemary, salt, and pepper. Cook for 1 to 2 minutes, until the tomato paste darkens slightly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Sprinkle the flour over the mixture and stir for 1 minute.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Pour in the red wine and scrape up any browned bits from the bottom of the skillet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Simmer for 2 to 3 minutes, then add the beef broth and Dijon mustard.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Reduce the heat to medium-low and simmer for 6 to 8 minutes, until the mixture becomes thick and glossy. The filling should be saucy but not watery.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>Taste and adjust the salt and pepper if needed.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>Transfer the filling to a 2 1/2- to 3-quart baking dish.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Spoon the mashed potatoes over the filling and gently spread them all the way to the edges. Use the back of a spoon or a fork to create peaks and ridges across the surface.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>Sprinkle the remaining 1/4 cup Parmesan over the potatoes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>Bake for 25 to 30 minutes, until the filling is bubbling around the edges.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 19,
+          "name": "",
+          "text": "<p>For a more deeply golden top, switch the oven to broil for the final 2 to 4 minutes. Watch closely so the potatoes brown without burning.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 20,
+          "name": "",
+          "text": "<p>Let the shepherd’s pie rest for 10 minutes before serving.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>- **No peas:** This version is deliberately pea-free, partly because that is how I remember it from childhood. The carrots give the filling enough sweetness and texture on their own.<br />- **Lamb or beef:** Lamb makes this a traditional shepherd’s pie, while beef technically makes it cottage pie. The recipe works beautifully with either, so use whichever you prefer or already have.<br />- **Make ahead:** Assemble the entire dish up to one day ahead, cover, and refrigerate. Add about 10 extra minutes to the baking time if starting cold.<br />- **For extra-crispy potatoes:** Dot the top with a tablespoon of softened butter before baking.<br />- **Wine substitute:** Replace the red wine with additional beef broth if you prefer.<br />- **Texture:** Keep the filling fairly thick. A watery filling will make the mashed potato layer sink.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/21cdc42db5ce.png",
+  "wordpressId": 747,
+  "schemaVersion": 1
+}

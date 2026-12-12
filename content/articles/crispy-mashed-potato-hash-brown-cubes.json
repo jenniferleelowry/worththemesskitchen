@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 714,
+  "slug": "crispy-mashed-potato-hash-brown-cubes",
+  "title": "Crispy Mashed Potato & Hash Brown Cubes",
+  "date": "2026-08-30T19:19:00",
+  "modified": "2026-08-30T19:20:02",
+  "originalUrl": "https://worththemesskitchen.com/crispy-mashed-potato-hash-brown-cubes/",
+  "categories": [
+    98,
+    359,
+    102,
+    100,
+    103,
+    104
+  ],
+  "tags": [
+    860,
+    863,
+    862,
+    867,
+    865,
+    861,
+    864,
+    866
+  ],
+  "recipeIds": [
+    712
+  ],
+  "images": {
+    "hero": "/images/wordpress/b5c61a0247dd.png",
+    "heroAlt": "Crispy Mashed Potato & Hash Brown Cubes recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Crispy Mashed Potato & Hash Brown Cubes - Worth the Mess Kitchen",
+    "description": "Make crispy potato cubes with mashed Yukon Gold potatoes and shredded hash browns. Chill, cut, and crisp them for a golden side dish or appetizer.",
+    "socialImage": "/images/wordpress/b5c61a0247dd.png"
+  },
+  "discovery": {
+    "id": 714,
+    "title": "Crispy Mashed Potato & Hash Brown Cubes",
+    "url": "https://worththemesskitchen.com/crispy-mashed-potato-hash-brown-cubes/",
+    "image": "/images/wordpress/cac86b1815fc.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

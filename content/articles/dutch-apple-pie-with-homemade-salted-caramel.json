@@ -26,11 +26,14 @@
     "socialImage": "/images/wordpress/b4fee0003ced.png"
   },
   "discovery": {
-    "yumminess": null,
-    "effort": null,
-    "score": null,
-    "timeOverride": null,
-    "tags": [],
-    "migrationStatus": "needs WordPress custom-field export"
+    "id": 1150,
+    "title": "Dutch Apple Pie with Homemade Salted Caramel",
+    "url": "https://worththemesskitchen.com/dutch-apple-pie-with-homemade-salted-caramel/",
+    "image": "/images/wordpress/19c4ade0e5fe.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
   }
 }

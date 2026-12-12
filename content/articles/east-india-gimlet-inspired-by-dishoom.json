@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 567,
+  "slug": "east-india-gimlet-inspired-by-dishoom",
+  "title": "East India Gimlet (inspired by Dishoom)",
+  "date": "2026-08-26T22:23:28",
+  "modified": "2026-09-29T16:14:47",
+  "originalUrl": "https://worththemesskitchen.com/east-india-gimlet-inspired-by-dishoom/",
+  "categories": [
+    98,
+    563,
+    836
+  ],
+  "tags": [
+    587,
+    586,
+    585,
+    584,
+    583,
+    588
+  ],
+  "recipeIds": [
+    565
+  ],
+  "images": {
+    "hero": "/images/wordpress/4b48ce4db2f6.jpeg",
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "East India Gimlet (inspired by Dishoom) - Worth the Mess Kitchen",
+    "description": "Shake an East India Gimlet with London Dry gin, fresh lime, dill, and celery bitters. A bright, savory cocktail inspired by Dishoom.",
+    "socialImage": "/images/wordpress/ae9d6e440b88.jpeg"
+  },
+  "discovery": {
+    "id": 567,
+    "title": "East India Gimlet (inspired by Dishoom)",
+    "url": "https://worththemesskitchen.com/east-india-gimlet-inspired-by-dishoom/",
+    "image": "/images/wordpress/ae9d6e440b88.jpeg",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

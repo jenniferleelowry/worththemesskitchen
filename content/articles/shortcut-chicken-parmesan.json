@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 432,
+  "slug": "shortcut-chicken-parmesan",
+  "title": "Shortcut Chicken Parmesan",
+  "date": "2026-08-21T22:51:25",
+  "modified": "2026-08-25T22:40:40",
+  "originalUrl": "https://worththemesskitchen.com/shortcut-chicken-parmesan/",
+  "categories": [
+    103,
+    98
+  ],
+  "tags": [
+    303,
+    357,
+    355,
+    302,
+    354,
+    356
+  ],
+  "recipeIds": [
+    430
+  ],
+  "images": {
+    "hero": "/images/wordpress/b9d51862b4ff.png",
+    "heroAlt": "Shortcut Chicken Parmesan recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Shortcut Chicken Parmesan | Worth the Mess Kitchen",
+    "description": "Make shortcut chicken Parmesan with crispy chicken, marinara, melty cheese, and a faster weeknight-friendly method.",
+    "socialImage": "/images/wordpress/b9d51862b4ff.png"
+  },
+  "discovery": {
+    "id": 432,
+    "title": "Shortcut Chicken Parmesan",
+    "url": "https://worththemesskitchen.com/shortcut-chicken-parmesan/",
+    "image": "/images/wordpress/f43e38008725.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

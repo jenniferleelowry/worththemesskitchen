@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1050,
+  "slug": "love-on-the-rocks-money-well-studio",
+  "title": "Love on the Rocks",
+  "date": "2026-11-25T23:57:58",
+  "modified": "2026-11-25T23:57:59",
+  "originalUrl": "https://worththemesskitchen.com/love-on-the-rocks-money-well-studio/",
+  "categories": [
+    98
+  ],
+  "tags": [
+    1207,
+    1385,
+    1386,
+    1387,
+    1357,
+    1373,
+    1389,
+    1388
+  ],
+  "recipeIds": [
+    1048
+  ],
+  "images": {
+    "hero": "/images/wordpress/4c723cef326a.png",
+    "heroAlt": "Love on the Rocks recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Love on the Rocks - Worth the Mess Kitchen",
+    "description": "A bright tequila highball with fresh lime, tonic water and an optional seasoned rim.",
+    "socialImage": "/images/wordpress/4c723cef326a.png"
+  },
+  "discovery": {
+    "id": 1050,
+    "title": "Love on the Rocks",
+    "url": "https://worththemesskitchen.com/love-on-the-rocks-money-well-studio/",
+    "image": "/images/wordpress/a5c05d12e907.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

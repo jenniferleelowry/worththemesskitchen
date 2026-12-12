@@ -1,0 +1,4 @@
+---
+import Base from '../../layouts/Base.astro';import RecipeGrid from '../../components/RecipeGrid.astro';import {tags,articles,plain} from '../../lib/content';export function getStaticPaths(){return tags().map(tag=>({params:{slug:tag.slug},props:{tag}}));}const {tag}=Astro.props;const posts=articles().filter(p=>p.tags.includes(tag.id));
+---
+<Base title={`${plain(tag.name)} | Worth the Mess Kitchen`}><section class="page-intro"><p class="eyebrow">RECIPE TAG</p><h1 set:html={tag.name}/><p set:html={tag.description}/></section><RecipeGrid posts={posts}/></Base>

@@ -1,0 +1,706 @@
+{
+  "name": "Whipped Ricotta Crostini with Wild Mushrooms, Arugula and Truffle Oil",
+  "summary": "<p>Crisp crostini topped with lemony whipped ricotta, roasted wild mushrooms, peppery arugula, shaved Parmesan, and a tiny drizzle of truffle oil.</p>",
+  "type": "food",
+  "servings": "8",
+  "servings_unit": "crostini",
+  "prep_time": "20",
+  "cook_time": "20",
+  "total_time": "40",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 3,
+        "name": "Appetizer",
+        "slug": "appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 3,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 6,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 824,
+        "name": "arugula",
+        "slug": "arugula",
+        "term_group": 0,
+        "term_taxonomy_id": 824,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 827,
+        "name": "crostini appetizer",
+        "slug": "crostini-appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 827,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 741,
+        "name": "Eat Like a Federal Reserve Chairman",
+        "slug": "eat-like-a-federal-reserve-chairman",
+        "term_group": 0,
+        "term_taxonomy_id": 741,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 737,
+        "name": "Federal Reserve",
+        "slug": "federal-reserve",
+        "term_group": 0,
+        "term_taxonomy_id": 737,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 738,
+        "name": "Federal Reserve chairman",
+        "slug": "federal-reserve-chairman",
+        "term_group": 0,
+        "term_taxonomy_id": 738,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 733,
+        "name": "Jackson Hole",
+        "slug": "jackson-hole",
+        "term_group": 0,
+        "term_taxonomy_id": 733,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 739,
+        "name": "Jackson Hole symposium",
+        "slug": "jackson-hole-symposium",
+        "term_group": 0,
+        "term_taxonomy_id": 739,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 734,
+        "name": "Jackson Lake Lodge",
+        "slug": "jackson-lake-lodge",
+        "term_group": 0,
+        "term_taxonomy_id": 734,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 825,
+        "name": "parmesan",
+        "slug": "parmesan",
+        "term_group": 0,
+        "term_taxonomy_id": 825,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 820,
+        "name": "ricotta crostini",
+        "slug": "ricotta-crostini",
+        "term_group": 0,
+        "term_taxonomy_id": 820,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 822,
+        "name": "roasted mushrooms",
+        "slug": "roasted-mushrooms",
+        "term_group": 0,
+        "term_taxonomy_id": 822,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 823,
+        "name": "truffle oil",
+        "slug": "truffle-oil",
+        "term_group": 0,
+        "term_taxonomy_id": 823,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 826,
+        "name": "vegetarian appetizer",
+        "slug": "vegetarian-appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 826,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 819,
+        "name": "whipped ricotta crostini",
+        "slug": "whipped-ricotta-crostini",
+        "term_group": 0,
+        "term_taxonomy_id": 819,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 821,
+        "name": "wild mushrooms",
+        "slug": "wild-mushrooms",
+        "term_group": 0,
+        "term_taxonomy_id": 821,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 809,
+      "amount": "",
+      "name": "Baking sheets",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 361,
+      "amount": "",
+      "name": "parchment paper",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 183,
+      "amount": "",
+      "name": "food processor",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 65,
+      "amount": "",
+      "name": "Mixing bowl",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 256,
+      "amount": "",
+      "name": "chef's knife",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 5
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 baguette",
+          "notes": "sliced on the diagonal into 16 pieces",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 810
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 343
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- Kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        }
+      ],
+      "name": "Crostini",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 cup whole-milk ricotta",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 811
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons heavy cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 812
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon extra-virgin olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 813
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon finely grated lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 525
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 623
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- Freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        }
+      ],
+      "name": "Whipped Ricotta",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 12 ounces mixed mushrooms",
+          "notes": "such as cremini, oyster, shiitake, and maitake",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 814
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 tablespoons olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 815
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon fresh thyme leaves",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 707
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 368
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- Freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        }
+      ],
+      "name": "Roasted Wild Mushrooms",
+      "uid": 2
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 cup baby arugula",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 816
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 ounce Parmesan",
+          "notes": "shaved",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 817
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon fresh lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 665
+        },
+        {
+          "uid": 18,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon truffle oil",
+          "notes": "plus more only if needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 818
+        }
+      ],
+      "name": "To Finish",
+      "uid": 3
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oven to 425°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Arrange the baguette slices on a baking sheet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Brush lightly with olive oil and season with a small pinch of kosher salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Bake for 7 to 9 minutes, turning once, until crisp and lightly golden.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Set aside.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Tear or slice the mushrooms into varied bite-size pieces. Keeping them slightly irregular gives the finished crostini a more natural texture.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Toss the mushrooms with olive oil, thyme, salt, and several grinds of black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Spread them in a single layer on a baking sheet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Roast for 15 to 18 minutes, until browned at the edges and their moisture has cooked away.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Set aside to cool slightly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Add the ricotta, heavy cream, olive oil, lemon zest, salt, and black pepper to a food processor.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Process for 1 to 2 minutes, scraping down the sides as needed, until the ricotta is airy and smooth.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Taste and adjust the seasoning.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>Toss the baby arugula very lightly with the lemon juice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>Spread each toasted baguette slice generously with whipped ricotta.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Top with roasted mushrooms.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>Add a few leaves of arugula.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>Finish with shaved Parmesan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 19,
+          "name": "",
+          "text": "<p>Drizzle each crostini with the smallest amount of truffle oil.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 20,
+          "name": "",
+          "text": "<p>Arrange the crostini on a large platter and serve while the mushrooms are still slightly warm.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 21,
+          "name": "",
+          "text": "<p>For a more casual presentation, place the whipped ricotta, mushrooms, arugula, Parmesan, and toasted bread out separately and let everyone assemble their own.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>- Roast the mushrooms in a single layer so they brown instead of steam.<br />- A mix of mushroom varieties creates better flavor and texture, but all cremini mushrooms will still work well.<br />- Whole-milk ricotta gives the best texture.<br />- If your ricotta seems especially wet, drain it in a fine-mesh sieve for 20 to 30 minutes before whipping.<br />- Truffle oil can overwhelm the dish very quickly. Start with less than you think you need.<br />- The whipped ricotta can be made a day ahead and refrigerated.<br />- The mushrooms can be roasted several hours ahead and rewarmed briefly before serving.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/cf726eea9057.png",
+  "wordpressId": 664,
+  "schemaVersion": 1
+}

@@ -10,7 +10,7 @@ WordPress currently separates posts from WP Recipe Maker custom post records. Th
 - WPRM recipe → recipe JSON keyed by original ID. Source groups, amounts/units as strings, images, times, servings and nutrition remain intact. Do not recalculate recipe amounts during migration.
 - Featured media → hero image; WPRM image → recipe image; process images stay in story order with original captions/alt text.
 - Rank Math/public head → stored SEO title, description and social image. Canonicals, robots rules, redirects and complete plugin metadata still need migration validation.
-- Discovery plugin → reserved fields for yumminess, effort, score, time override and tags. These private custom post fields are not in the inspected REST response; null values explicitly require export, not default scores.
+- Discovery plugin → current public carousel payload for yumminess, effort, score, time and tags. These values match what readers see, including any defaults the WordPress plugin applies. Recipes excluded from the source carousel remain excluded; no new editorial scores are invented.
 - Kadence blocks → retained source HTML with sanitized rendering for the prototype; final templates replace plugin-specific layout behavior. Shortcodes require explicit conversion, not blind copying.
 - Categories/tags → ID-preserving taxonomy JSON; hierarchy retained for archive routes.
 

@@ -1,0 +1,535 @@
+{
+  "name": "Sesame-Crusted Salmon with Hoisin-Braised Baby Bok Choy and Sauce Verte",
+  "summary": "<p>On September 24, 2026, the White House hosted President Xi Jinping of China and Madame Peng Liyuan for a state dinner. The <a href=\"https://www.whitehouse.gov/briefings-statements/2026/09/first-lady-melania-trump-releases-details-on-the-state-dinner-with-his-excellency-xi-jinping-president-of-the-peoples-republic-of-china-and-madame-peng-liyuan/\">official menu</a> paired sesame-crusted sea bass with braised baby bok choy, roasted eggplant, and a bright sauce verte. Its first course was yellow squash velouté with wild mushrooms, crispy pancetta, and scallion oil.</p>\n<p>The White House can put sea bass on the state dinner menu; at my fish counter, it was $35 a pound. Official White House entertaining can be paid with public funds, but I have no itemized bill for this particular dinner. For those of us paying at the register, salmon brings the same rich, tender fish and sesame-crusted drama at a friendlier price. The bok choy gets an extra flourish from its braising juices reduced with hoisin and soy, while a blended lemon-herb sauce brightens the whole plate. I skipped the eggplant. This is my home adaptation of the published menu, not an official White House recipe.</p>\n<p>If you want the full dinner progression, start with my <a href=\"https://worththemesskitchen.com/white-house-inspired-yellow-squash-velout-with-oyster-mushroom-fricass-e-crispy-pancetta-scallion-oil/\">White House-inspired yellow squash velouté with oyster mushroom fricassée, crispy pancetta, and scallion oil</a>.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "20",
+  "cook_time": "20",
+  "total_time": "40",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 5,
+        "name": "Main Course",
+        "slug": "main-course",
+        "term_group": 0,
+        "term_taxonomy_id": 5,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1050,
+        "name": "Chinese-inspired",
+        "slug": "chinese-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 1050,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 792,
+        "name": "French-Inspired",
+        "slug": "french-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 792,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1066,
+        "name": "hoisin baby bok choy",
+        "slug": "hoisin-baby-bok-choy",
+        "term_group": 0,
+        "term_taxonomy_id": 1066,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1053,
+        "name": "sauce verte",
+        "slug": "sauce-verte",
+        "term_group": 0,
+        "term_taxonomy_id": 1053,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1065,
+        "name": "sesame-crusted salmon",
+        "slug": "sesame-crusted-salmon",
+        "term_group": 0,
+        "term_taxonomy_id": 1065,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1067,
+        "name": "skin-on salmon",
+        "slug": "skin-on-salmon",
+        "term_group": 0,
+        "term_taxonomy_id": 1067,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1055,
+        "name": "state dinner inspired",
+        "slug": "state-dinner-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 1055,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 1036,
+      "amount": "",
+      "name": "nonstick skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 1037,
+      "amount": "",
+      "name": "large skillet with lid",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 1038,
+      "amount": "",
+      "name": "small blender or immersion blender",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 1039,
+      "amount": "",
+      "name": "fish spatula",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 1040,
+      "amount": "",
+      "name": "instant-read thermometer",
+      "notes": "",
+      "uid": 4
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "4",
+          "unit": "",
+          "name": "center-cut",
+          "notes": "skin-on salmon fillets (5–6 ounces each), pin bones removed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1063
+        },
+        {
+          "uid": 2,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "white sesame seeds",
+          "notes": "or a mix of white and black",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1042
+        },
+        {
+          "uid": 3,
+          "amount": "3/4",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "neutral oil",
+          "notes": "such as avocado oil",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 45
+        }
+      ],
+      "name": "Sesame-crusted salmon",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 6,
+          "amount": "4",
+          "unit": "",
+          "name": "–6 baby bok choy",
+          "notes": "halved lengthwise",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1043
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "neutral oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 45
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "",
+          "name": "garlic clove",
+          "notes": "finely minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 933
+        },
+        {
+          "uid": 9,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "low-sodium vegetable or chicken broth",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1044
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "hoisin sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1064
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "soy sauce",
+          "notes": "or to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 144
+        },
+        {
+          "uid": 12,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "kosher salt",
+          "notes": "only if needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        }
+      ],
+      "name": "Hoisin-braised baby bok choy",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 13,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "packed flat-leaf parsley leaves",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1045
+        },
+        {
+          "uid": 14,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "chopped chives",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1046
+        },
+        {
+          "uid": 15,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "finely minced shallot",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1030
+        },
+        {
+          "uid": 16,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "finely grated lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1047
+        },
+        {
+          "uid": 17,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "fresh lemon juice",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1048
+        },
+        {
+          "uid": 18,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "extra-virgin olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 672
+        },
+        {
+          "uid": 19,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        },
+        {
+          "uid": 20,
+          "amount": "1",
+          "unit": "",
+          "name": "–2 teaspoons cold water",
+          "notes": "only if needed for blending",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1049
+        }
+      ],
+      "name": "Blended sauce verte",
+      "uid": 2
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p><strong>Blend the sauce verte.</strong> Combine parsley, chives, shallot, lemon zest, lemon juice, olive oil, and a pinch of salt in a small blender or narrow cup for an immersion blender. Blend until mostly smooth and bright green. Add cold water 1 teaspoon at a time only if needed to keep the blades moving. Taste for lemon and salt. Set aside.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p><strong>Braise and glaze the bok choy.</strong> Rinse between the leaves and dry thoroughly. Heat 1 tablespoon neutral oil in a large skillet over medium-high heat. Sear the bok choy cut-side down, undisturbed, for 2–3 minutes. Add garlic to an open spot for about 20 seconds, then pour in the broth. Cover and cook 2–3 minutes, until the stems are tender with a little crunch. Transfer bok choy to a warm plate, leaving the braising liquid in the skillet. Stir hoisin and soy sauce into the liquid and simmer uncovered for 1–2 minutes until lightly syrupy. If the pan is nearly dry, add 1 tablespoon water. Return the bok choy and turn gently to coat. Taste before adding salt; keep warm.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p><strong>Crust the salmon.</strong> Pat fillets dry, especially the skin. Season both sides with salt and pepper. Spread sesame seeds on a plate and press the flesh side of each fillet into them. Leave the skin bare.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p><strong>Cook skin-side down.</strong> Heat 1 tablespoon neutral oil in a nonstick or well-seasoned skillet over medium heat. Add salmon skin-side down and press gently with a spatula for the first 15–20 seconds to keep the skin flat. Cook about 5–7 minutes for average-thickness fillets, until the skin is crisp and the fish looks mostly opaque up its sides. Lower the heat if it browns too quickly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p><strong>Toast the sesame side.</strong> Flip carefully and cook sesame-side down for 1–2 minutes, until the seeds are golden. For a thick fillet, turn it back skin-side down and finish gently at low heat. Cooking time depends on thickness; 145°F in the thickest part is the food-safety benchmark.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p><strong>Serve.</strong> Set salmon skin-side down and sesame-side up beside the bok choy. Spoon the blended sauce verte around the fish, keeping its crust mostly uncovered. Keep the hoisin glaze primarily on the bok choy.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<ul>\n<li><strong>Skinless salmon:</strong> Press sesame seeds onto one side, cook that side first over medium heat for about 3–4 minutes, then flip and finish gently. Adjust to fillet thickness.</li>\n<li><strong>Fish options:</strong> Wild salmon is often leaner and may cook faster than farmed Atlantic salmon. Watch the fish rather than relying only on the clock.</li>\n<li><strong>Nutrition estimate:</strong> About 600 calories per serving assumes four 5–6-ounce farmed Atlantic salmon fillets and that all the listed oils, seeds, and sauces are divided evenly and eaten. It excludes rice. Actual calories vary with salmon type, portion size, and oil left in the pan.</li>\n<li><strong>Seasoning:</strong> Hoisin and soy sauces vary in saltiness. Use gluten-free versions if needed.</li>\n<li><strong>Serving idea:</strong> Steamed rice makes this a fuller meal.</li>\n</ul>\n",
+  "nutrition": {
+    "calories": 600
+  },
+  "image_url": "/images/wordpress/03a84b006872.png",
+  "wordpressId": 875,
+  "schemaVersion": 1
+}

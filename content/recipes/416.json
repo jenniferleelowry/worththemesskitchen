@@ -1,0 +1,474 @@
+{
+  "name": "15-Minute Beef & Broccoli",
+  "summary": "<p>This 15-Minute Beef &amp; Broccoli is exactly what the 6:15 Dinner series is for: fast, filling, family-friendly, and easier than waiting for takeout.</p>\n<p>Pre-sliced beef, bagged broccoli florets, and microwave rice keep the prep work to a minimum, while a simple sweet-savory sauce makes it feel like a real dinner instead of a backup plan. It is the kind of meal you can pull together on a busy weeknight without sacrificing flavor.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "5",
+  "cook_time": "10",
+  "total_time": "15",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 154,
+        "name": "Asian-inspired",
+        "slug": "asian-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 154,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 293,
+        "name": "15-minute beef and broccoli",
+        "slug": "15-minute-beef-and-broccoli",
+        "term_group": 0,
+        "term_taxonomy_id": 293,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 297,
+        "name": "6:15 dinner",
+        "slug": "615-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 297,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 9,
+        "filter": "raw"
+      },
+      {
+        "term_id": 298,
+        "name": "beef and broccoli with rice",
+        "slug": "beef-and-broccoli-with-rice",
+        "term_group": 0,
+        "term_taxonomy_id": 298,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 294,
+        "name": "easy beef and broccoli",
+        "slug": "easy-beef-and-broccoli",
+        "term_group": 0,
+        "term_taxonomy_id": 294,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 296,
+        "name": "quick family dinner",
+        "slug": "quick-family-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 296,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 295,
+        "name": "weeknight beef stir fry",
+        "slug": "weeknight-beef-stir-fry",
+        "term_group": 0,
+        "term_taxonomy_id": 295,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 273,
+      "amount": "",
+      "name": "large skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 274,
+      "amount": "",
+      "name": "small mixing bowl",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 275,
+      "amount": "",
+      "name": "measuring cups",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 276,
+      "amount": "",
+      "name": "measuring spoons",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 277,
+      "amount": "",
+      "name": "knife",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 5
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 pound thinly sliced flank steak or sirloin",
+          "notes": "or pre-sliced stir-fry beef",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 279
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon neutral oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 280
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 cups broccoli florets",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 281
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 282
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/3 cup low-sodium soy sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 283
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons honey",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 284
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon rice vinegar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 285
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon sesame oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 286
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 cloves garlic",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 287
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon grated fresh ginger",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 288
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon cornstarch",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 289
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 282
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 cups cooked rice or microwave rice",
+          "notes": "for serving",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 290
+        }
+      ],
+      "name": "Beef and Broccoli",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- Sliced green onions",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 291
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- Sesame seeds",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 151
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "- Chili crisp or sriracha",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 292
+        }
+      ],
+      "name": "Optional Garnishes",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>In a small bowl, whisk together the soy sauce, honey, rice vinegar, sesame oil, garlic, and ginger.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>In a separate small bowl, stir together the cornstarch and 2 tablespoons water.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Heat the neutral oil in a large skillet over high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Add the sliced beef in a mostly even layer and cook for 2 to 3 minutes, stirring once or twice, until browned.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Add the broccoli florets and 2 tablespoons water. Cover the skillet and cook for 2 minutes to lightly steam the broccoli.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Pour in the sauce mixture and the cornstarch slurry.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Stir everything together and cook for 2 to 3 more minutes, until the sauce thickens and the broccoli is crisp-tender.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Serve hot over cooked rice or microwave rice.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Top with green onions, sesame seeds, or chili crisp if desired.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a fast weeknight dinner that is easier than ordering takeout.</p>\n<p>6:15 shortcut: buy pre-sliced stir-fry beef, pre-cut broccoli florets, and 90-second microwave rice.</p>\n<p>Lighter variation: serve over half rice and half cauliflower rice, or increase the broccoli for more volume.</p>\n<p>Kid-friendly note: pull out a portion before adding chili crisp, sriracha, or red pepper flakes.</p>\n<p>Suggested sides: mandarin oranges, cucumber salad, edamame, or extra steamed rice.</p>\n<p>Suggested featured image filename: 15-minute-beef-and-broccoli-approved-featured.png</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/b34413e9c562.png",
+  "wordpressId": 416,
+  "schemaVersion": 1
+}

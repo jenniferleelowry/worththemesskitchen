@@ -1,0 +1,509 @@
+{
+  "name": "One-Pot Cheeseburger Pasta with Hidden Veggies",
+  "summary": "<p>This One-Pot Cheeseburger Pasta with Hidden Veggies is comfort food for a weeknight: cheesy, beefy, familiar, and easy enough to pull off when everyone is already hungry.</p>\n<p>A little grated zucchini and finely chopped mushrooms melt into the sauce without announcing themselves, while pasta cooks right in the pot so cleanup stays manageable. It tastes like hamburger helper grew up and got much better.</p>",
+  "type": "food",
+  "servings": "6",
+  "servings_unit": "servings",
+  "prep_time": "10",
+  "cook_time": "25",
+  "total_time": "35",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 297,
+        "name": "6:15 dinner",
+        "slug": "615-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 297,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 9,
+        "filter": "raw"
+      },
+      {
+        "term_id": 402,
+        "name": "cheeseburger pasta",
+        "slug": "cheeseburger-pasta",
+        "term_group": 0,
+        "term_taxonomy_id": 402,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 378,
+        "name": "easy family dinner",
+        "slug": "easy-family-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 378,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 3,
+        "filter": "raw"
+      },
+      {
+        "term_id": 404,
+        "name": "hidden veggie pasta",
+        "slug": "hidden-veggie-pasta",
+        "term_group": 0,
+        "term_taxonomy_id": 404,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 401,
+        "name": "one-pot cheeseburger pasta with hidden veggies",
+        "slug": "one-pot-cheeseburger-pasta-with-hidden-veggies",
+        "term_group": 0,
+        "term_taxonomy_id": 401,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 403,
+        "name": "one-pot pasta dinner",
+        "slug": "one-pot-pasta-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 403,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 383,
+      "amount": "",
+      "name": "large pot or Dutch oven",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 384,
+      "amount": "",
+      "name": "wooden spoon",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 173,
+      "amount": "",
+      "name": "box grater",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 275,
+      "amount": "",
+      "name": "measuring cups",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 276,
+      "amount": "",
+      "name": "measuring spoons",
+      "notes": "",
+      "uid": 4
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 385
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 pound lean ground beef",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 386
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 yellow onion",
+          "notes": "finely chopped",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 387
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 cup finely chopped mushrooms",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 388
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 medium zucchini",
+          "notes": "grated",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 389
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 cloves garlic",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 287
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 316
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 317
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon paprika",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 390
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon tomato paste",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 391
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 cups beef broth",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 392
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 cups milk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 393
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- 8 ounces uncooked small pasta such as shells or elbows",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 394
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 1/2 cups shredded cheddar cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 395
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons cream cheese",
+          "notes": "optional for extra creaminess",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 396
+        }
+      ],
+      "name": "Cheeseburger Pasta",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "- Diced pickles",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 397
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "- Chopped parsley",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 398
+        },
+        {
+          "uid": 18,
+          "amount": "",
+          "unit": "",
+          "name": "- Extra shredded cheddar cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 399
+        },
+        {
+          "uid": 19,
+          "amount": "",
+          "unit": "",
+          "name": "- Yellow mustard for drizzling",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 400
+        }
+      ],
+      "name": "Optional for Serving",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the olive oil in a large pot or Dutch oven over medium-high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the ground beef and onion and cook for 4 to 5 minutes, breaking up the beef, until mostly browned.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Stir in the mushrooms, grated zucchini, garlic, salt, black pepper, and paprika. Cook for 3 to 4 minutes, until the vegetables soften.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Stir in the tomato paste and cook for 1 minute.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Pour in the beef broth and milk, then stir in the pasta.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Bring to a gentle simmer, reduce the heat to medium, and cook uncovered for 10 to 12 minutes, stirring occasionally, until the pasta is tender and most of the liquid is absorbed.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Stir in the cheddar cheese and the cream cheese if using until melted and creamy.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Taste and adjust seasoning if needed.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Top with pickles, parsley, extra cheese, or a tiny drizzle of mustard if desired and serve hot.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: cheesy comfort food with less cleanup and a little vegetable backup.</p>\n<p>6:15 shortcut: grate the zucchini ahead of time or use pre-chopped mushrooms to cut prep time.</p>\n<p>Vegetable note: the mushrooms and zucchini should cook down into the sauce and stay visually low-profile for picky eaters.</p>\n<p>Suggested sides: steamed green beans, sliced cucumbers, bagged salad, or fruit.</p>\n<p>Suggested featured image filename: one-pot-cheeseburger-pasta-with-hidden-veggies-approved-featured.png</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/38c7ab959c03.png",
+  "wordpressId": 445,
+  "schemaVersion": 1
+}

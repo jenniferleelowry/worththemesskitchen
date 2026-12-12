@@ -1,5 +1,5 @@
 ---
-import Base from '../layouts/Base.astro';import {articles,read,story,clean,plain,base} from '../lib/content';
+import Base from '../layouts/Base.astro';import RecipeGrid from '../components/RecipeGrid.astro';import {articles,read,story,clean,plain,base,categories,tags,categoryPath} from '../lib/content';
 export function getStaticPaths(){return articles().map(post=>({params:{slug:post.slug},props:{post}}));}
 const {post}=Astro.props;const cards=post.recipeIds.map(id=>read(`content/recipes/${id}.json`));
 ---
@@ -10,8 +10,8 @@ const {post}=Astro.props;const cards=post.recipeIds.map(id=>read(`content/recipe
 <div id="recipe">{cards.map(r=><section class="recipe-card"><h2>{plain(r.name)}</h2><div set:html={clean(r.summary)}/>{r.image_url&&<img class="card-photo" src={r.image_url.startsWith('/')?base(r.image_url):r.image_url} alt={plain(r.name)}/>}
 <dl>{[['Prep',r.prep_time],['Cook',r.cook_time],['Total',r.total_time]].filter(x=>x[1]).map(([label,time])=><div><dt>{label}</dt><dd>{time} minutes</dd></div>)}<div><dt>Serves</dt><dd>{r.servings} {r.servings_unit}</dd></div></dl>
 {r.equipment?.length>0&&<><h3>Equipment</h3><ul>{r.equipment.map(e=><li set:html={clean(e.name)}/>)}</ul></>}
-<h3>Ingredients</h3>{r.ingredients?.map(g=><div>{g.name&&<h4>{plain(g.name)}</h4>}<ul>{g.ingredients?.map(i=><li><span set:html={clean([i.amount,i.unit,i.name].filter(Boolean).join(' '))}/>{i.notes&&<span set:html={clean(' — '+i.notes)}/>}</li>)}</ul></div>)}
-<h3>Instructions</h3>{r.instructions?.map(g=><div>{g.name&&<h4>{plain(g.name)}</h4>}<ol>{g.instructions?.map(i=><li><div set:html={clean(i.text||i.name||'')}/>{i.image_url&&<img src={i.image_url.startsWith('/')?base(i.image_url):i.image_url} alt="Recipe preparation step" loading="lazy"/>}</li>)}</ol></div>)}
+{r.ingredients?.length>0&&<h3>Ingredients</h3>}{r.ingredients?.map(g=><div>{g.name&&<h4>{plain(g.name)}</h4>}<ul>{g.ingredients?.map(i=><li><span set:html={clean([i.amount,i.unit,i.name].filter(Boolean).join(' '))}/>{i.notes&&<span set:html={clean(' — '+i.notes)}/>}</li>)}</ul></div>)}
+{r.instructions?.length>0&&<h3>Instructions</h3>}{r.instructions?.map(g=><div>{g.name&&<h4>{plain(g.name)}</h4>}<ol>{g.instructions?.map(i=><li><div set:html={clean(i.text||i.name||'')}/>{i.image_url&&<img src={i.image_url.startsWith('/')?base(i.image_url):i.image_url} alt="Recipe preparation step" loading="lazy"/>}</li>)}</ol></div>)}
 {r.notes&&<><h3>Notes</h3><div set:html={clean(r.notes)}/></>}
 {r.nutrition&&Object.keys(r.nutrition).length>0&&<details><summary>Nutrition supplied with the original recipe</summary><dl>{Object.entries(r.nutrition).filter(([k,v])=>v!==''&&v!==false&&v!==null).map(([k,v])=><div><dt>{k.replaceAll('_',' ')}</dt><dd>{String(v)}</dd></div>)}</dl></details>}
-</section>)}</div></article></Base>
+</section>)}</div><nav class="recipe-taxonomy" aria-label="Recipe categories">{categories().filter(c=>post.categories.includes(c.id)).map(c=><a href={base(categoryPath(c.id))} set:html={c.name}/>)}</nav><section class="related"><h2>Similar Recipes</h2><RecipeGrid posts={articles().filter(p=>p.slug!==post.slug&&p.categories.some(id=>post.categories.includes(id)))} limit={3}/></section></article></Base>

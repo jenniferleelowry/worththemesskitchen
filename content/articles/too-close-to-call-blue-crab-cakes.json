@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 920,
+  "slug": "too-close-to-call-blue-crab-cakes",
+  "title": "Too-Close-to-Call Blue Crab Cakes",
+  "date": "2026-10-25T19:19:27",
+  "modified": "2026-11-27T16:21:17",
+  "originalUrl": "https://worththemesskitchen.com/too-close-to-call-blue-crab-cakes/",
+  "categories": [
+    98,
+    101,
+    100,
+    1543
+  ],
+  "tags": [
+    1082,
+    1151,
+    1150,
+    1149,
+    1152,
+    1148,
+    1085,
+    1057
+  ],
+  "recipeIds": [
+    918
+  ],
+  "images": {
+    "hero": "/images/wordpress/f2036860fd7b.png",
+    "heroAlt": "Too-Close-to-Call Blue Crab Cakes recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Too-Close-to-Call Blue Crab Cakes - Worth the Mess Kitchen",
+    "description": "Make golden blue crab cakes packed with lump crab and served with lemon-chive aioli. A crisp, lightly bound appetizer for a celebration dinner.",
+    "socialImage": "/images/wordpress/f2036860fd7b.png"
+  },
+  "discovery": {
+    "id": 920,
+    "title": "Too-Close-to-Call Blue Crab Cakes",
+    "url": "https://worththemesskitchen.com/too-close-to-call-blue-crab-cakes/",
+    "image": "/images/wordpress/e8f8894adc77.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": [
+      "election-night",
+      "make-ahead",
+      "restaurant-inspired"
+    ]
+  }
+}

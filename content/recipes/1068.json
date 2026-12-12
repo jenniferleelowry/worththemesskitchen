@@ -1,0 +1,367 @@
+{
+  "name": "Sweet Potato Bisque",
+  "summary": "",
+  "type": "food",
+  "servings": "0",
+  "servings_unit": "",
+  "prep_time": "0",
+  "cook_time": "0",
+  "total_time": "0",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [],
+    "cuisine": [],
+    "keyword": []
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "canola oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1401
+        },
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "cups",
+          "name": "chopped onion (about 1 large onion)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1402
+        },
+        {
+          "uid": 3,
+          "amount": "2",
+          "unit": "",
+          "name": "cloves garlic",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 148
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "thyme",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1403
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "ground cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 88
+        },
+        {
+          "uid": 6,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "ground allspice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1404
+        },
+        {
+          "uid": 7,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "ground cloves",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1405
+        },
+        {
+          "uid": 8,
+          "amount": "1 1/2",
+          "unit": "teaspoons",
+          "name": "ground ginger",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 146,
+          "id": 1406
+        },
+        {
+          "uid": 9,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 54
+        },
+        {
+          "uid": 10,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 661
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1407
+        },
+        {
+          "uid": 12,
+          "amount": "3",
+          "unit": "",
+          "name": "sweet potatoes",
+          "notes": "peeled and cut into 1-inch cubes",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1408
+        },
+        {
+          "uid": 13,
+          "amount": "5",
+          "unit": "cups",
+          "name": "rich chicken stock or broth",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1409
+        },
+        {
+          "uid": 14,
+          "amount": "1",
+          "unit": "cup",
+          "name": "milk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 216
+        },
+        {
+          "uid": 15,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "heavy cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 60
+        },
+        {
+          "uid": 16,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "dry sherry (optional)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1410
+        }
+      ],
+      "name": "",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "Lightly whipped heavy cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1411
+        },
+        {
+          "uid": 18,
+          "amount": "",
+          "unit": "",
+          "name": "Chopped fresh chives",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1412
+        }
+      ],
+      "name": "Optional Garnishes",
+      "uid": 0
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the canola oil in a large saucepan over medium-high heat.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the onion, garlic, thyme, cinnamon, allspice, cloves, ginger, salt, pepper, and sugar. Cook for about 5 minutes, stirring often, until the onion is soft and lightly browned.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Add the sweet potatoes, chicken stock, and milk. Bring to a gentle simmer and cook for 15 to 20 minutes, until the sweet potatoes are very tender.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Remove from the heat and purée the soup until completely smooth using an immersion blender, or carefully blend in batches in a countertop blender.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Stir in the heavy cream after cooking. Add the sherry, if using.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Taste and adjust seasoning as needed. Rewarm gently if necessary, but do not boil after adding the cream.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Serve hot, garnished with whipped cream and chopped chives, if desired.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<ul>\n<li>For a vegetarian version, use vegetable stock.</li>\n<li>For a lighter version, you can reduce the cream, though the soup will be less rich.</li>\n<li>This soup can be made ahead and reheated gently.</li>\n<li>If freezing, add the cream after thawing and reheating for the best texture.</li>\n</ul>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/94fc94fc95f7.png",
+  "wordpressId": 1068,
+  "schemaVersion": 1
+}

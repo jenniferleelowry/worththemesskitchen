@@ -1,0 +1,385 @@
+{
+  "name": "French Onion Soup for Two, No Special Bowls Required",
+  "summary": "<p>French onion soup sounds like an inexpensive dinner until you price the oven-safe crocks. If you live alone, buying special bowls and making a giant pot can feel like a lot of commitment for one craving. This version makes just two bowls: one for tonight and one for lunch, with no four-day parade of leftovers.</p>\n<p>After making a delicious meatloaf with Gruyère, I wanted another way to enjoy its nutty, savory flavor in a meatless meal. It&#x27;s the perfect dish when Fall comes knocking.  Sweet, deeply golden onions and a thyme-scented broth give the soup its backbone. Crisp baguette slices get a bubbling blanket of Gruyère under the broiler on a baking sheet, then float on top of ordinary bowls of hot soup. The edges stay crisp for a moment while the centers soak up the broth.</p>\n<p>The smaller batch cooks in about 50 minutes from start to finish. Give the onions their time in the pan; they supply much of the flavor in a short ingredient list.</p>",
+  "type": "food",
+  "servings": "2",
+  "servings_unit": "bowls",
+  "prep_time": "10",
+  "cook_time": "40",
+  "total_time": "50",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 792,
+        "name": "French-Inspired",
+        "slug": "french-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 792,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1096,
+        "name": "French onion soup for two",
+        "slug": "french-onion-soup-for-two",
+        "term_group": 0,
+        "term_taxonomy_id": 1096,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1097,
+        "name": "French onion soup without crocks",
+        "slug": "french-onion-soup-without-crocks",
+        "term_group": 0,
+        "term_taxonomy_id": 1097,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1098,
+        "name": "small batch French onion soup",
+        "slug": "small-batch-french-onion-soup",
+        "term_group": 0,
+        "term_taxonomy_id": 1098,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1099,
+        "name": "vegetarian French onion soup",
+        "slug": "vegetarian-french-onion-soup",
+        "term_group": 0,
+        "term_taxonomy_id": 1099,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 1089,
+      "amount": "",
+      "name": "medium wide saucepan",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 691,
+      "amount": "",
+      "name": "Baking sheet",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 620,
+      "amount": "",
+      "name": "broiler",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 1090,
+      "amount": "",
+      "name": "two serving bowls",
+      "notes": "",
+      "uid": 3
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "pound",
+          "name": "yellow onions",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 227,
+          "id": 1091
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 117
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 228
+        },
+        {
+          "uid": 4,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "",
+          "name": "garlic clove",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 933
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 51
+        },
+        {
+          "uid": 7,
+          "amount": "2 1/2",
+          "unit": "cups",
+          "name": "vegetable broth",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1092
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "soy sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 144
+        },
+        {
+          "uid": 9,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "fresh thyme leaves",
+          "notes": "or 1/4 teaspoon dried thyme",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1031
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "",
+          "name": "small bay leaf",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1093
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "sherry vinegar",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1094
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly ground black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        }
+      ],
+      "name": "Onion soup",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 13,
+          "amount": "4",
+          "unit": "",
+          "name": "baguette slices",
+          "notes": "about 3/4 inch thick (approximately 3 ounces total)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1075
+        },
+        {
+          "uid": 14,
+          "amount": "3",
+          "unit": "ounces",
+          "name": "Gruyère",
+          "notes": "grated (about 3/4 cup loosely packed)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 1095
+        }
+      ],
+      "name": "Gruyère toasts",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p><strong>Caramelize the onions.</strong> Melt the butter with the olive oil in a medium wide saucepan over medium heat. Add the onions and 1/2 teaspoon salt. Cook for 25–30 minutes, stirring occasionally at first and more frequently as they darken, until reduced and a rich golden brown. If the bottom threatens to scorch, add 1 tablespoon water and scrape up the browned bits; repeat only as needed.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p><strong>Build the broth.</strong> Stir in the garlic and cook for 30 seconds. Sprinkle in the flour and stir for 1 minute. Gradually add the vegetable broth, stirring and scraping the bottom of the pan. Add the soy sauce, thyme, bay leaf, and a few grinds of black pepper. Simmer for 10 minutes. Remove the bay leaf, stir in the sherry vinegar, and adjust the salt and vinegar to taste.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p><strong>Broil the cheese toasts.</strong> While the soup simmers, arrange the baguette slices on a baking sheet. Broil briefly on both sides until lightly toasted. Divide the grated Gruyère evenly over the four slices and broil for 1–2 minutes, watching constantly, until the cheese is bubbling and browned in spots.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p><strong>Float and serve.</strong> Ladle the hot soup into two ordinary serving bowls. Float two cheese toasts on each bowl just before eating. Do not put the serving bowls under the broiler.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<ul>\n<li><strong>Substitution:</strong> Use dried thyme in the listed amount if fresh is unavailable. For a strictly vegetarian version, check that the vegetable broth and cheese meet your dietary requirements; traditional Gruyère may use animal rennet.</li>\n<li><strong>Timing:</strong> The 40-minute cook time assumes thinly sliced onions in a reasonably wide pan. Broil the toasts while the soup&#x27;s 10-minute simmer is underway. Onion browning varies by pan and heat, so allow a few extra minutes if needed rather than turning up the heat until they burn.</li>\n<li><strong>Nutrition estimate:</strong> About 500 kcal per bowl, estimated from the listed onions, butter, olive oil, flour, approximately 3 ounces total of baguette, 3 ounces of Gruyère, and broth and seasonings, divided into two equal servings. Bread, cheese, and broth brands vary; the estimate does not include extra bread or cheese.</li>\n<li><strong>Serving idea:</strong> Serve the extra bowl another day with freshly broiled toasts, or split both bowls with a green salad for a simple dinner for two.</li>\n<li><strong>No special bowls:</strong> The cheese melts on a baking sheet. Any suitable soup bowls can be used for serving because they never go under the broiler.</li>\n</ul>\n",
+  "nutrition": {
+    "calories": 500
+  },
+  "image_url": "/images/wordpress/c9e7bc95a051.png",
+  "wordpressId": 900,
+  "schemaVersion": 1
+}

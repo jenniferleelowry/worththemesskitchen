@@ -1,0 +1,687 @@
+{
+  "name": "Meyer Lemon Tart with Pâte Sucrée Crust",
+  "summary": "<p>A buttery, delicately crisp French pastry shell filled with a silky Meyer lemon curd. Meyer lemons are naturally sweeter, less acidic, and more floral than traditional lemons, giving this tart a beautifully balanced citrus flavor.</p>",
+  "type": "food",
+  "servings": "8",
+  "servings_unit": "servings",
+  "prep_time": "30",
+  "cook_time": "45",
+  "total_time": "435",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 792,
+        "name": "French-Inspired",
+        "slug": "french-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 792,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1470,
+        "name": "citrus tart recipe",
+        "slug": "citrus-tart-recipe",
+        "term_group": 0,
+        "term_taxonomy_id": 1470,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1468,
+        "name": "French lemon tart recipe",
+        "slug": "french-lemon-tart-recipe",
+        "term_group": 0,
+        "term_taxonomy_id": 1468,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1469,
+        "name": "homemade Meyer lemon dessert",
+        "slug": "homemade-meyer-lemon-dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 1469,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1466,
+        "name": "Meyer lemon tart",
+        "slug": "meyer-lemon-tart",
+        "term_group": 0,
+        "term_taxonomy_id": 1466,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1467,
+        "name": "pâte sucrée tart crust",
+        "slug": "pate-sucree-tart-crust",
+        "term_group": 0,
+        "term_taxonomy_id": 1467,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "uid": 0,
+      "id": 1447,
+      "amount": "",
+      "name": "9-inch tart pan with removable bottom",
+      "notes": ""
+    },
+    {
+      "uid": 1,
+      "id": 1448,
+      "amount": "",
+      "name": "Stand mixer or hand mixer",
+      "notes": ""
+    },
+    {
+      "uid": 2,
+      "id": 212,
+      "amount": "",
+      "name": "rolling pin",
+      "notes": ""
+    },
+    {
+      "uid": 3,
+      "id": 361,
+      "amount": "",
+      "name": "parchment paper",
+      "notes": ""
+    },
+    {
+      "uid": 4,
+      "id": 1449,
+      "amount": "",
+      "name": "Pie weights or dried beans",
+      "notes": ""
+    },
+    {
+      "uid": 5,
+      "id": 1450,
+      "amount": "",
+      "name": "Medium nonreactive saucepan",
+      "notes": ""
+    },
+    {
+      "uid": 6,
+      "id": 694,
+      "amount": "",
+      "name": "Fine-mesh sieve",
+      "notes": ""
+    },
+    {
+      "uid": 7,
+      "id": 1451,
+      "amount": "",
+      "name": "Silicone spatula",
+      "notes": ""
+    },
+    {
+      "uid": 8,
+      "id": 1452,
+      "amount": "",
+      "name": "Immersion blender (optional",
+      "notes": ""
+    },
+    {
+      "uid": 9,
+      "id": 1453,
+      "amount": "",
+      "name": "but helpful)",
+      "notes": ""
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "(113 g) unsalted butter",
+          "notes": "softened",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1454
+        },
+        {
+          "uid": 2,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "(60 g) powdered sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1455
+        },
+        {
+          "uid": 3,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "fine sea salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1280
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "",
+          "name": "large egg",
+          "notes": "room temperature",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 111
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 6,
+          "amount": "1 1/2",
+          "unit": "cups",
+          "name": "(188 g) all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1456
+        },
+        {
+          "uid": 7,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "(25 g) almond flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1457
+        }
+      ],
+      "name": "For the pâte sucrée crust",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 8,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "(180 ml) freshly squeezed Meyer lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1458
+        },
+        {
+          "uid": 9,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "finely grated Meyer lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1459
+        },
+        {
+          "uid": 10,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "(150 g) granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1460
+        },
+        {
+          "uid": 11,
+          "amount": "4",
+          "unit": "",
+          "name": "large eggs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 947
+        },
+        {
+          "uid": 12,
+          "amount": "2",
+          "unit": "",
+          "name": "large egg yolks",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1179
+        },
+        {
+          "uid": 13,
+          "amount": "1/8",
+          "unit": "teaspoon",
+          "name": "fine sea salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1280
+        },
+        {
+          "uid": 14,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "(113 g) unsalted butter",
+          "notes": "cut into cubes",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1454
+        },
+        {
+          "uid": 15,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "regular lemon juice (optional",
+          "notes": "for a slightly tarter filling)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1461
+        }
+      ],
+      "name": "For the Meyer lemon filling",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "Dusting of powdered sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1462
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "Thin Meyer lemon slices",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1463
+        },
+        {
+          "uid": 18,
+          "amount": "",
+          "unit": "",
+          "name": "Fresh berries",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1464
+        },
+        {
+          "uid": 19,
+          "amount": "",
+          "unit": "",
+          "name": "Lightly sweetened whipped cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1465
+        }
+      ],
+      "name": "Optional garnish",
+      "uid": 2
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>In a mixing bowl, beat the softened butter, powdered sugar, and salt until smooth and creamy, about 2 minutes.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the egg and vanilla extract and mix until fully combined.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Add the all-purpose flour and almond flour. Mix on low just until a soft dough forms.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Shape the dough into a disk, wrap tightly, and refrigerate for at least 1 hour.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Make the pâte sucrée",
+      "uid": 0
+    },
+    {
+      "instructions": [
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Roll the chilled dough between two sheets of parchment paper to about 1/8-inch thick.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Transfer the dough to a 9-inch tart pan and gently press it into the bottom and sides without stretching.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Trim the edges and prick the base lightly with a fork.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Freeze the tart shell for 30 minutes.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Roll and line the tart pan",
+      "uid": 1
+    },
+    {
+      "instructions": [
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Preheat the oven to 350°F (175°C).</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Line the frozen tart shell with parchment and fill with pie weights or dried beans.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Bake for 18–20 minutes.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Remove the weights and parchment, then bake for another 10–15 minutes, until the crust is evenly golden.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Cool completely, about 30 minutes.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Blind-bake the crust",
+      "uid": 2
+    },
+    {
+      "instructions": [
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>In a bowl, rub the sugar and lemon zest together with your fingertips until fragrant.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>In a nonreactive saucepan, whisk together the lemon sugar, whole eggs, egg yolks, Meyer lemon juice, optional regular lemon juice, and salt.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Cook over medium-low heat, stirring constantly with a silicone spatula, until the mixture thickens and reaches 170–175°F. Do not let it boil.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>Remove from the heat and strain through a fine-mesh sieve.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>Let the curd cool for a few minutes, then whisk or blend in the butter a few cubes at a time until smooth and glossy.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Make the Meyer lemon filling",
+      "uid": 3
+    },
+    {
+      "instructions": [
+        {
+          "uid": 19,
+          "name": "",
+          "text": "<p>Pour the warm filling into the cooled tart shell.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 20,
+          "name": "",
+          "text": "<p>Smooth the top if needed.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 21,
+          "name": "",
+          "text": "<p>Refrigerate for 4 hours, or until fully set.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 22,
+          "name": "",
+          "text": "<p>Remove the tart ring, garnish as desired, slice, and serve chilled or just slightly cool.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "Assemble the tart",
+      "uid": 4
+    }
+  ],
+  "notes": "<ul>\n<li>Timing assumes 1 hour to chill the dough, 30 minutes to freeze the shell, 30 minutes to cool the baked crust, and 4 hours to chill the assembled tart. Cooling and chilling together account for the 6-hour custom time; do not add these again to the total.</li>\n<li>Meyer lemons are sweeter and more floral than standard lemons. If you prefer a sharper tartness, add the tablespoon of regular lemon juice.</li>\n<li>The tart is easiest to slice cleanly after it has chilled thoroughly.</li>\n<li>The crust can be made a day ahead and stored in an airtight container once baked and cooled.</li>\n<li>The assembled tart keeps well in the refrigerator for up to 3 days.</li>\n</ul>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/e92bdce24f35.png",
+  "wordpressId": 1115,
+  "schemaVersion": 1
+}

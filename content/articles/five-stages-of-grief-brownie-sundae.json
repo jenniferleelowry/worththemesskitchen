@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 966,
+  "slug": "five-stages-of-grief-brownie-sundae",
+  "title": "Five Stages of Grief Brownie Sundae",
+  "date": "2026-10-25T20:44:59",
+  "modified": "2026-10-25T21:34:19",
+  "originalUrl": "https://worththemesskitchen.com/five-stages-of-grief-brownie-sundae/",
+  "categories": [
+    98,
+    100,
+    1213
+  ],
+  "tags": [
+    1269,
+    1266,
+    1268,
+    1229,
+    1187,
+    1148,
+    1270,
+    1267
+  ],
+  "recipeIds": [
+    964
+  ],
+  "images": {
+    "hero": "/images/wordpress/20ce19f1039c.png",
+    "heroAlt": "Five Stages of Grief Brownie Sundae recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Five Stages of Grief Brownie Sundae - Worth the Mess Kitchen",
+    "description": "Build a brownie sundae with a warm, fudgy brownie and indulgent toppings. A playful election-night dessert for winners, losers, and chocolate lovers.",
+    "socialImage": "/images/wordpress/20ce19f1039c.png"
+  },
+  "discovery": {
+    "id": 966,
+    "title": "Five Stages of Grief Brownie Sundae",
+    "url": "https://worththemesskitchen.com/five-stages-of-grief-brownie-sundae/",
+    "image": "/images/wordpress/0bdd28f8ebd1.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "10.0",
+    "time": "",
+    "tags": [
+      "election-night",
+      "comfort-food",
+      "make-ahead",
+      "vegetarian"
+    ]
+  }
+}

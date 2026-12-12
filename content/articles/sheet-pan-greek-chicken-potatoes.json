@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 425,
+  "slug": "sheet-pan-greek-chicken-potatoes",
+  "title": "Sheet-Pan Greek Chicken & Potatoes",
+  "date": "2026-08-21T22:43:13",
+  "modified": "2026-08-25T22:40:34",
+  "originalUrl": "https://worththemesskitchen.com/sheet-pan-greek-chicken-potatoes/",
+  "categories": [
+    103,
+    98,
+    104
+  ],
+  "tags": [
+    303,
+    330,
+    332,
+    329,
+    328,
+    331
+  ],
+  "recipeIds": [
+    423
+  ],
+  "images": {
+    "hero": "/images/wordpress/a8f8ae457e58.png",
+    "heroAlt": "Sheet-Pan Greek Chicken & Potatoes recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Sheet-Pan Greek Chicken & Potatoes | Worth the Mess Kitchen",
+    "description": "Make sheet pan Greek chicken and potatoes with lemon, oregano, crispy edges, and a simple weeknight dinner cleanup.",
+    "socialImage": "/images/wordpress/a8f8ae457e58.png"
+  },
+  "discovery": {
+    "id": 425,
+    "title": "Sheet-Pan Greek Chicken & Potatoes",
+    "url": "https://worththemesskitchen.com/sheet-pan-greek-chicken-potatoes/",
+    "image": "/images/wordpress/19a2463aab91.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,882 @@
+{
+  "name": "Fondutelli with Truffle Cream, Braised Leeks & Parmesan",
+  "summary": "<p>Homemade Fontina–Taleggio filled pasta with buttery braised leeks, earthy black truffle cream sauce and Parmesan.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "portions (about 24–28 filled pasta pieces total)",
+  "prep_time": "55",
+  "cook_time": "25",
+  "total_time": "110",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 5,
+        "name": "Main Course",
+        "slug": "main-course",
+        "term_group": 0,
+        "term_taxonomy_id": 5,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1296,
+        "name": "Pasta",
+        "slug": "pasta",
+        "term_group": 0,
+        "term_taxonomy_id": 1296,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 374,
+        "name": "Italian-Inspired",
+        "slug": "italian-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 374,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1306,
+        "name": "black truffle",
+        "slug": "black-truffle",
+        "term_group": 0,
+        "term_taxonomy_id": 1306,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1302,
+        "name": "braised leeks",
+        "slug": "braised-leeks",
+        "term_group": 0,
+        "term_taxonomy_id": 1302,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1303,
+        "name": "cream sauce",
+        "slug": "cream-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 1303,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1297,
+        "name": "fondutelli",
+        "slug": "fondutelli",
+        "term_group": 0,
+        "term_taxonomy_id": 1297,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1301,
+        "name": "Fontina",
+        "slug": "fontina",
+        "term_group": 0,
+        "term_taxonomy_id": 1301,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1307,
+        "name": "homemade pasta",
+        "slug": "homemade-pasta",
+        "term_group": 0,
+        "term_taxonomy_id": 1307,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1120,
+        "name": "homemade ravioli",
+        "slug": "homemade-ravioli",
+        "term_group": 0,
+        "term_taxonomy_id": 1120,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1305,
+        "name": "ravioli",
+        "slug": "ravioli",
+        "term_group": 0,
+        "term_taxonomy_id": 1305,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1298,
+        "name": "stuffed pasta",
+        "slug": "stuffed-pasta",
+        "term_group": 0,
+        "term_taxonomy_id": 1298,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1300,
+        "name": "Taleggio",
+        "slug": "taleggio",
+        "term_group": 0,
+        "term_taxonomy_id": 1300,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1299,
+        "name": "truffle pasta",
+        "slug": "truffle-pasta",
+        "term_group": 0,
+        "term_taxonomy_id": 1299,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1304,
+        "name": "vegetarian",
+        "slug": "vegetarian",
+        "term_group": 0,
+        "term_taxonomy_id": 1304,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 1272,
+      "amount": "",
+      "name": "Pasta machine or rolling pin",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 174,
+      "amount": "",
+      "name": "mixing bowls",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 1273,
+      "amount": "",
+      "name": "ravioli cutter or sharp knife",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 1274,
+      "amount": "",
+      "name": "wide sauté pan",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 1275,
+      "amount": "",
+      "name": "skillet with lid",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 838,
+      "amount": "",
+      "name": "Large pot",
+      "notes": "",
+      "uid": 5
+    },
+    {
+      "id": 1276,
+      "amount": "",
+      "name": "slotted spoon",
+      "notes": "",
+      "uid": 6
+    },
+    {
+      "id": 1277,
+      "amount": "",
+      "name": "baking tray",
+      "notes": "",
+      "uid": 7
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "2",
+          "unit": "cups",
+          "name": "(250 g) Italian “00” flour or all-purpose flour",
+          "notes": "plus extra for dusting",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 1278
+        },
+        {
+          "uid": 2,
+          "amount": "3",
+          "unit": "",
+          "name": "large eggs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 947
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "tsp",
+          "name": "olive oil (optional)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 73,
+          "id": 1279
+        },
+        {
+          "uid": 4,
+          "amount": "1/4",
+          "unit": "tsp",
+          "name": "fine sea salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 73,
+          "id": 1280
+        }
+      ],
+      "name": "Fresh egg pasta",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 5,
+          "amount": "5",
+          "unit": "oz",
+          "name": "(140 g) Fontina cheese",
+          "notes": "rind removed and finely grated or diced small",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 1281,
+          "id": 1282
+        },
+        {
+          "uid": 6,
+          "amount": "4",
+          "unit": "oz",
+          "name": "(115 g) Taleggio cheese",
+          "notes": "rind removed and diced small",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 1281,
+          "id": 1283
+        },
+        {
+          "uid": 7,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "(75 g) whole-milk ricotta",
+          "notes": "well drained",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1284
+        },
+        {
+          "uid": 8,
+          "amount": "2",
+          "unit": "tbsp",
+          "name": "finely grated Parmesan",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 37,
+          "id": 968
+        },
+        {
+          "uid": 9,
+          "amount": "1",
+          "unit": "",
+          "name": "egg yolk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1285
+        },
+        {
+          "uid": 10,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "freshly grated nutmeg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 965
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly ground black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        }
+      ],
+      "name": "Fontina–Taleggio filling",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 12,
+          "amount": "2",
+          "unit": "",
+          "name": "medium leeks (white and pale-green parts only)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1286
+        },
+        {
+          "uid": 13,
+          "amount": "2",
+          "unit": "tbsp",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 37,
+          "id": 117
+        },
+        {
+          "uid": 14,
+          "amount": "1",
+          "unit": "tbsp",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 37,
+          "id": 228
+        },
+        {
+          "uid": 15,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "(80 ml) vegetable stock or water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1287
+        },
+        {
+          "uid": 16,
+          "amount": "1/4",
+          "unit": "tsp",
+          "name": "fine sea salt",
+          "notes": "or to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 73,
+          "id": 1280
+        },
+        {
+          "uid": 17,
+          "amount": "1",
+          "unit": "tsp",
+          "name": "fresh thyme leaves (optional)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 73,
+          "id": 1288
+        }
+      ],
+      "name": "Butter-braised leeks",
+      "uid": 2
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 18,
+          "amount": "1",
+          "unit": "tbsp",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 37,
+          "id": 117
+        },
+        {
+          "uid": 19,
+          "amount": "1",
+          "unit": "",
+          "name": "small shallot",
+          "notes": "minced very finely",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1157
+        },
+        {
+          "uid": 20,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "(80 ml) dry white wine (or vegetable stock)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1289
+        },
+        {
+          "uid": 21,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "(180 ml) heavy cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1290
+        },
+        {
+          "uid": 22,
+          "amount": "1",
+          "unit": "",
+          "name": "–2 tsp black truffle paste or finely chopped preserved black truffle",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1291
+        },
+        {
+          "uid": 23,
+          "amount": "2",
+          "unit": "tbsp",
+          "name": "finely grated Parmesan",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 37,
+          "id": 968
+        },
+        {
+          "uid": 24,
+          "amount": "",
+          "unit": "",
+          "name": "Salt and white or black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1292
+        },
+        {
+          "uid": 25,
+          "amount": "1",
+          "unit": "",
+          "name": "–3 tbsp reserved pasta water",
+          "notes": "as needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1293
+        }
+      ],
+      "name": "Black truffle cream sauce",
+      "uid": 3
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 26,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "finely grated Parmesan",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 968
+        },
+        {
+          "uid": 27,
+          "amount": "",
+          "unit": "",
+          "name": "Extra finely chopped preserved black truffle or a few thin shavings of fresh black truffle",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1294
+        },
+        {
+          "uid": 28,
+          "amount": "",
+          "unit": "",
+          "name": "A few small thyme leaves or chives",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1295
+        }
+      ],
+      "name": "To finish",
+      "uid": 4
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Put the flour on a clean countertop or into a bowl and make a well. Add the eggs, olive oil (if using) and salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Gradually draw the flour into the eggs with a fork. Knead for <strong>8–10 minutes</strong>, until the dough becomes smooth and elastic. If dry, moisten your hands and knead again; if sticky, dust lightly with flour.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Wrap tightly and rest at room temperature for <strong>30 minutes</strong>.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Make the pasta dough",
+      "uid": 0
+    },
+    {
+      "instructions": [
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Combine the Fontina, Taleggio, ricotta, Parmesan, egg yolk, nutmeg and pepper in a bowl.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Mix until evenly distributed; a few small cheese pieces are fine. Refrigerate for <strong>at least 20 minutes</strong> so it is firm enough to portion. Do not add extra salt until tasting the cooked pasta—the cheeses are already salty.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Prepare the cheese filling",
+      "uid": 1
+    },
+    {
+      "instructions": [
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Cut the leeks lengthwise, then slice into thin half-moons. Wash very thoroughly in water to remove trapped grit; drain.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Heat the butter and olive oil in a skillet over <strong>medium-low</strong> heat. Add leeks, salt and thyme (if using). Stir for <strong>3–4 minutes</strong>, without browning.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Add stock, cover, and cook <strong>10–12 minutes</strong>, stirring occasionally, until silky and very tender. Uncover and cook off excess liquid for 1–2 minutes. Keep warm.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Braise the leeks",
+      "uid": 2
+    },
+    {
+      "instructions": [
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Divide dough into four pieces. Keep unused dough covered. Roll each portion through a pasta machine, reducing thickness progressively to a thin sheet (roughly setting 6 on many machines, or about <strong>1 mm</strong> thick).</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Lay a sheet on a lightly floured work surface. Place rounded teaspoons of cold filling roughly <strong>2 inches</strong> apart. Lightly moisten the dough around each mound with water.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Cover with a second sheet, press out trapped air, and seal firmly around the filling. Cut into <strong>2-inch squares or rounds</strong> using a cutter or knife. Alternatively, fold one sheet over the mounds to make half-moon shapes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Transfer to a lightly semolina-dusted tray in a single layer. Repeat for <strong>about 24–28 pieces</strong>. Keep cool until cooking.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Shape the fondutelli",
+      "uid": 3
+    },
+    {
+      "instructions": [
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>In a broad sauté pan, melt butter over <strong>medium-low</strong> heat. Cook the shallot for <strong>2 minutes</strong> until softened, not browned.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>Add the white wine. Simmer <strong>2–3 minutes</strong>, reducing by about half.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>Add cream and simmer gently for <strong>3–5 minutes</strong> until just slightly thickened.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Stir in <strong>1 tsp</strong> black truffle paste and the Parmesan. Taste before adding more truffle, then season with pepper and a little salt if needed. Keep on very low heat; avoid a hard boil.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Make the truffle cream",
+      "uid": 4
+    },
+    {
+      "instructions": [
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>Bring a large pot of well-salted water to a gentle boil. Cook pasta in batches for <strong>2–4 minutes</strong> depending on thickness, until the pasta is tender and the filling is heated through. If starting from cold refrigerated pasta, allow a little longer. Cut open a test piece to check.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>Reserve 1/2 cup of pasta water. Lift pasta out with a slotted spoon and place into the sauce. Add <strong>1–3 tbsp</strong> reserved pasta water to loosen the sauce, if needed, and turn carefully to coat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 19,
+          "name": "",
+          "text": "<p>Spoon a small bed of warm leeks into four shallow bowls. Top with 6–7 fondutelli per plate and just enough truffle sauce to coat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 20,
+          "name": "",
+          "text": "<p>Finish with grated Parmesan, optional truffle shavings and a few thyme leaves or chives. Serve immediately.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "Cook and assemble",
+      "uid": 5
+    }
+  ],
+  "notes": "<ul>\n<li><strong>Cheese selection:</strong> Use a mild, creamy Fontina and ripe-but-not-overripe Taleggio. Taleggio rind has a pronounced flavor; removing it makes a smoother filling.</li>\n<li><strong>Truffle balance:</strong> Start with less truffle than you think you need. Products vary enormously in strength, and some contain added aroma. Real black truffle paste or finely chopped preserved truffle gives a subtler, earthier result than a heavy pour of truffle oil.</li>\n<li><strong>Sauce texture:</strong> The sauce should lightly cloak the pasta, not drown it. Reduce gently and thin with starchy pasta water right before serving.</li>\n<li><strong>Prevent bursts:</strong> Keep filling mounds small, expel air when sealing and maintain a gentle boil rather than a rolling boil.</li>\n<li><strong>Make ahead:</strong> Shape and freeze uncooked pasta in a single layer until solid, then transfer to a freezer-safe bag for up to 1 month. Cook from frozen, adding 1–3 minutes. Make the leeks one day in advance; reheat gently.</li>\n<li><strong>Shortcut:</strong> Prepared fresh lasagna sheets can replace handmade dough. Check that they are flexible and thin enough to fold and seal.</li>\n<li><strong>Vegetarian note:</strong> This is vegetarian only if the cheeses, including Parmesan, use vegetarian rennet; traditional Parmigiano Reggiano uses animal rennet.</li>\n</ul>\n<p><em>Shortcut:</em> Substitute about 12 oz (340 g) fresh, thin pasta sheets suitable for ravioli.</p>\n<ul>\n<li><strong>Dough resting:</strong> 30 minutes (included in the 110-minute total time).</li>\n<li><strong>Yield:</strong> About 24–28 filled pasta pieces, serving 4.</li>\n<li><strong>Difficulty:</strong> Intermediate.</li>\n<li><strong>Method:</strong> Boiling, sautéing.</li>\n</ul>\n<p><strong>Serving idea:</strong> Pair with a crisp, bright salad dressed simply in lemon and olive oil to balance the richness of the cheeses and truffle cream.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/5b9344a8cae4.png",
+  "wordpressId": 1011,
+  "schemaVersion": 1
+}

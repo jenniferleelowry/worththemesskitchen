@@ -1,0 +1,418 @@
+{
+  "name": "Zucchini Bread Coffee Cake",
+  "summary": "<p>A zucchini bread coffee cake with a cinnamon ribbon and crumb topping, made for late-summer mornings when there is always one more zucchini on the counter.</p>",
+  "type": "food",
+  "servings": "9",
+  "servings_unit": "squares",
+  "prep_time": "20",
+  "cook_time": "38",
+  "total_time": "58",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 2,
+        "name": "Breakfast",
+        "slug": "breakfast",
+        "term_group": 0,
+        "term_taxonomy_id": 2,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 6,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 180,
+        "name": "cinnamon zucchini bread cake",
+        "slug": "cinnamon-zucchini-bread-cake",
+        "term_group": 0,
+        "term_taxonomy_id": 180,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 178,
+        "name": "zucchini bread coffee cake",
+        "slug": "zucchini-bread-coffee-cake",
+        "term_group": 0,
+        "term_taxonomy_id": 178,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 179,
+        "name": "zucchini coffee cake",
+        "slug": "zucchini-coffee-cake",
+        "term_group": 0,
+        "term_taxonomy_id": 179,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "uid": 0,
+      "id": 172,
+      "amount": "",
+      "name": "8-inch square pan",
+      "notes": ""
+    },
+    {
+      "uid": 1,
+      "id": 173,
+      "amount": "",
+      "name": "box grater",
+      "notes": ""
+    },
+    {
+      "uid": 2,
+      "id": 174,
+      "amount": "",
+      "name": "mixing bowls",
+      "notes": ""
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1 1/4",
+          "unit": "cups",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 75,
+          "id": 51
+        },
+        {
+          "uid": 2,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "baking soda",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 87
+        },
+        {
+          "uid": 3,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "baking powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 131
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 80
+        },
+        {
+          "uid": 5,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "fine salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 113
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "",
+          "name": "large egg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 111
+        },
+        {
+          "uid": 7,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 79
+        },
+        {
+          "uid": 8,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "neutral oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 45
+        },
+        {
+          "uid": 9,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "sour cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 175
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "cup",
+          "name": "grated zucchini",
+          "notes": "squeezed lightly",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 176
+        }
+      ],
+      "name": "Cake",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 12,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 51
+        },
+        {
+          "uid": 13,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 79
+        },
+        {
+          "uid": 14,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 80
+        },
+        {
+          "uid": 15,
+          "amount": "3",
+          "unit": "tablespoons",
+          "name": "melted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 177
+        }
+      ],
+      "name": "Crumb",
+      "uid": 16
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat oven to 350 F. Line an 8-inch square pan with parchment.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Whisk flour, baking soda, baking powder, cinnamon, and salt.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Whisk egg, brown sugar, oil, sour cream, and vanilla.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Fold dry ingredients into wet ingredients, then fold in zucchini.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Stir crumb ingredients until clumpy.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Spread batter in pan and scatter crumb on top.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Bake 35 to 42 minutes, until a toothpick comes out clean.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Cool before slicing.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "<p>Test whether the zucchini needs squeezing hard or lightly; moisture varies a lot by squash.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/eecc0f46fe29.png",
+  "wordpressId": 339,
+  "schemaVersion": 1
+}

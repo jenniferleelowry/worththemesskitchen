@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 213,
+  "slug": "morning-glory-muffins",
+  "title": "Morning glory muffins",
+  "date": "2026-01-19T15:01:22",
+  "modified": "2026-11-26T15:10:20",
+  "originalUrl": "https://worththemesskitchen.com/morning-glory-muffins/",
+  "categories": [
+    102,
+    98,
+    99
+  ],
+  "tags": [
+    1508,
+    1489,
+    1507,
+    1509,
+    1510
+  ],
+  "recipeIds": [
+    211
+  ],
+  "images": {
+    "hero": null,
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "Small Batch Morning Glory Muffins | Worth the Mess Kitchen",
+    "description": "Bake Morning Glory muffins with oats, carrots, toasted walnuts, raisins, and orange zest, finished with a cinnamon-oat topping.",
+    "socialImage": ""
+  },
+  "discovery": {
+    "id": 213,
+    "title": "Morning glory muffins",
+    "url": "https://worththemesskitchen.com/morning-glory-muffins/",
+    "image": "",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

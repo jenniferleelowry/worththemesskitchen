@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 375,
+  "slug": "late-summer-blackberry-cobbler",
+  "title": "Late-Summer Blackberry Cobbler",
+  "date": "2026-08-20T23:36:05",
+  "modified": "2026-08-25T22:40:15",
+  "originalUrl": "https://worththemesskitchen.com/late-summer-blackberry-cobbler/",
+  "categories": [
+    100,
+    98,
+    99
+  ],
+  "tags": [
+    211,
+    210,
+    209
+  ],
+  "recipeIds": [
+    299
+  ],
+  "images": {
+    "hero": "/images/wordpress/1680ac1b0157.png",
+    "heroAlt": "Late-Summer Blackberry Cobbler recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Late-Summer Blackberry Cobbler | Worth the Mess Kitchen",
+    "description": "A small-batch blackberry cobbler with jammy berries, lemon, crisp sugar edges, and a biscuit-style topping.",
+    "socialImage": "/images/wordpress/1680ac1b0157.png"
+  },
+  "discovery": {
+    "id": 375,
+    "title": "Late-Summer Blackberry Cobbler",
+    "url": "https://worththemesskitchen.com/late-summer-blackberry-cobbler/",
+    "image": "/images/wordpress/59bfdb464027.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

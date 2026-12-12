@@ -35,11 +35,14 @@
     "socialImage": "/images/wordpress/d075b956af66.png"
   },
   "discovery": {
-    "yumminess": null,
-    "effort": null,
-    "score": null,
-    "timeOverride": null,
-    "tags": [],
-    "migrationStatus": "needs WordPress custom-field export"
+    "id": 1021,
+    "title": "Extra-Crispy Potato and Pancetta Croquettes with Thyme",
+    "url": "https://worththemesskitchen.com/potato-pancetta-croquettes-with-thyme/",
+    "image": "/images/wordpress/cbd41a277b29.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
   }
 }

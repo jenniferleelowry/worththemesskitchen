@@ -1,0 +1,99 @@
+{
+  "name": "Gingerbread House - Classic",
+  "summary": "<p>This classic gingerbread house recipe is sturdy enough to build with, forgiving enough to decorate with kids, and flavorful enough that you’ll actually want to eat it. It’s the kind of holiday project that leaves flour on the counter, icing on your sleeves, and memories that are always worth the mess.</p>",
+  "type": "food",
+  "servings": "0",
+  "servings_unit": "",
+  "prep_time": "0",
+  "cook_time": "0",
+  "total_time": "0",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": []
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 0,
+          "amount": "5",
+          "unit": "cup",
+          "name": "Flour",
+          "notes": "",
+          "unit_id": 19,
+          "id": 20
+        },
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "cup",
+          "name": "Molasses",
+          "notes": "",
+          "unit_id": 19,
+          "id": 21
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 0,
+          "name": "",
+          "text": "<p>1. Take a Stiff drink</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>2. Set instructions that your family is not allowed to eat the gingerbread until Christmas morning. </p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "<p>Have yourself a merry little Christmas now.</p>\n",
+  "nutrition": {
+    "calories": 1000
+  },
+  "image_url": "/images/wordpress/fcc69e32604f.jpeg",
+  "wordpressId": 30,
+  "schemaVersion": 1
+}

@@ -6,7 +6,7 @@ import argparse,sys,json,re,html,hashlib,subprocess
 from pathlib import Path
 from urllib.parse import urlparse
 from html.parser import HTMLParser
-ap=argparse.ArgumentParser();ap.add_argument('--dashboard',required=True);ap.add_argument('--slugs',nargs='*',default=['dutch-apple-pie-with-homemade-salted-caramel','potato-pancetta-croquettes-with-thyme']);args=ap.parse_args()
+ap=argparse.ArgumentParser();ap.add_argument('--dashboard',required=True);ap.add_argument('--all',action='store_true');ap.add_argument('--slugs',nargs='*',default=['dutch-apple-pie-with-homemade-salted-caramel','potato-pancetta-croquettes-with-thyme']);args=ap.parse_args()
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,args.dashboard);import server as wp
 wp.load_local_env();wp.login();nonce=wp.rest_nonce()
 def api(path):return wp.wp_json('GET','/wp-json/wp/v2/'+path,nonce)
@@ -24,7 +24,8 @@ for typ,rows in [('categories',categories),('tags',tags)]:save(Path(f'content/ta
 # Third seed is a cocktail selected by its actual WordPress category.
 cocktail_ids={c['id'] for c in categories if 'cocktail' in c['slug']}
 cocktail=next((p for p in posts if cocktail_ids.intersection(p['categories'])),None)
-slugs=set(args.slugs+([cocktail['slug']] if cocktail else []));selected=[p for p in posts if p['slug'] in slugs]
+slugs=set(args.slugs+([cocktail['slug']] if cocktail else []));selected=posts if args.all else [p for p in posts if p['slug'] in slugs]
+if args.all:slugs={p['slug'] for p in posts}
 assets={};manifest=[]
 def local_asset(url):
  if not url or urlparse(url).hostname!='worththemesskitchen.com' or '/wp-content/uploads/' not in url:return url
@@ -44,6 +45,23 @@ class Head(HTMLParser):
   if t=='title':self.in_title=False
  def handle_data(self,d):
   if self.in_title:self.title+=d
+home=wp.run_curl([wp.BASE+'/'])
+class HomeData(HTMLParser):
+ def __init__(self):super().__init__();self.cards=[];self.labels={};self.images=[]
+ def handle_starttag(self,t,a):
+  d=dict(a)
+  if 'data-recipes' in d:self.cards=json.loads(d['data-recipes']);self.labels=json.loads(d.get('data-tag-labels','{}'))
+  if t=='img' and d.get('src'):self.images.append({'src':d['src'],'alt':d.get('alt','')})
+hd=HomeData();hd.feed(home)
+for card in hd.cards:card['image']=local_asset(card.get('image'))
+save(Path('content/discovery.json'),{'cards':hd.cards,'labels':hd.labels,'source':'Public homepage displayed values; plugin defaults may be included.'})
+site_images=[]
+for im in hd.images:
+ if not im['src'].startswith(wp.BASE+'/wp-content/uploads/'):continue
+ site_images.append({'src':local_asset(im['src']),'alt':im['alt']})
+save(Path('content/site-images.json'),site_images)
+for pg in pages:
+ save(Path(f'content/pages/{pg["slug"]}.json'),{'wordpressId':pg['id'],'slug':pg['slug'],'title':html.unescape(pg['title']['rendered']),'originalUrl':pg['link'],'sourceHtml':pg['content']['raw']})
 for p in selected:
  raw=p['content']['raw'];ids=[int(x) for x in re.findall(r'\[wprm-recipe[^\]]*id=["\']?(\d+)',raw)];related=[r for r in recipes if r['id'] in ids or r.get('wprm_parent_post_id')==p['id']]
  featured=next((m for m in media if m['id']==p['featured_media']),None)
@@ -71,10 +89,10 @@ for p in selected:
  article=re.sub(r'\[wprm-recipe[^\]]*\]','',article)
  (root/f'content/articles/{p["slug"]}.html').write_text(article)
  head=Head();head.feed(wp.run_curl([p['link']]).split('</head>')[0])
- save(Path(f'content/articles/{p["slug"]}.json'),{'schemaVersion':1,'wordpressId':p['id'],'slug':p['slug'],'title':html.unescape(p['title']['rendered']),'date':p['date'],'modified':p['modified'],'originalUrl':p['link'],'categories':p['categories'],'tags':p['tags'],'recipeIds':[r['id'] for r in related],'images':{'hero':image,'heroAlt':featured.get('alt_text','') if featured else ''},'seo':{'title':head.title,'description':head.meta.get('description',''),'socialImage':local_asset(head.meta.get('og:image',''))},'discovery':{'yumminess':None,'effort':None,'score':None,'timeOverride':None,'tags':[],'migrationStatus':'needs WordPress custom-field export'}})
+ save(Path(f'content/articles/{p["slug"]}.json'),{'schemaVersion':1,'wordpressId':p['id'],'slug':p['slug'],'title':html.unescape(p['title']['rendered']),'date':p['date'],'modified':p['modified'],'originalUrl':p['link'],'categories':p['categories'],'tags':p['tags'],'recipeIds':[r['id'] for r in related],'images':{'hero':image,'heroAlt':featured.get('alt_text','') if featured else ''},'seo':{'title':head.title,'description':head.meta.get('description',''),'socialImage':local_asset(head.meta.get('og:image',''))},'discovery':next((c for c in hd.cards if c['id']==p['id']),{'migrationStatus':'not in current homepage carousel'})})
  print('Imported',p['slug'],flush=True)
 save(Path('migration/media-manifest.json'),manifest)
 inv=json.loads((root/'migration/url-inventory.json').read_text())
 for x in inv:x['imported']=x['slug'] in slugs and x['type']=='post'
 save(Path('migration/url-inventory.json'),inv)
-save(Path('migration/status.json'),{'source':'https://worththemesskitchen.com','publishedPosts':len(posts),'publishedPages':len(pages),'publishedRecipeRecords':len(recipes),'mediaRecords':len(media),'seedArticles':len(selected),'downloadedAssets':len(manifest),'scope':'Representative seeds only; remaining URL inventory is not migrated.'})
+save(Path('migration/status.json'),{'source':'https://worththemesskitchen.com','publishedPosts':len(posts),'publishedPages':len(pages),'publishedRecipeRecords':len(recipes),'mediaRecords':len(media),'seedArticles':len(selected),'downloadedAssets':len(manifest),'scope':'All published posts imported; page and feature parity tracked separately.' if args.all else 'Representative seeds only; remaining URL inventory is not migrated.'})

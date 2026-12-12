@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 418,
+  "slug": "15-minute-beef-broccoli",
+  "title": "15-Minute Beef & Broccoli",
+  "date": "2026-08-21T22:35:34",
+  "modified": "2026-08-25T22:39:37",
+  "originalUrl": "https://worththemesskitchen.com/15-minute-beef-broccoli/",
+  "categories": [
+    103,
+    98
+  ],
+  "tags": [
+    299,
+    303,
+    304,
+    300,
+    302,
+    301
+  ],
+  "recipeIds": [
+    416
+  ],
+  "images": {
+    "hero": "/images/wordpress/b34413e9c562.png",
+    "heroAlt": "15-Minute Beef & Broccoli recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "15-Minute Beef & Broccoli | Worth the Mess Kitchen",
+    "description": "Make 15-minute beef and broccoli with tender beef, crisp broccoli, rice, and a fast sweet-savory sauce for a better-than-takeout dinner.",
+    "socialImage": "/images/wordpress/b34413e9c562.png"
+  },
+  "discovery": {
+    "id": 418,
+    "title": "15-Minute Beef & Broccoli",
+    "url": "https://worththemesskitchen.com/15-minute-beef-broccoli/",
+    "image": "/images/wordpress/d601c13d90da.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

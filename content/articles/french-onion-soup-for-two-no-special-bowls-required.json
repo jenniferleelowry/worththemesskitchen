@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 902,
+  "slug": "french-onion-soup-for-two-no-special-bowls-required",
+  "title": "French Onion Soup for Two, No Special Bowls Required",
+  "date": "2026-09-29T15:14:27",
+  "modified": "2026-09-29T15:14:29",
+  "originalUrl": "https://worththemesskitchen.com/french-onion-soup-for-two-no-special-bowls-required/",
+  "categories": [
+    99,
+    103,
+    98
+  ],
+  "tags": [
+    1103,
+    1101,
+    1104,
+    1100,
+    1105,
+    1102,
+    1106,
+    1018
+  ],
+  "recipeIds": [
+    900
+  ],
+  "images": {
+    "hero": "/images/wordpress/c9e7bc95a051.png",
+    "heroAlt": "French Onion Soup for Two, No Special Bowls Required recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "French Onion Soup for Two, No Special Bowls Required - Worth the Mess Kitchen",
+    "description": "Make French onion soup for two without special oven-safe crocks. Enjoy a comforting small-batch soup with familiar kitchen equipment.",
+    "socialImage": "/images/wordpress/c9e7bc95a051.png"
+  },
+  "discovery": {
+    "id": 902,
+    "title": "French Onion Soup for Two, No Special Bowls Required",
+    "url": "https://worththemesskitchen.com/french-onion-soup-for-two-no-special-bowls-required/",
+    "image": "/images/wordpress/ba78d929ecd7.png",
+    "yum": 4,
+    "effort": 5,
+    "score": "8.0",
+    "time": "",
+    "tags": [
+      "under-30-minutes",
+      "615-dinner",
+      "comfort-food",
+      "girl-dinner",
+      "make-ahead",
+      "vegetarian"
+    ]
+  }
+}

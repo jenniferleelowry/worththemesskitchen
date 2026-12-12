@@ -1,0 +1,425 @@
+{
+  "name": "Sheet-Pan Sausage, Peppers & Gnocchi",
+  "summary": "<p>This Sheet-Pan Sausage, Peppers &amp; Gnocchi is exactly the kind of weeknight recipe the 6:15 Dinner series was made for: fast, hearty, and minimal on cleanup.</p>\n<p>The best part is that the gnocchi roasts right on the pan with the sausage and peppers, so there is no need to boil anything. Everything gets a little browned and caramelized, and dinner comes out of the oven looking like you tried harder than you did.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "10",
+  "cook_time": "25",
+  "total_time": "35",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 374,
+        "name": "Italian-Inspired",
+        "slug": "italian-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 374,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 297,
+        "name": "6:15 dinner",
+        "slug": "615-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 297,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 9,
+        "filter": "raw"
+      },
+      {
+        "term_id": 378,
+        "name": "easy family dinner",
+        "slug": "easy-family-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 378,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 3,
+        "filter": "raw"
+      },
+      {
+        "term_id": 376,
+        "name": "easy sausage gnocchi dinner",
+        "slug": "easy-sausage-gnocchi-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 376,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 377,
+        "name": "sausage peppers gnocchi recipe",
+        "slug": "sausage-peppers-gnocchi-recipe",
+        "term_group": 0,
+        "term_taxonomy_id": 377,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 375,
+        "name": "sheet-pan sausage peppers and gnocchi",
+        "slug": "sheet-pan-sausage-peppers-and-gnocchi",
+        "term_group": 0,
+        "term_taxonomy_id": 375,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 326,
+        "name": "weeknight sheet pan dinner",
+        "slug": "weeknight-sheet-pan-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 326,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 360,
+      "amount": "",
+      "name": "large sheet pan",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 306,
+      "amount": "",
+      "name": "large mixing bowl",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 277,
+      "amount": "",
+      "name": "knife",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 361,
+      "amount": "",
+      "name": "parchment paper",
+      "notes": "",
+      "uid": 4
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 pound fully cooked Italian chicken or turkey sausage",
+          "notes": "sliced into coins",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 362
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 16-ounce package shelf-stable or refrigerated potato gnocchi",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 363
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 bell peppers",
+          "notes": "cut into thick strips",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 364
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 red onion",
+          "notes": "cut into wedges",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 365
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 3 tablespoons olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 312
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon Italian seasoning",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 366
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon garlic powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 367
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 368
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 369
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon red pepper flakes",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 370
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/3 cup grated Parmesan cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 371
+        }
+      ],
+      "name": "Sheet-Pan Dinner",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- Chopped fresh basil or parsley",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 346
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- Warm marinara sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 372
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- Extra grated Parmesan cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 373
+        }
+      ],
+      "name": "Optional for Serving",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oven to 425°F and line a large sheet pan with parchment paper if desired for easier cleanup.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>In a large bowl, toss the sliced sausage, gnocchi, bell peppers, and red onion with the olive oil, Italian seasoning, garlic powder, salt, black pepper, and optional red pepper flakes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Spread everything out on the sheet pan in a mostly even layer.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Roast for 15 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Toss everything gently and return the pan to the oven for 8 to 10 more minutes, until the gnocchi is lightly crisped, the sausage is browned in spots, and the vegetables are tender.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Sprinkle with the Parmesan cheese.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Top with basil or parsley if desired and serve hot with marinara on the side if you like.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a no-boil, mostly one-pan dinner with easy cleanup.</p>\n<p>6:15 shortcut: use fully cooked sausage and package gnocchi that can go straight onto the sheet pan.</p>\n<p>Vegetable variation: add zucchini or broccoli florets during the second half of roasting.</p>\n<p>Suggested sides: bagged Caesar salad, garlic bread, or warm marinara for dipping.</p>\n<p>Suggested featured image filename: sheet-pan-sausage-peppers-and-gnocchi-approved-featured.png</p>\n",
+  "nutrition": [],
+  "image_url": "",
+  "wordpressId": 438,
+  "schemaVersion": 1
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 490,
+  "slug": "small-batch-lemon-tiramisu",
+  "title": "Small-Batch Lemon Tiramisu",
+  "date": "2026-08-22T16:16:04",
+  "modified": "2026-08-25T22:40:48",
+  "originalUrl": "https://worththemesskitchen.com/small-batch-lemon-tiramisu/",
+  "categories": [
+    100,
+    98,
+    99
+  ],
+  "tags": [
+    546,
+    545,
+    543,
+    548,
+    547,
+    544
+  ],
+  "recipeIds": [
+    488
+  ],
+  "images": {
+    "hero": "/images/wordpress/f96aa9f88c07.png",
+    "heroAlt": "Small-Batch Lemon Tiramisu recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Small-Batch Lemon Tiramisu | Worth the Mess Kitchen",
+    "description": "Make small-batch lemon tiramisu with bright citrus cream, soft ladyfingers, and a no-bake dessert scaled for a smaller crowd.",
+    "socialImage": "/images/wordpress/f96aa9f88c07.png"
+  },
+  "discovery": {
+    "id": 490,
+    "title": "Small-Batch Lemon Tiramisu",
+    "url": "https://worththemesskitchen.com/small-batch-lemon-tiramisu/",
+    "image": "/images/wordpress/8539dcf6a334.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "name": "Five Stages of Grief Brownie Sundae",
+  "summary": "<p>Denial. Anger. Bargaining. Depression. Dessert.</p>\n<p>The Five Stages of Grief Brownie Sundae starts with a warm, fudgy brownie and proceeds logically through vanilla ice cream, salted hot fudge, whipped cream, and toasted peanuts.</p>\n<p>Therapeutic claims have not been evaluated by anyone, but the evidence looks promising.</p>",
+  "type": "food",
+  "servings": "8",
+  "servings_unit": "servings",
+  "prep_time": "20",
+  "cook_time": "30",
+  "total_time": "50",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1261,
+        "name": "brownie sundae",
+        "slug": "brownie-sundae",
+        "term_group": 0,
+        "term_taxonomy_id": 1261,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1263,
+        "name": "chocolate brownie",
+        "slug": "chocolate-brownie",
+        "term_group": 0,
+        "term_taxonomy_id": 1263,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1265,
+        "name": "comfort dessert",
+        "slug": "comfort-dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 1265,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1184,
+        "name": "election night dessert",
+        "slug": "election-night-dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 1184,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1262,
+        "name": "hot fudge brownie",
+        "slug": "hot-fudge-brownie",
+        "term_group": 0,
+        "term_taxonomy_id": 1262,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1264,
+        "name": "ice cream sundae",
+        "slug": "ice-cream-sundae",
+        "term_group": 0,
+        "term_taxonomy_id": 1264,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 840,
+      "amount": "",
+      "name": "8-inch square baking pan",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 174,
+      "amount": "",
+      "name": "mixing bowls",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 430,
+      "amount": "",
+      "name": "whisk",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 1173,
+      "amount": "",
+      "name": "rubber spatula",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 66,
+      "amount": "",
+      "name": "Small saucepan",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 160,
+      "amount": "",
+      "name": "ice cream scoop",
+      "notes": "",
+      "uid": 5
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 117
+        },
+        {
+          "uid": 2,
+          "amount": "6",
+          "unit": "ounces",
+          "name": "semisweet chocolate",
+          "notes": "chopped",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 1255
+        },
+        {
+          "uid": 3,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 43
+        },
+        {
+          "uid": 4,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "light brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 946
+        },
+        {
+          "uid": 5,
+          "amount": "2",
+          "unit": "",
+          "name": "large eggs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 947
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 7,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 51
+        },
+        {
+          "uid": 8,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "unsweetened cocoa powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1256
+        },
+        {
+          "uid": 9,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        }
+      ],
+      "name": "Brownies",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 10,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "heavy cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 60
+        },
+        {
+          "uid": 11,
+          "amount": "4",
+          "unit": "ounces",
+          "name": "semisweet chocolate",
+          "notes": "chopped",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 1255
+        },
+        {
+          "uid": 12,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1257
+        },
+        {
+          "uid": 13,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        }
+      ],
+      "name": "Salted Hot Fudge",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "Vanilla ice cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1258
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "Whipped cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1259
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "Toasted peanuts",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1260
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "Flaky salt",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 167
+        }
+      ],
+      "name": "For Serving",
+      "uid": 2
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oven to 350°F. Line an 8-inch square pan with parchment.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Melt the butter and chocolate together over low heat or in short microwave bursts.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Whisk in the granulated sugar and brown sugar.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Whisk in the eggs one at a time, then add vanilla.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Fold in the flour, cocoa powder, and salt just until combined.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Spread into the pan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Bake for 25 to 30 minutes, until the edges are set and the center is still slightly soft.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Cool for at least 20 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>For the hot fudge, heat the cream until steaming.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Pour over the chopped chocolate and let sit for 1 minute.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Add the butter and salt, then stir until smooth.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Cut the brownies into squares.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Serve each warm brownie with vanilla ice cream, hot fudge, whipped cream, and peanuts.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/20ce19f1039c.png",
+  "wordpressId": 964,
+  "schemaVersion": 1
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 104,
+  "slug": "cinnamon-ice-cream-no-churn",
+  "title": "Cinnamon Ice cream – no Churn",
+  "date": "2026-01-07T12:50:29",
+  "modified": "2026-11-26T15:10:31",
+  "originalUrl": "https://worththemesskitchen.com/cinnamon-ice-cream-no-churn/",
+  "categories": [
+    100,
+    98,
+    99
+  ],
+  "tags": [
+    958,
+    1516,
+    1267
+  ],
+  "recipeIds": [
+    99
+  ],
+  "images": {
+    "hero": null,
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "No Churn Cinnamon Ice Cream | Worth the Mess Kitchen",
+    "description": "Make a cinnamon ice cream dessert by folding cinnamon-infused cream into softened vanilla ice cream, then freezing until firm. No churning required.",
+    "socialImage": "/images/wordpress/e8cc3d2520a3.jpg"
+  },
+  "discovery": {
+    "id": 104,
+    "title": "Cinnamon Ice cream – no Churn",
+    "url": "https://worththemesskitchen.com/cinnamon-ice-cream-no-churn/",
+    "image": "",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

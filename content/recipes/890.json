@@ -1,0 +1,460 @@
+{
+  "name": "Mushroom Fricassee Toasts with Goat Cheese Béchamel",
+  "summary": "<p>Deeply browned mushrooms, tender shallots, and thyme pile onto crisp bread spread with a tangy goat cheese béchamel. The mushrooms stay savory and concentrated without wine or cream; a little lemon wakes them up at the end. The sauce makes each toast feel generous enough for a party appetizer or, on larger slices of bread, a light supper.</p>\n<p>This version grew out of the mushroom fricassee I made recently and liked without the wine or cream. Adding goat cheese béchamel gives the crostini a creamy layer while keeping the mushrooms themselves simple. Toast the bread and warm the components just before serving for the best contrast between crisp, creamy, and tender.</p>",
+  "type": "food",
+  "servings": "0",
+  "servings_unit": "appetizer toasts",
+  "prep_time": "15",
+  "cook_time": "25",
+  "total_time": "40",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 3,
+        "name": "Appetizer",
+        "slug": "appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 3,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 6,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 792,
+        "name": "French-Inspired",
+        "slug": "french-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 792,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1080,
+        "name": "fall appetizer",
+        "slug": "fall-appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 1080,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1078,
+        "name": "goat cheese béchamel",
+        "slug": "goat-cheese-bechamel",
+        "term_group": 0,
+        "term_taxonomy_id": 1078,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1079,
+        "name": "mushroom crostini",
+        "slug": "mushroom-crostini",
+        "term_group": 0,
+        "term_taxonomy_id": 1079,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1077,
+        "name": "mushroom fricassee",
+        "slug": "mushroom-fricassee",
+        "term_group": 0,
+        "term_taxonomy_id": 1077,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1076,
+        "name": "mushroom toast",
+        "slug": "mushroom-toast",
+        "term_group": 0,
+        "term_taxonomy_id": 1076,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 273,
+      "amount": "",
+      "name": "large skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 66,
+      "amount": "",
+      "name": "Small saucepan",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 430,
+      "amount": "",
+      "name": "whisk",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 691,
+      "amount": "",
+      "name": "Baking sheet",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 336,
+      "amount": "",
+      "name": "oven",
+      "notes": "",
+      "uid": 4
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "pound",
+          "name": "mixed mushrooms",
+          "notes": "sliced or torn into bite-size pieces",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 227,
+          "id": 1071
+        },
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 228
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 117
+        },
+        {
+          "uid": 4,
+          "amount": "2",
+          "unit": "",
+          "name": "medium shallots",
+          "notes": "finely diced (about 1/2 cup)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1072
+        },
+        {
+          "uid": 5,
+          "amount": "2",
+          "unit": "",
+          "name": "garlic cloves",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 36
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "fresh thyme leaves",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1031
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "fresh lemon juice",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1048
+        },
+        {
+          "uid": 8,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "divided, plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly ground black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        }
+      ],
+      "name": "Mushroom fricassee",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 117
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 51
+        },
+        {
+          "uid": 12,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "whole milk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 948
+        },
+        {
+          "uid": 13,
+          "amount": "3",
+          "unit": "ounces",
+          "name": "soft goat cheese",
+          "notes": "crumbled",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 1073
+        },
+        {
+          "uid": 14,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "freshly grated nutmeg (optional)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1074
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly ground black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        }
+      ],
+      "name": "Goat cheese béchamel",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 16,
+          "amount": "8",
+          "unit": "",
+          "name": "baguette slices",
+          "notes": "about 1/2 inch thick (approximately 7 ounces total)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1075
+        },
+        {
+          "uid": 17,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "olive oil",
+          "notes": "for brushing",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 228
+        }
+      ],
+      "name": "Toasts",
+      "uid": 2
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p><strong>Toast the bread.</strong> Heat the oven to 400°F. Arrange the baguette slices on a baking sheet, brush lightly with the 1 teaspoon olive oil, and bake for 8–10 minutes, turning once, until crisp and golden at the edges. Set aside.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p><strong>Brown the mushrooms.</strong> While the bread toasts, heat 1 tablespoon olive oil in a large skillet over medium-high heat. Add half the mushrooms in a single layer and let them brown undisturbed for 2–3 minutes. Stir and cook another 2 minutes, then transfer to a plate. Repeat with the remaining tablespoon olive oil and mushrooms. Season the cooked mushrooms with 1/4 teaspoon of the salt and a few grinds of pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p><strong>Finish the fricassee.</strong> Reduce the skillet heat to medium. Add 1 tablespoon butter and the shallots. Cook for 3–4 minutes, stirring, until softened. Add the garlic and thyme and cook for 30 seconds. Return the mushrooms and any juices to the skillet. Add the lemon juice and remaining 1/4 teaspoon salt, stir for 1 minute, then taste and adjust with more lemon, salt, or pepper. Keep warm over low heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p><strong>Make the béchamel.</strong> In a small saucepan over medium heat, melt 1 tablespoon butter. Whisk in the flour and cook, whisking, for 1 minute. Gradually whisk in the milk until smooth. Simmer gently for 2–3 minutes, whisking, until thick enough to coat a spoon. Remove from the heat and whisk in the goat cheese until melted. Add the optional nutmeg and pepper. If it becomes too thick to spread, whisk in a splash of additional milk.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p><strong>Assemble and serve.</strong> Spread the warm béchamel over the 8 toasts, then divide the mushrooms evenly among them. Serve immediately. For lightly browned tops, broil the assembled toasts for 1–2 minutes, watching constantly; allow this optional finishing time if using it.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<ul>\n<li><strong>Larger toasts:</strong> Divide the same toppings among 4 thick slices of country bread for 4 light supper servings. The calorie estimate below applies to the 8-slice appetizer version and changes with the bread used.</li>\n<li><strong>Browning mushrooms:</strong> Cook in batches so they sear instead of steaming. A mixture of cremini and shiitake works well; remove tough shiitake stems.</li>\n<li><strong>Calories:</strong> About 190 calories per appetizer toast, estimated from 1 pound mushrooms, 2 tablespoons plus 1 teaspoon olive oil total, 2 tablespoons butter total, 3 ounces goat cheese, 3/4 cup whole milk, 1 tablespoon flour, 7 ounces baguette, and the listed aromatics, divided by 8. Bread size and brands will change the result; any extra milk added when reheating is not included.</li>\n</ul>\n",
+  "nutrition": {
+    "calories": 190
+  },
+  "image_url": "/images/wordpress/ec63ef574ec5.jpeg",
+  "wordpressId": 890,
+  "schemaVersion": 1
+}

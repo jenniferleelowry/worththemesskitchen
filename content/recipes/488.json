@@ -1,0 +1,487 @@
+{
+  "name": "Small-Batch Lemon Tiramisu",
+  "summary": "<p>Classic tiramisu is usually all about coffee and cocoa, but this sunny lemon version takes the same creamy, layered idea in a completely different direction. Ladyfingers get a quick dip in a tart lemon syrup, then disappear beneath layers of fluffy mascarpone cream and ribbons of lemon curd.</p>\n<p>This small-batch version makes just four servings, which is perfect when you want a real dessert without committing to a giant pan of leftovers. It is bright, creamy, a little tangy, and best of all, completely no-bake. Make it in the afternoon for dessert that night, or tuck it into the refrigerator overnight and let the lemon do all the work for you.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "25",
+  "cook_time": "0",
+  "total_time": "265",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 374,
+        "name": "Italian-Inspired",
+        "slug": "italian-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 374,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 5,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 540,
+        "name": "easy lemon dessert",
+        "slug": "easy-lemon-dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 540,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 539,
+        "name": "lemon tiramisu",
+        "slug": "lemon-tiramisu",
+        "term_group": 0,
+        "term_taxonomy_id": 539,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 537,
+        "name": "lemon tiramisu for 4",
+        "slug": "lemon-tiramisu-for-4",
+        "term_group": 0,
+        "term_taxonomy_id": 537,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 542,
+        "name": "mascarpone lemon dessert",
+        "slug": "mascarpone-lemon-dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 542,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 541,
+        "name": "no bake lemon dessert",
+        "slug": "no-bake-lemon-dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 541,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 538,
+        "name": "small batch lemon tiramisu",
+        "slug": "small-batch-lemon-tiramisu",
+        "term_group": 0,
+        "term_taxonomy_id": 538,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 66,
+      "amount": "",
+      "name": "Small saucepan",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 174,
+      "amount": "",
+      "name": "mixing bowls",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 518,
+      "amount": "",
+      "name": "hand mixer or stand mixer",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 519,
+      "amount": "",
+      "name": "shallow dish",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 520,
+      "amount": "",
+      "name": "small loaf pan or 4 individual serving glasses",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 521,
+      "amount": "",
+      "name": "fine grater or microplane",
+      "notes": "",
+      "uid": 5
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/3 cup water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 522
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 523
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 3 tablespoons fresh lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 524
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon finely grated lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 525
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon limoncello",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 526
+        }
+      ],
+      "name": "Lemon Soaking Syrup",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 ounces mascarpone cheese",
+          "notes": "cold",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 527
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup heavy whipping cream",
+          "notes": "cold",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 528
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 3 tablespoons powdered sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 529
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 530
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon finely grated lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 525
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/3 cup lemon curd",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 531
+        }
+      ],
+      "name": "Mascarpone Filling",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 10 to 12 crisp ladyfingers",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 532
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/3 cup additional lemon curd",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 533
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- Fresh raspberries",
+          "notes": "blueberries, or sliced strawberries, optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 534
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- Fresh mint",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 535
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "- Additional finely grated lemon zest",
+          "notes": "for finishing",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 536
+        }
+      ],
+      "name": "For Assembly and Finishing",
+      "uid": 2
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Make the lemon soaking syrup. Combine the water and granulated sugar in a small saucepan over medium-low heat. Stir just until the sugar has completely dissolved. Remove from the heat and stir in the lemon juice, lemon zest, and limoncello if using. Set aside to cool completely.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Make the mascarpone filling. Beat the cold heavy cream, powdered sugar, vanilla, and lemon zest until soft peaks form.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>In a separate bowl, gently stir the mascarpone with 1/3 cup lemon curd until smooth. Do not overbeat the mascarpone.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Fold the whipped cream into the mascarpone mixture in two additions, using a light hand so the filling stays fluffy.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Pour the cooled lemon syrup into a shallow dish. Quickly dip each ladyfinger in the syrup for about 1 second per side. The cookies should be flavored and lightly moistened but not saturated.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Arrange half of the dipped ladyfingers in the bottom of a small loaf pan, roughly 8 x 4 inches, or divide them among four individual serving glasses.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Spread half of the mascarpone filling over the ladyfingers. Dollop half of the remaining lemon curd over the cream and lightly swirl it through.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Add a second layer of dipped ladyfingers, followed by the remaining mascarpone filling and remaining lemon curd.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Cover and refrigerate for at least 4 hours, or preferably overnight, so the ladyfingers soften and the layers set.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Just before serving, finish with fresh lemon zest. Add berries and a small mint sprig if desired. For a plated presentation, cut or spoon into four portions and serve chilled.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Chill time is 240 minutes and is included in the 265-minute total time.</p>\n<p>For the best texture, dip the ladyfingers very quickly. Over-soaking them can make the finished tiramisu watery after chilling.</p>\n<p>If using limoncello, 1 tablespoon gives the syrup a subtle lemon-liqueur flavor without making the dessert taste strongly alcoholic.</p>\n<p>For a clean plated slice, chill overnight and use a sharp knife wiped clean between cuts.</p>\n<p>Suggested featured image filename: small-batch-lemon-tiramisu-featured.png</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/f96aa9f88c07.png",
+  "wordpressId": 488,
+  "schemaVersion": 1
+}

@@ -1,0 +1,1181 @@
+{
+  "name": "Petit Beef Tenderloin En Croûte with Berry Demi-Glace (aka Beef Wellington)",
+  "summary": "<p>You may not be special enough to set monetary policy, but you can absolutely eat like someone who does.</p><p>This recipe is inspired by the Petit Bison Tenderloin En Croûte served at Jackson Lake Lodge in Wyoming, home of the Federal Reserve Bank of Kansas City&#39;s annual Jackson Hole Economic Policy Symposium. The menu version pairs bison filet with prosciutto, golden puff pastry, forest mushroom pâté, and huckleberry demi-glace.</p><p>For a version that is easier to make almost anywhere, beef tenderloin stands in beautifully for bison. It has a little more fat, is easier to source, and still gives you the rosy center and elegant presentation that make this dish feel special.</p><p>Huckleberries can also be difficult to find outside the Mountain West. Wild blueberries are a close substitute, while blackberries are an especially good option in Georgia. Both give the sauce the deep color and tart-sweet flavor that works so well with beef.</p><p>The result is essentially a Beef Wellington with a Jackson Hole twist: a whole tenderloin wrapped in deeply savory mushrooms, salty prosciutto, and flaky pastry, then sliced into elegant portions and served with a glossy berry-infused demi-glace.</p><p><em>This is an original home-kitchen recipe inspired by the restaurant menu description, not the restaurant&#39;s proprietary recipe.</em></p><p><em>This recipe calls for demi-glace which is a French mother sauce - that&#39;s just a fancy phrase for one of the essential sauces in French cooking.  It can get complicated to make, so we&#39;ve created some options below in Notes. </em></p><p>The berry component lightens that richness. Huckleberries are the most Jackson Hole-specific choice, but wild blueberries are the closest easy substitute, and blackberries are especially good in Georgia. The finished sauce should taste savory first, fruity second, with enough tartness to balance the beef, prosciutto, mushrooms, and puff pastry.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "plate",
+  "prep_time": "45",
+  "cook_time": "30",
+  "total_time": "85",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 3,
+        "name": "Appetizer",
+        "slug": "appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 3,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 6,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 718,
+        "name": "Mountain West / American",
+        "slug": "mountain-west-american",
+        "term_group": 0,
+        "term_taxonomy_id": 718,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 720,
+        "name": "beef en croute",
+        "slug": "beef-en-croute",
+        "term_group": 0,
+        "term_taxonomy_id": 720,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 719,
+        "name": "beef tenderloin",
+        "slug": "beef-tenderloin",
+        "term_group": 0,
+        "term_taxonomy_id": 719,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 721,
+        "name": "beef wellington",
+        "slug": "beef-wellington",
+        "term_group": 0,
+        "term_taxonomy_id": 721,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 727,
+        "name": "berry demi-glace",
+        "slug": "berry-demi-glace",
+        "term_group": 0,
+        "term_taxonomy_id": 727,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 728,
+        "name": "blackberry demi-glace",
+        "slug": "blackberry-demi-glace",
+        "term_group": 0,
+        "term_taxonomy_id": 728,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 730,
+        "name": "blackberry sauce for beef",
+        "slug": "blackberry-sauce-for-beef",
+        "term_group": 0,
+        "term_taxonomy_id": 730,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 741,
+        "name": "Eat Like a Federal Reserve Chairman",
+        "slug": "eat-like-a-federal-reserve-chairman",
+        "term_group": 0,
+        "term_taxonomy_id": 741,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 732,
+        "name": "elegant appetizer",
+        "slug": "elegant-appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 732,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 737,
+        "name": "Federal Reserve",
+        "slug": "federal-reserve",
+        "term_group": 0,
+        "term_taxonomy_id": 737,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 738,
+        "name": "Federal Reserve chairman",
+        "slug": "federal-reserve-chairman",
+        "term_group": 0,
+        "term_taxonomy_id": 738,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 724,
+        "name": "forest mushroom pate",
+        "slug": "forest-mushroom-pate",
+        "term_group": 0,
+        "term_taxonomy_id": 724,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 733,
+        "name": "Jackson Hole",
+        "slug": "jackson-hole",
+        "term_group": 0,
+        "term_taxonomy_id": 733,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 740,
+        "name": "Jackson Hole Economic Policy Symposium",
+        "slug": "jackson-hole-economic-policy-symposium",
+        "term_group": 0,
+        "term_taxonomy_id": 740,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 739,
+        "name": "Jackson Hole symposium",
+        "slug": "jackson-hole-symposium",
+        "term_group": 0,
+        "term_taxonomy_id": 739,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 734,
+        "name": "Jackson Lake Lodge",
+        "slug": "jackson-lake-lodge",
+        "term_group": 0,
+        "term_taxonomy_id": 734,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 736,
+        "name": "Mountain West cuisine",
+        "slug": "mountain-west-cuisine",
+        "term_group": 0,
+        "term_taxonomy_id": 736,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 725,
+        "name": "mushroom duxelles",
+        "slug": "mushroom-duxelles",
+        "term_group": 0,
+        "term_taxonomy_id": 725,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 723,
+        "name": "mushroom pate",
+        "slug": "mushroom-pate",
+        "term_group": 0,
+        "term_taxonomy_id": 723,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 726,
+        "name": "prosciutto",
+        "slug": "prosciutto",
+        "term_group": 0,
+        "term_taxonomy_id": 726,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 722,
+        "name": "puff pastry",
+        "slug": "puff-pastry",
+        "term_group": 0,
+        "term_taxonomy_id": 722,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 731,
+        "name": "special occasion appetizer",
+        "slug": "special-occasion-appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 731,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 729,
+        "name": "wild blueberry demi-glace",
+        "slug": "wild-blueberry-demi-glace",
+        "term_group": 0,
+        "term_taxonomy_id": 729,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 735,
+        "name": "Wyoming food",
+        "slug": "wyoming-food",
+        "term_group": 0,
+        "term_taxonomy_id": 735,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 689,
+      "amount": "",
+      "name": "Large heavy skillet or cast-iron skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 690,
+      "amount": "",
+      "name": "Medium skillet for mushroom pâté",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 66,
+      "amount": "",
+      "name": "Small saucepan",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 691,
+      "amount": "",
+      "name": "Baking sheet",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 361,
+      "amount": "",
+      "name": "parchment paper",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 256,
+      "amount": "",
+      "name": "chef's knife",
+      "notes": "",
+      "uid": 5
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 6
+    },
+    {
+      "id": 692,
+      "amount": "",
+      "name": "Pastry brush",
+      "notes": "",
+      "uid": 7
+    },
+    {
+      "id": 212,
+      "amount": "",
+      "name": "rolling pin",
+      "notes": "",
+      "uid": 8
+    },
+    {
+      "id": 693,
+      "amount": "",
+      "name": "Instant-read meat thermometer",
+      "notes": "",
+      "uid": 9
+    },
+    {
+      "id": 694,
+      "amount": "",
+      "name": "Fine-mesh sieve",
+      "notes": "",
+      "uid": 10
+    },
+    {
+      "id": 695,
+      "amount": "",
+      "name": "optional for blackberry sauce",
+      "notes": "",
+      "uid": 11
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 to 1 1/4 pounds center-cut beef tenderloin",
+          "notes": "trimmed into an even log",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 696
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 316
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 697
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon neutral cooking oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 698
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon Dijon mustard",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 699
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 6 to 8 thin slices prosciutto",
+          "notes": "enough to overlap around the tenderloin",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 700
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 sheet frozen puff pastry",
+          "notes": "thawed but still cold",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 701
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 large egg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 666
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 702
+        }
+      ],
+      "name": "Beef En Croûte",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 8 ounces cremini mushrooms",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 703
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 ounces shiitake mushrooms",
+          "notes": "stems removed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 704
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 small shallot",
+          "notes": "finely minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 705
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 706
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon fresh thyme leaves",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 707
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon dry sherry or dry white wine",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 708
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 623
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "- Freshly ground black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        }
+      ],
+      "name": "Forest Mushroom Pâté",
+      "uid": 28
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 18,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup prepared beef demi-glace",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 709
+        },
+        {
+          "uid": 19,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/3 cup wild blueberries",
+          "notes": "fresh or frozen",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 710
+        },
+        {
+          "uid": 20,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons dry red wine",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 711
+        },
+        {
+          "uid": 21,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon balsamic vinegar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 712
+        },
+        {
+          "uid": 22,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon honey",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 713
+        },
+        {
+          "uid": 23,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon fresh lemon juice",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 665
+        },
+        {
+          "uid": 24,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon cold unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 714
+        }
+      ],
+      "name": "Berry Demi-Glace",
+      "uid": 29
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 25,
+          "amount": "",
+          "unit": "",
+          "name": "- Substitute 1/3 cup fresh or frozen blackberries for the wild blueberries",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 715
+        },
+        {
+          "uid": 26,
+          "amount": "",
+          "unit": "",
+          "name": "- Add 1 to 2 teaspoons water only if needed while simmering",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 716
+        },
+        {
+          "uid": 27,
+          "amount": "",
+          "unit": "",
+          "name": "- Strain the finished sauce through a fine-mesh sieve for a smoother restaurant-style finish",
+          "notes": "if desired",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 717
+        }
+      ],
+      "name": "Blackberry Alternative",
+      "uid": 30
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Finely chop the cremini and shiitake mushrooms. The pieces should be small and irregular, not puréed.</p>",
+          "image": 675,
+          "ingredients": [],
+          "image_url": "/images/wordpress/8c0bcad8a4e0.jpeg"
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Melt the butter in a skillet over medium heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Add the shallot and cook for about 2 minutes, until softened.</p>",
+          "image": 677,
+          "ingredients": [],
+          "image_url": "/images/wordpress/11ca237dcb08.jpeg"
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Add the mushrooms, thyme, salt, and several grinds of black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Cook for 8 to 12 minutes, stirring regularly. The mushrooms will release quite a bit of liquid at first.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Continue cooking until the moisture has completely evaporated and the mushroom mixture is dark, concentrated, and almost dry.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Add the sherry and cook for another 1 to 2 minutes, until the pan is dry again.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Transfer the mushroom mixture to a plate and cool completely.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Pat the whole beef tenderloin very dry with paper towels.</p>",
+          "image": 680,
+          "ingredients": [],
+          "image_url": "/images/wordpress/ebf2e1ec258d.jpeg"
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Season all sides with kosher salt and black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Heat the oil in a heavy skillet over high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Sear the tenderloin on all sides, including the ends, for about 45 to 60 seconds per side, just long enough to develop a deep brown crust without cooking the center.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Transfer to a plate.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>While still warm, brush the entire tenderloin lightly with Dijon mustard.</p>",
+          "image": 682,
+          "ingredients": [],
+          "image_url": "/images/wordpress/fd3029926cb6.jpeg"
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>Allow the meat to cool completely before wrapping.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Lay a large sheet of plastic wrap on your work surface.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>Arrange the prosciutto slices on the plastic wrap in a slightly overlapping rectangle wide enough to wrap around the entire tenderloin.</p>",
+          "image": 683,
+          "ingredients": [],
+          "image_url": "/images/wordpress/6d0b34a38693.jpeg"
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>Spread the cooled mushroom pâté evenly over the prosciutto, leaving a small border around the edges. Keep the mushroom layer thin and slightly irregular rather than perfectly smooth.</p>",
+          "image": 684,
+          "ingredients": [],
+          "image_url": "/images/wordpress/1b93ae1773c6.jpeg"
+        },
+        {
+          "uid": 19,
+          "name": "",
+          "text": "<p>Place the cooled tenderloin lengthwise along the lower third of the prosciutto rectangle.</p>",
+          "image": 685,
+          "ingredients": [],
+          "image_url": "/images/wordpress/f137f6904f17.jpeg"
+        },
+        {
+          "uid": 20,
+          "name": "",
+          "text": "<p>Using the plastic wrap to help you, roll the prosciutto and mushroom layer tightly around the tenderloin to form an even log.</p>",
+          "image": 686,
+          "ingredients": [],
+          "image_url": "/images/wordpress/f06d548a4d13.jpeg"
+        },
+        {
+          "uid": 21,
+          "name": "",
+          "text": "<p>Twist the ends of the plastic wrap to tighten the shape.</p>",
+          "image": 688,
+          "ingredients": [],
+          "image_url": "/images/wordpress/cb45004f697f.jpeg"
+        },
+        {
+          "uid": 22,
+          "name": "",
+          "text": "<p>Refrigerate for 15 to 20 minutes so the wrapped tenderloin firms up before adding the puff pastry.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 23,
+          "name": "",
+          "text": "<p>Heat the oven to 425°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 24,
+          "name": "",
+          "text": "<p>Lightly roll the puff pastry just enough to smooth the seams and create a rectangle large enough to wrap around the whole tenderloin.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 25,
+          "name": "",
+          "text": "<p>Unwrap the chilled prosciutto-wrapped tenderloin and place it lengthwise in the center of the pastry.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 26,
+          "name": "",
+          "text": "<p>Bring the pastry up and around the tenderloin, trimming away any large excess pieces so the pastry layer stays relatively even.</p>",
+          "image": 690,
+          "ingredients": [],
+          "image_url": "/images/wordpress/a313b4ce07b7.jpeg"
+        },
+        {
+          "uid": 27,
+          "name": "",
+          "text": "<p>Brush one edge lightly with egg wash and press the seam closed.</p>",
+          "image": 691,
+          "ingredients": [],
+          "image_url": "/images/wordpress/763a83c4c69b.jpeg"
+        },
+        {
+          "uid": 28,
+          "name": "",
+          "text": "<p>Fold and seal the ends, trimming excess pastry as needed.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 29,
+          "name": "",
+          "text": "<p>Place the wrapped tenderloin seam-side down on a parchment-lined baking sheet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 30,
+          "name": "",
+          "text": "<p>Beat the egg with 1 teaspoon water and brush the pastry lightly all over.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 31,
+          "name": "",
+          "text": "<p>Chill the assembled en croûte for 10 minutes before baking.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 32,
+          "name": "",
+          "text": "<p>Bake for 22 to 30 minutes, until the pastry is puffed and deeply golden.</p>",
+          "image": 692,
+          "ingredients": [],
+          "image_url": "/images/wordpress/0cfe9437b11d.jpeg"
+        },
+        {
+          "uid": 33,
+          "name": "",
+          "text": "<p>Begin checking the internal temperature around 20 minutes by inserting an instant-read thermometer into the center from one end.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 34,
+          "name": "",
+          "text": "<p>For medium-rare beef, remove from the oven when the center reaches approximately 125°F to 130°F.</p>",
+          "image": 693,
+          "ingredients": [],
+          "image_url": "/images/wordpress/8719bb601fa3.jpeg"
+        },
+        {
+          "uid": 35,
+          "name": "",
+          "text": "<p>Transfer to a cutting board and rest for 8 to 10 minutes before slicing. This resting time helps the juices settle and keeps the pastry from becoming soggy when cut.</p>",
+          "image": 700,
+          "ingredients": [],
+          "image_url": "/images/wordpress/f9b4ab534acc.jpeg"
+        },
+        {
+          "uid": 36,
+          "name": "",
+          "text": "<p>Combine the demi-glace, wild blueberries, red wine, balsamic vinegar, and honey in a small saucepan.</p>",
+          "image": 699,
+          "ingredients": [],
+          "image_url": "/images/wordpress/515bdf707f42.jpeg"
+        },
+        {
+          "uid": 37,
+          "name": "",
+          "text": "<p>Bring to a gentle simmer.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 38,
+          "name": "",
+          "text": "<p>Cook for 5 to 7 minutes, until the sauce is glossy and slightly thickened.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 39,
+          "name": "",
+          "text": "<p>Lightly crush a few of the berries with the back of a spoon, leaving some whole.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 40,
+          "name": "",
+          "text": "<p>Taste the sauce. If the berries are especially sweet, add the lemon juice for additional acidity.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 41,
+          "name": "",
+          "text": "<p>Remove from the heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 42,
+          "name": "",
+          "text": "<p>Whisk in the cold butter until the sauce is glossy.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 43,
+          "name": "",
+          "text": "<p>Substitute blackberries for the wild blueberries in equal quantity.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 44,
+          "name": "",
+          "text": "<p>Simmer the sauce as directed, gently crushing the berries as they soften.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 45,
+          "name": "",
+          "text": "<p>If you prefer a smooth sauce, pass it through a fine-mesh sieve before whisking in the cold butter.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 46,
+          "name": "",
+          "text": "<p>Taste before adding lemon juice. Blackberries are often naturally tart enough that you may not need it.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 47,
+          "name": "",
+          "text": "<p>Spoon a modest amount of berry demi-glace onto each plate.</p>",
+          "image": 697,
+          "ingredients": []
+        },
+        {
+          "uid": 48,
+          "name": "",
+          "text": "<p>Using a sharp serrated or slicing knife, cut the whole en croûte into 4 thick portions. Each slice should show the rosy beef center surrounded by mushroom pâté, prosciutto, and flaky puff pastry.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 49,
+          "name": "",
+          "text": "<p>Place one portion over or beside the sauce. If using wild blueberries, scatter only a few whole berries around the plate. If using blackberries, keep the garnish minimal and let the sauce do most of the work.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "<p data-slate-node=\"element\"><span data-slate-node=\"text\"><strong>A Quick Note on Demi-Glace</strong></span></p>\n<p data-slate-node=\"element\"><span data-slate-node=\"text\">Demi-glace is a deeply concentrated, glossy brown sauce traditionally made by reducing rich beef or veal stock until the flavor becomes intensely savory and the texture turns silky and lightly syrupy. Unlike gravy, which is usually thickened with flour or cornstarch, demi-glace gets most of its body from reduction and natural gelatin. It is also richer and more concentrated than au jus or a quick pan sauce, which is why only a small amount is needed on the plate.</span></p>\n<p data-slate-node=\"element\"><span data-slate-node=\"text\">For this recipe, you have three good options:</span></p>\n<p data-slate-node=\"element\"><span data-slate-node=\"text\"><strong> Option 1:</strong> buy a prepared beef or veal demi-glace, </span></p>\n<p data-slate-node=\"element\"><span data-slate-node=\"text\"><strong> Option 2:</strong> make a quick home version by reducing low-sodium beef stock with red wine, shallot, and thyme - you can try ours here: <a href=\"https://worththemesskitchen.com/shortcut-beef-bouillon-demi-glace/\">Shortcut Beef Bouillon Demi-Glace</a></span></p>\n<p data-slate-node=\"element\"><span data-slate-node=\"text\"><strong> Option 3:</strong> (if you have time) make a traditional demi-glace from scratch if you want the full classic French project. Also a link here from us: <a href=\"https://worththemesskitchen.com/traditional-french-demi-glace/\">Traditional French Demi-Glace</a></span></p>\n<p data-slate-node=\"element\" data-slate-fragment=\"JTVCJTdCJTIydHlwZSUyMiUzQSUyMnBhcmFncmFwaCUyMiUyQyUyMmNoaWxkcmVuJTIyJTNBJTVCJTdCJTIyaXRhbGljJTIyJTNBdHJ1ZSUyQyUyMnRleHQlMjIlM0ElMjIlMjIlN0QlNUQlN0QlMkMlN0IlMjJ0eXBlJTIyJTNBJTIycGFyYWdyYXBoJTIyJTJDJTIyY2hpbGRyZW4lMjIlM0ElNUIlN0IlMjJ0ZXh0JTIyJTNBJTIyQSUyMFF1aWNrJTIwTm90ZSUyMG9uJTIwRGVtaS1HbGFjZSUyMiUyQyUyMmJvbGQlMjIlM0F0cnVlJTdEJTVEJTdEJTJDJTdCJTIydHlwZSUyMiUzQSUyMnBhcmFncmFwaCUyMiUyQyUyMmNoaWxkcmVuJTIyJTNBJTVCJTdCJTIydGV4dCUyMiUzQSUyMkRlbWktZ2xhY2UlMjBpcyUyMGElMjBkZWVwbHklMjBjb25jZW50cmF0ZWQlMkMlMjBnbG9zc3klMjBicm93biUyMHNhdWNlJTIwdHJhZGl0aW9uYWxseSUyMG1hZGUlMjBieSUyMHJlZHVjaW5nJTIwcmljaCUyMGJlZWYlMjBvciUyMHZlYWwlMjBzdG9jayUyMHVudGlsJTIwdGhlJTIwZmxhdm9yJTIwYmVjb21lcyUyMGludGVuc2VseSUyMHNhdm9yeSUyMGFuZCUyMHRoZSUyMHRleHR1cmUlMjB0dXJucyUyMHNpbGt5JTIwYW5kJTIwbGlnaHRseSUyMHN5cnVweS4lMjBVbmxpa2UlMjBncmF2eSUyQyUyMHdoaWNoJTIwaXMlMjB1c3VhbGx5JTIwdGhpY2tlbmVkJTIwd2l0aCUyMGZsb3VyJTIwb3IlMjBjb3Juc3RhcmNoJTJDJTIwZGVtaS1nbGFjZSUyMGdldHMlMjBtb3N0JTIwb2YlMjBpdHMlMjBib2R5JTIwZnJvbSUyMHJlZHVjdGlvbiUyMGFuZCUyMG5hdHVyYWwlMjBnZWxhdGluLiUyMEl0JTIwaXMlMjBhbHNvJTIwcmljaGVyJTIwYW5kJTIwbW9yZSUyMGNvbmNlbnRyYXRlZCUyMHRoYW4lMjBhdSUyMGp1cyUyMG9yJTIwYSUyMHF1aWNrJTIwcGFuJTIwc2F1Y2UlMkMlMjB3aGljaCUyMGlzJTIwd2h5JTIwb25seSUyMGElMjBzbWFsbCUyMGFtb3VudCUyMGlzJTIwbmVlZGVkJTIwb24lMjB0aGUlMjBwbGF0ZS4lMjIlN0QlNUQlN0QlMkMlN0IlMjJ0eXBlJTIyJTNBJTIycGFyYWdyYXBoJTIyJTJDJTIyY2hpbGRyZW4lMjIlM0ElNUIlN0IlMjJ0ZXh0JTIyJTNBJTIyRm9yJTIwdGhpcyUyMHJlY2lwZSUyQyUyMHlvdSUyMGhhdmUlMjB0aHJlZSUyMGdvb2QlMjBvcHRpb25zJTNBJTIyJTdEJTVEJTdEJTJDJTdCJTIydHlwZSUyMiUzQSUyMnBhcmFncmFwaCUyMiUyQyUyMmNoaWxkcmVuJTIyJTNBJTVCJTdCJTIydGV4dCUyMiUzQSUyMiUyME9wdGlvbiUyMDElM0ElMjBidXklMjBhJTIwcHJlcGFyZWQlMjBiZWVmJTIwb3IlMjB2ZWFsJTIwZGVtaS1nbGFjZSUyQyUyMCUyMiU3RCU1RCU3RCUyQyU3QiUyMnR5cGUlMjIlM0ElMjJwYXJhZ3JhcGglMjIlMkMlMjJjaGlsZHJlbiUyMiUzQSU1QiU3QiUyMnRleHQlMjIlM0ElMjIlMjBPcHRpb24lMjAyJTNBJTIwbWFrZSUyMGElMjBxdWljayUyMGhvbWUlMjB2ZXJzaW9uJTIwYnklMjByZWR1Y2luZyUyMGxvdy1zb2RpdW0lMjBiZWVmJTIwc3RvY2slMjB3aXRoJTIwcmVkJTIwd2luZSUyQyUyMHNoYWxsb3QlMkMlMjBhbmQlMjB0aHltZSUyQyUyMCUyMiU3RCU1RCU3RCUyQyU3QiUyMnR5cGUlMjIlM0ElMjJwYXJhZ3JhcGglMjIlMkMlMjJjaGlsZHJlbiUyMiUzQSU1QiU3QiUyMnRleHQlMjIlM0ElMjIlMjBPcHRpb24lMjAzJTNBJTIwKGlmJTIweW91JTIwaGF2ZSUyMHRpbWUpJTIwJTIwbWFrZSUyMGElMjB0cmFkaXRpb25hbCUyMGRlbWktZ2xhY2UlMjBmcm9tJTIwc2NyYXRjaCUyMGlmJTIweW91JTIwd2FudCUyMHRoZSUyMGZ1bGwlMjBjbGFzc2ljJTIwRnJlbmNoJTIwcHJvamVjdC4lMjAlMjIlN0QlNUQlN0QlMkMlN0IlMjJ0eXBlJTIyJTNBJTIycGFyYWdyYXBoJTIyJTJDJTIyY2hpbGRyZW4lMjIlM0ElNUIlN0IlMjJ0ZXh0JTIyJTNBJTIyUHJlcGFyZWQlMjBkZW1pLWdsYWNlJTIwaXMlMjB0aGUlMjBlYXNpZXN0JTIwYW5kJTIwbW9zdCUyMGNvbnNpc3RlbnQlMjBvcHRpb24lMkMlMjB3aGlsZSUyMHRoZSUyMHNob3J0Y3V0JTIwdmVyc2lvbiUyMGdpdmVzJTIweW91JTIwbW9yZSUyMGNvbnRyb2wlMjBvdmVyJTIwc2FsdCUyMGFuZCUyMHN0aWxsJTIwZGVsaXZlcnMlMjBwbGVudHklMjBvZiUyMGRlcHRoLiUyMiU3RCU1RCU3RCU1RA==\"><span data-slate-node=\"text\">Prepared demi-glace is the easiest and most consistent option, while the shortcut version gives you more control over salt and still delivers plenty of depth. Unfortunately, even spots like Whole Foods don't usually offer this.  Our local Butcher left us wanting.  So if you make it, make a bunch and freeze.  </span></p>\n<ul>\n<li>Beef tenderloin is the primary meat in this version.</li>\n<li>Use one center-cut piece and wrap it whole; do not cut it into medallions before cooking.</li>\n<li><span style=\"font-family: var(--global-body-font-family);\">Wild blueberries are the closest easy substitute for huckleberries.</span></li>\n<li><span style=\"font-family: var(--global-body-font-family);\">Or, if you are living in a normal citied part of the US, just go with blackberries for </span>Pete's<span style=\"font-family: var(--global-body-font-family);\"> sake.  Blackberries are an excellent Georgia-friendly alternative. They make a darker, slightly more tart sauce and pair especially well with beef.</span></li>\n<li><span style=\"font-family: var(--global-body-font-family);\">Frozen berries work well and do not need to be thawed first.</span></li>\n<li><span style=\"font-family: var(--global-body-font-family);\">Now, let's talk about the pate.  Don't be </span>afraid<span style=\"font-family: var(--global-body-font-family);\">. The mushroom mixture should be quite dry before wrapping or the puff pastry can become soggy.</span></li>\n<li><span style=\"font-family: var(--global-body-font-family);\">Do not overwork the mushroom mixture. A slightly irregular texture looks and tastes more natural than a smooth paste.</span></li>\n<li><span style=\"font-family: var(--global-body-font-family);\">Trim excess puff pastry rather than layering it heavily around the meat. This helps it bake evenly and keeps the pastry from overwhelming the filling.</span></li>\n<li><span style=\"font-family: var(--global-body-font-family);\">A meat thermometer is strongly recommended for the best medium-rare center.</span></li>\n</ul>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/fccfb679b198.png",
+  "wordpressId": 628,
+  "schemaVersion": 1
+}

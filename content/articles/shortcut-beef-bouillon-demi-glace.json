@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 653,
+  "slug": "shortcut-beef-bouillon-demi-glace",
+  "title": "Shortcut Beef Bouillon Demi-Glace",
+  "date": "2026-08-29T19:50:57",
+  "modified": "2026-09-27T18:04:40",
+  "originalUrl": "https://worththemesskitchen.com/shortcut-beef-bouillon-demi-glace/",
+  "categories": [
+    98
+  ],
+  "tags": [
+    802,
+    784,
+    803,
+    804,
+    801,
+    805,
+    800,
+    806
+  ],
+  "recipeIds": [
+    651
+  ],
+  "images": {
+    "hero": "/images/wordpress/9b543f8f0988.png",
+    "heroAlt": "Shortcut Beef Bouillon Demi-Glace recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Shortcut Beef Bouillon Demi-Glace - Worth the Mess Kitchen",
+    "description": "Make a rich demi-glace-style sauce with beef bouillon, red wine, shallot, and aromatics. A practical shortcut for steak or beef en croûte.",
+    "socialImage": "/images/wordpress/9b543f8f0988.png"
+  },
+  "discovery": {
+    "id": 653,
+    "title": "Shortcut Beef Bouillon Demi-Glace",
+    "url": "https://worththemesskitchen.com/shortcut-beef-bouillon-demi-glace/",
+    "image": "/images/wordpress/ffb846a7f62e.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

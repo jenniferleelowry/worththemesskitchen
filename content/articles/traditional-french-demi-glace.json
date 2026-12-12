@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 646,
+  "slug": "traditional-french-demi-glace",
+  "title": "Traditional French Demi-Glace",
+  "date": "2026-08-29T19:46:32",
+  "modified": "2026-09-27T18:04:41",
+  "originalUrl": "https://worththemesskitchen.com/traditional-french-demi-glace/",
+  "categories": [
+    98
+  ],
+  "tags": [
+    784,
+    783,
+    781,
+    778,
+    782,
+    780,
+    779,
+    785
+  ],
+  "recipeIds": [
+    644
+  ],
+  "images": {
+    "hero": "/images/wordpress/c9685082814b.png",
+    "heroAlt": "Traditional French Demi-Glace recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Traditional French Demi-Glace - Worth the Mess Kitchen",
+    "description": "A classic French demi-glace made from rich brown stock and espagnole sauce, slowly reduced until deeply savory, glossy, and concentrated.",
+    "socialImage": "/images/wordpress/c9685082814b.png"
+  },
+  "discovery": {
+    "id": 646,
+    "title": "Traditional French Demi-Glace",
+    "url": "https://worththemesskitchen.com/traditional-french-demi-glace/",
+    "image": "/images/wordpress/16cd0acd3a13.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

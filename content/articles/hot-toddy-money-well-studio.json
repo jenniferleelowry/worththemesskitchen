@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1029,
+  "slug": "hot-toddy-money-well-studio",
+  "title": "Hot Toddy",
+  "date": "2026-11-25T23:51:22",
+  "modified": "2026-11-25T23:51:25",
+  "originalUrl": "https://worththemesskitchen.com/hot-toddy-money-well-studio/",
+  "categories": [
+    98
+  ],
+  "tags": [
+    1251,
+    1359,
+    1207,
+    1360,
+    1358,
+    1357,
+    1356,
+    1355
+  ],
+  "recipeIds": [
+    1027
+  ],
+  "images": {
+    "hero": "/images/wordpress/a0fca5211c3c.png",
+    "heroAlt": "Hot Toddy recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Hot Toddy - Worth the Mess Kitchen",
+    "description": "Bourbon, fresh lemon and honey meet hot water in a warming, cinnamon-scented cocktail.",
+    "socialImage": "/images/wordpress/a0fca5211c3c.png"
+  },
+  "discovery": {
+    "id": 1029,
+    "title": "Hot Toddy",
+    "url": "https://worththemesskitchen.com/hot-toddy-money-well-studio/",
+    "image": "/images/wordpress/32e68c831d56.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

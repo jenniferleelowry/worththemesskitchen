@@ -1,0 +1,557 @@
+{
+  "name": "Traditional French Demi-Glace",
+  "summary": "<p>A classic French demi-glace made from rich brown stock and espagnole sauce, slowly reduced until deeply savory, glossy, and concentrated.</p>",
+  "type": "food",
+  "servings": "16",
+  "servings_unit": "tablespoon",
+  "prep_time": "30",
+  "cook_time": "360",
+  "total_time": "360",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 767,
+        "name": "Sauce",
+        "slug": "sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 767,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 11,
+        "name": "French",
+        "slug": "french",
+        "term_group": 0,
+        "term_taxonomy_id": 11,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 774,
+        "name": "beef sauce",
+        "slug": "beef-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 774,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 773,
+        "name": "brown stock",
+        "slug": "brown-stock",
+        "term_group": 0,
+        "term_taxonomy_id": 773,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 771,
+        "name": "classic French sauce",
+        "slug": "classic-french-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 771,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 768,
+        "name": "demi-glace",
+        "slug": "demi-glace",
+        "term_group": 0,
+        "term_taxonomy_id": 768,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 772,
+        "name": "espagnole sauce",
+        "slug": "espagnole-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 772,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 770,
+        "name": "French demi-glace",
+        "slug": "french-demi-glace",
+        "term_group": 0,
+        "term_taxonomy_id": 770,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 776,
+        "name": "mother sauces",
+        "slug": "mother-sauces",
+        "term_group": 0,
+        "term_taxonomy_id": 776,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 777,
+        "name": "steak sauce",
+        "slug": "steak-sauce",
+        "term_group": 0,
+        "term_taxonomy_id": 777,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 769,
+        "name": "traditional demi-glace",
+        "slug": "traditional-demi-glace",
+        "term_group": 0,
+        "term_taxonomy_id": 769,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 775,
+        "name": "veal stock",
+        "slug": "veal-stock",
+        "term_group": 0,
+        "term_taxonomy_id": 775,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 750,
+      "amount": "",
+      "name": "Large heavy saucepan or Dutch oven",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 694,
+      "amount": "",
+      "name": "Fine-mesh sieve",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 430,
+      "amount": "",
+      "name": "whisk",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 384,
+      "amount": "",
+      "name": "wooden spoon",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 751,
+      "amount": "",
+      "name": "Ladle",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 752,
+      "amount": "",
+      "name": "Heatproof bowl",
+      "notes": "",
+      "uid": 5
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 tablespoons unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 753
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 754
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup diced onion",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 755
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup diced carrot",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 756
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup diced celery",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 757
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon tomato paste",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 391
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 cups rich brown beef or veal stock",
+          "notes": "preferably unsalted",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 758
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 bay leaf",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 759
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 sprigs fresh thyme",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 760
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 parsley stems",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 761
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 6 black peppercorns",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 762
+        }
+      ],
+      "name": "For the Espagnole Sauce",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 cups additional rich brown beef or veal stock",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 763
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 small bay leaf",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 764
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 sprig fresh thyme",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 765
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 parsley stems",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 766
+        }
+      ],
+      "name": "To Finish the Demi-Glace",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Melt the butter in a heavy saucepan over medium heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the onion, carrot, and celery and cook for 8 to 10 minutes, until softened and lightly browned.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Sprinkle in the flour and stir constantly to form a roux.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Continue cooking for 8 to 12 minutes, stirring frequently, until the roux becomes deep golden-brown and smells nutty.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Stir in the tomato paste and cook for 1 to 2 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Slowly whisk in the 4 cups of brown stock.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Add the bay leaf, thyme, parsley stems, and peppercorns.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Bring to a gentle simmer and cook uncovered for 1 1/2 to 2 hours, skimming fat and foam as needed.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Strain through a fine-mesh sieve into a clean saucepan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Add the remaining 4 cups brown stock to the strained espagnole sauce.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Add the bay leaf, thyme, and parsley stems.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Bring to a gentle simmer over medium-low heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Reduce slowly for 2 1/2 to 3 1/2 hours, or until reduced by approximately half and the sauce lightly coats the back of a spoon.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>Skim excess fat periodically.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>Strain through a fine-mesh sieve.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Taste before seasoning. Because the sauce is heavily reduced, add salt only at the very end, if needed.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>- Veal stock is traditional because veal bones provide excellent gelatin, but rich homemade beef stock works well.<br />- Use unsalted or very low-sodium stock. Reduction concentrates salt dramatically.<br />- Keep the sauce at a gentle simmer rather than a hard boil.<br />- This recipe is intentionally traditional and time-intensive.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/c9685082814b.png",
+  "wordpressId": 644,
+  "schemaVersion": 1
+}

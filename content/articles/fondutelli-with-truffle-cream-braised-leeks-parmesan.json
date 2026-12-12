@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1013,
+  "slug": "fondutelli-with-truffle-cream-braised-leeks-parmesan",
+  "title": "Fondutelli with Truffle Cream, Braised Leeks & Parmesan",
+  "date": "2026-10-25T22:50:04",
+  "modified": "2026-10-25T22:50:06",
+  "originalUrl": "https://worththemesskitchen.com/fondutelli-with-truffle-cream-braised-leeks-parmesan/",
+  "categories": [
+    98,
+    103
+  ],
+  "tags": [
+    1313,
+    1314,
+    1308,
+    1312,
+    1130,
+    1309,
+    1311,
+    1310
+  ],
+  "recipeIds": [
+    1011
+  ],
+  "images": {
+    "hero": "/images/wordpress/5b9344a8cae4.png",
+    "heroAlt": "Fondutelli with Truffle Cream, Braised Leeks & Parmesan recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Fondutelli with Truffle Cream, Braised Leeks & Parmesan - Worth the Mess Kitchen",
+    "description": "Homemade Fontina–Taleggio filled pasta with buttery braised leeks, earthy black truffle cream sauce and Parmesan.",
+    "socialImage": "/images/wordpress/5b9344a8cae4.png"
+  },
+  "discovery": {
+    "id": 1013,
+    "title": "Fondutelli with Truffle Cream, Braised Leeks & Parmesan",
+    "url": "https://worththemesskitchen.com/fondutelli-with-truffle-cream-braised-leeks-parmesan/",
+    "image": "/images/wordpress/5f1fe269024d.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

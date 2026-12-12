@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 580,
+  "slug": "guero-s-inspired-mini-tacos-al-pastor",
+  "title": "Guero’s-Inspired Mini Tacos al Pastor",
+  "date": "2026-08-26T22:44:39",
+  "modified": "2026-08-26T22:44:39",
+  "originalUrl": "https://worththemesskitchen.com/guero-s-inspired-mini-tacos-al-pastor/",
+  "categories": [
+    103,
+    98
+  ],
+  "tags": [
+    613,
+    612,
+    614,
+    615,
+    611,
+    610,
+    616
+  ],
+  "recipeIds": [
+    578
+  ],
+  "images": {
+    "hero": "/images/wordpress/fcf33691b3d0.png",
+    "heroAlt": "Guero's-Inspired Mini Tacos al Pastor recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Guero's-Inspired Mini Tacos al Pastor - Worth the Mess Kitchen",
+    "description": "Austin loves tacos with the kind of devotion other cities reserve for sports teams. Breakfast tacos, late-night tacos, fancy tacos, gas-station tacos.",
+    "socialImage": "/images/wordpress/fcf33691b3d0.png"
+  },
+  "discovery": {
+    "id": 580,
+    "title": "Guero’s-Inspired Mini Tacos al Pastor",
+    "url": "https://worththemesskitchen.com/guero-s-inspired-mini-tacos-al-pastor/",
+    "image": "/images/wordpress/2a33b18597d0.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

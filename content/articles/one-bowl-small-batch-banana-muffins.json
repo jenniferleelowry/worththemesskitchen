@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 396,
+  "slug": "one-bowl-small-batch-banana-muffins",
+  "title": "One-Bowl Small-Batch Banana Muffins",
+  "date": "2026-08-20T23:50:07",
+  "modified": "2026-08-25T22:40:24",
+  "originalUrl": "https://worththemesskitchen.com/one-bowl-small-batch-banana-muffins/",
+  "categories": [
+    102,
+    103,
+    98,
+    99
+  ],
+  "tags": [
+    250,
+    251,
+    249
+  ],
+  "recipeIds": [
+    394
+  ],
+  "images": {
+    "hero": "/images/wordpress/651a489bc7a1.png",
+    "heroAlt": "One-Bowl Small-Batch Banana Muffins recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "One-Bowl Small-Batch Banana Muffins | Worth the Mess Kitchen",
+    "description": "A six-muffin banana recipe for one overripe banana, one bowl, and a small household.",
+    "socialImage": "/images/wordpress/651a489bc7a1.png"
+  },
+  "discovery": {
+    "id": 396,
+    "title": "One-Bowl Small-Batch Banana Muffins",
+    "url": "https://worththemesskitchen.com/one-bowl-small-batch-banana-muffins/",
+    "image": "/images/wordpress/7a1530a86709.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,659 @@
+{
+  "name": "Crispy Mashed Potato & Hash Brown Cubes",
+  "summary": "<p>This is NOT just another hash-brown.  These will ruin you from all other French fries or hash browns.  Golden, crispy potato cubes made from a combination of creamy mashed Yukon Gold potatoes and shredded hash browns, chilled in a pan, cut into cubes, and crisped until deeply browned.</p>",
+  "type": "food",
+  "servings": "6",
+  "servings_unit": "portion",
+  "prep_time": "25",
+  "cook_time": "45",
+  "total_time": "310",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 6,
+        "name": "Side Dish",
+        "slug": "side-dish",
+        "term_group": 0,
+        "term_taxonomy_id": 6,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 859,
+        "name": "brunch potatoes",
+        "slug": "brunch-potatoes",
+        "term_group": 0,
+        "term_taxonomy_id": 859,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 848,
+        "name": "crispy potato cubes",
+        "slug": "crispy-potato-cubes",
+        "term_group": 0,
+        "term_taxonomy_id": 848,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 851,
+        "name": "crispy potatoes",
+        "slug": "crispy-potatoes",
+        "term_group": 0,
+        "term_taxonomy_id": 851,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 850,
+        "name": "hash brown cubes",
+        "slug": "hash-brown-cubes",
+        "term_group": 0,
+        "term_taxonomy_id": 850,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 855,
+        "name": "hash browns",
+        "slug": "hash-browns",
+        "term_group": 0,
+        "term_taxonomy_id": 855,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 858,
+        "name": "holiday potato side",
+        "slug": "holiday-potato-side",
+        "term_group": 0,
+        "term_taxonomy_id": 858,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 853,
+        "name": "make ahead potatoes",
+        "slug": "make-ahead-potatoes",
+        "term_group": 0,
+        "term_taxonomy_id": 853,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 849,
+        "name": "mashed potato cubes",
+        "slug": "mashed-potato-cubes",
+        "term_group": 0,
+        "term_taxonomy_id": 849,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 856,
+        "name": "Parmesan potatoes",
+        "slug": "parmesan-potatoes",
+        "term_group": 0,
+        "term_taxonomy_id": 856,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 857,
+        "name": "potato appetizer",
+        "slug": "potato-appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 857,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 852,
+        "name": "potato side dish",
+        "slug": "potato-side-dish",
+        "term_group": 0,
+        "term_taxonomy_id": 852,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 854,
+        "name": "Yukon Gold potatoes",
+        "slug": "yukon-gold-potatoes",
+        "term_group": 0,
+        "term_taxonomy_id": 854,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 838,
+      "amount": "",
+      "name": "Large pot",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 839,
+      "amount": "",
+      "name": "Potato masher or ricer",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 65,
+      "amount": "",
+      "name": "Mixing bowl",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 840,
+      "amount": "",
+      "name": "8-inch square baking pan",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 361,
+      "amount": "",
+      "name": "parchment paper",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 841,
+      "amount": "",
+      "name": "Clean kitchen towel",
+      "notes": "",
+      "uid": 5
+    },
+    {
+      "id": 256,
+      "amount": "",
+      "name": "chef's knife",
+      "notes": "",
+      "uid": 6
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 7
+    },
+    {
+      "id": 273,
+      "amount": "",
+      "name": "large skillet",
+      "notes": "",
+      "uid": 8
+    },
+    {
+      "id": 842,
+      "amount": "",
+      "name": "Spatula or tongs",
+      "notes": "",
+      "uid": 9
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 pounds Yukon Gold potatoes",
+          "notes": "peeled and cut into chunks",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 843
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 pound frozen shredded hash browns",
+          "notes": "thawed and squeezed very dry",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 844
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 tablespoons unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 753
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/3 to 1/2 cup heavy cream",
+          "notes": "warmed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 845
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup finely grated Parmesan",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 846
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons cornstarch",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 847
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon kosher salt",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 316
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 teaspoon freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 697
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- Neutral oil",
+          "notes": "for crisping",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 45
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- Flaky salt",
+          "notes": "optional, for serving",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 167
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Place the Yukon Gold potatoes in a large pot and cover with well-salted water.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Bring to a boil and cook for 15 to 18 minutes, or until very tender.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Drain thoroughly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Return the potatoes to the warm pot for about 1 minute to allow excess moisture to evaporate.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Mash the potatoes with the butter.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Add the warm cream gradually, starting with 1/3 cup.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Continue mashing until smooth.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Add only enough additional cream to create a rich but fairly stiff mash. The potatoes should not be loose or overly creamy.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Place the thawed hash browns in a clean kitchen towel.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Gather the towel tightly around them and squeeze firmly to remove as much moisture as possible.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Repeat if needed. The drier the hash browns are, the better the cubes will crisp.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Fold the squeezed hash browns into the mashed potatoes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Add the Parmesan, cornstarch, kosher salt, and black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>Mix just until evenly combined.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>The mixture should be thick and cohesive, with visible strands of shredded potato throughout.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 16,
+          "name": "",
+          "text": "<p>Heat the oven to 400°F.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 17,
+          "name": "",
+          "text": "<p>Line an 8-inch square baking pan with parchment paper, leaving enough overhang to lift the potato slab out later.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 18,
+          "name": "",
+          "text": "<p>Transfer the potato mixture to the pan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 19,
+          "name": "",
+          "text": "<p>Press it down very firmly into an even layer, about 1 1/2 inches thick.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 20,
+          "name": "",
+          "text": "<p>Smooth the top lightly, but do not worry about making it perfectly uniform.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 21,
+          "name": "",
+          "text": "<p>Bake for 25 to 30 minutes, until the mixture is set and the edges are just beginning to color.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 22,
+          "name": "",
+          "text": "<p>Allow the pan to cool completely.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 23,
+          "name": "",
+          "text": "<p>Cover and refrigerate for at least 4 hours, preferably overnight.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 24,
+          "name": "",
+          "text": "<p>The potato slab should be completely cold and firm before cutting.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 25,
+          "name": "",
+          "text": "<p>Use the parchment overhang to lift the chilled potato slab out of the pan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 26,
+          "name": "",
+          "text": "<p>Place it on a cutting board.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 27,
+          "name": "",
+          "text": "<p>Cut into approximately 1 1/2-inch cubes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 28,
+          "name": "",
+          "text": "<p>Do not worry if the edges are slightly irregular. Those rough edges become especially crisp in the skillet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 29,
+          "name": "",
+          "text": "<p>Heat a thin layer of neutral oil in a large skillet over medium-high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 30,
+          "name": "",
+          "text": "<p>Add the potato cubes without crowding the pan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 31,
+          "name": "",
+          "text": "<p>Sear for 2 to 3 minutes per side, turning carefully, until several sides are deeply golden and crisp.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 32,
+          "name": "",
+          "text": "<p>Work in batches if necessary.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 33,
+          "name": "",
+          "text": "<p>Serve the cubes hot, with a light sprinkle of flaky salt if desired.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 34,
+          "name": "",
+          "text": "<p>They work especially well alongside steak, roast chicken, pork tenderloin, brunch dishes, or as a holiday potato side.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>- The mashed potatoes need to stay fairly stiff. Too much cream will make the chilled slab harder to cut cleanly.<br />- Squeezing the hash browns very dry is one of the most important steps.<br />- Yukon Gold potatoes give the best balance of creamy texture and structure.<br />- Parmesan adds both flavor and a little extra crispness.<br />- Cornstarch helps the cubes hold together without making them dense.<br />- The pressed potato slab can be made a day ahead and kept refrigerated until you are ready to cut and crisp it.<br />- For the crispiest exterior, use a skillet rather than reheating the cubes only in the oven.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/b5c61a0247dd.png",
+  "wordpressId": 712,
+  "schemaVersion": 1
+}

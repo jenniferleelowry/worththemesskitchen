@@ -1,0 +1,5 @@
+---
+import {base,imageByAlt,byCategory,categories,categoryPath} from '../lib/content';
+const tiles=[['Small Batch','/small-batch-recipes/','small-batch lemon'],['Dinner','/dinner-recipes/','Korean ground'],['Desserts',categoryPath(categories().find(c=>c.slug==='desserts')?.id),'hummingbird'],['Cocktails','/cocktails/','Gin lime'],['Sides',categoryPath(categories().find(c=>c.slug==='sides')?.id),'Crispy roasted']];
+---
+<div class="category-tiles">{tiles.map(([title,url,alt])=>{const im=imageByAlt(alt);return <a href={base(url||'/recipes/')}>{im&&<img src={base(im.src)} alt={im.alt} loading="lazy"/>}<span>{title}</span></a>})}</div>

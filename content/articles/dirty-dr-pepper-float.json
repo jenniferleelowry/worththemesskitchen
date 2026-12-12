@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 334,
+  "slug": "dirty-dr-pepper-float",
+  "title": "Dirty Dr Pepper Float",
+  "date": "2026-08-20T17:42:14",
+  "modified": "2026-11-26T15:10:09",
+  "originalUrl": "https://worththemesskitchen.com/dirty-dr-pepper-float/",
+  "categories": [
+    98
+  ],
+  "tags": [
+    1502,
+    1208,
+    1267,
+    1386
+  ],
+  "recipeIds": [
+    332
+  ],
+  "images": {
+    "hero": "/images/wordpress/db3efbb19427.png",
+    "heroAlt": "Dirty Dr Pepper Float recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Dirty Dr Pepper Float | Worth the Mess Kitchen",
+    "description": "A dirty Dr Pepper float with coconut, lime, vanilla ice cream, and an optional salty finish.",
+    "socialImage": "/images/wordpress/db3efbb19427.png"
+  },
+  "discovery": {
+    "id": 334,
+    "title": "Dirty Dr Pepper Float",
+    "url": "https://worththemesskitchen.com/dirty-dr-pepper-float/",
+    "image": "/images/wordpress/fc73cd10507e.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

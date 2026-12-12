@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 763,
+  "slug": "korean-bbq-meatball-bowls-with-cucumber-rice-gochujang-mayo",
+  "title": "Korean BBQ Meatball Bowls with Cucumber, Rice & Gochujang Mayo",
+  "date": "2026-09-11T23:46:48",
+  "modified": "2026-11-26T15:09:41",
+  "originalUrl": "https://worththemesskitchen.com/korean-bbq-meatball-bowls-with-cucumber-rice-gochujang-mayo/",
+  "categories": [
+    358,
+    103,
+    98
+  ],
+  "tags": [
+    1485,
+    944,
+    1486,
+    1483,
+    1484,
+    467
+  ],
+  "recipeIds": [
+    761
+  ],
+  "images": {
+    "hero": "/images/wordpress/ce6a778721d6.png",
+    "heroAlt": "Korean BBQ Meatball Bowls with Cucumber, Rice & Gochujang Mayo recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Korean BBQ Meatball Bowls with Cucumber, Rice & Gochujang Mayo - Worth the Mess Kitchen",
+    "description": "Make Korean-inspired BBQ meatball bowls with rice, crunchy cucumber, carrots, cabbage, and creamy gochujang mayo for a colorful weeknight dinner.",
+    "socialImage": "/images/wordpress/ce6a778721d6.png"
+  },
+  "discovery": {
+    "id": 763,
+    "title": "Korean BBQ Meatball Bowls with Cucumber, Rice & Gochujang Mayo",
+    "url": "https://worththemesskitchen.com/korean-bbq-meatball-bowls-with-cucumber-rice-gochujang-mayo/",
+    "image": "/images/wordpress/75b53720b8e8.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

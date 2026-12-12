@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 28,
+  "slug": "gingerbread-house-recipe-classic",
+  "title": "Gingerbread House Recipe – Classic",
+  "date": "2026-01-01T18:04:11",
+  "modified": "2026-11-26T15:10:48",
+  "originalUrl": "https://worththemesskitchen.com/gingerbread-house-recipe-classic/",
+  "categories": [
+    22,
+    106,
+    100,
+    98
+  ],
+  "tags": [
+    1512,
+    1511,
+    1520
+  ],
+  "recipeIds": [
+    30
+  ],
+  "images": {
+    "hero": null,
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "Classic Gingerbread House Recipe | Worth the Mess Kitchen",
+    "description": "A classic gingerbread house recipe built to hold its shape, taste good, and make holiday decorating feel worth the mess.",
+    "socialImage": "/images/wordpress/fdddec90965e.jpeg"
+  },
+  "discovery": {
+    "id": 28,
+    "title": "Gingerbread House Recipe – Classic",
+    "url": "https://worththemesskitchen.com/gingerbread-house-recipe-classic/",
+    "image": "",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

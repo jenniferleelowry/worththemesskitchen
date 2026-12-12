@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 948,
+  "slug": "denial-dip",
+  "title": "Denial & Dip",
+  "date": "2026-10-25T20:08:46",
+  "modified": "2026-10-25T21:19:17",
+  "originalUrl": "https://worththemesskitchen.com/denial-dip/",
+  "categories": [
+    98,
+    1213
+  ],
+  "tags": [
+    1082,
+    1228,
+    1229,
+    1226,
+    1148,
+    1231,
+    1227,
+    1230
+  ],
+  "recipeIds": [
+    946
+  ],
+  "images": {
+    "hero": "/images/wordpress/7ed102658ca6.png",
+    "heroAlt": "Denial & Dip recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Denial & Dip - Worth the Mess Kitchen",
+    "description": "Make hot spinach-artichoke dip with a creamy, cheesy center and bubbling edges. An easy party appetizer for election night or any gathering.",
+    "socialImage": "/images/wordpress/7ed102658ca6.png"
+  },
+  "discovery": {
+    "id": 948,
+    "title": "Denial & Dip",
+    "url": "https://worththemesskitchen.com/denial-dip/",
+    "image": "/images/wordpress/83b04beb2848.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "10.0",
+    "time": "",
+    "tags": [
+      "election-night",
+      "comfort-food",
+      "make-ahead",
+      "vegetarian",
+      "restaurant-inspired"
+    ]
+  }
+}

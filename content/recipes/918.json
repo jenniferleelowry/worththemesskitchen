@@ -1,0 +1,609 @@
+{
+  "name": "Too-Close-to-Call Blue Crab Cakes",
+  "summary": "<p>Election night has a way of turning even the calmest person into someone who suddenly has very strong feelings about counties they could not locate on a map yesterday. These crab cakes are considerably easier to call: golden outside, packed with lump crab inside, and served with a bright lemon-chive aioli.</p>\n<p>These crab cakes are considerably easier to call.</p>\n<p>Packed with lump crab, lightly bound, and crisp on the outside, they are designed to taste like crab rather than breadcrumbs. A lemon-chive aioli keeps things bright and celebratory.</p>\n<p><strong>Election Night Rating:</strong> Decisive victory.</p>\n<p>*Unlike the returns, these should not take until 2 a.m.*</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "servings",
+  "prep_time": "45",
+  "cook_time": "15",
+  "total_time": "60",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 3,
+        "name": "Appetizer",
+        "slug": "appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 3,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 6,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 17,
+        "name": "American",
+        "slug": "american",
+        "term_group": 0,
+        "term_taxonomy_id": 17,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 21,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1142,
+        "name": "blue crab cakes",
+        "slug": "blue-crab-cakes",
+        "term_group": 0,
+        "term_taxonomy_id": 1142,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1143,
+        "name": "crab cakes",
+        "slug": "crab-cakes",
+        "term_group": 0,
+        "term_taxonomy_id": 1143,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1144,
+        "name": "election night appetizer",
+        "slug": "election-night-appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 1144,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1146,
+        "name": "lemon chive aioli",
+        "slug": "lemon-chive-aioli",
+        "term_group": 0,
+        "term_taxonomy_id": 1146,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1145,
+        "name": "lump crab",
+        "slug": "lump-crab",
+        "term_group": 0,
+        "term_taxonomy_id": 1145,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1147,
+        "name": "party appetizer",
+        "slug": "party-appetizer",
+        "term_group": 0,
+        "term_taxonomy_id": 1147,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 306,
+      "amount": "",
+      "name": "large mixing bowl",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 274,
+      "amount": "",
+      "name": "small mixing bowl",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 430,
+      "amount": "",
+      "name": "whisk",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 182,
+      "amount": "",
+      "name": "skillet",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 1131,
+      "amount": "",
+      "name": "spatula",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 1132,
+      "amount": "",
+      "name": "parchment-lined plate or sheet pan",
+      "notes": "",
+      "uid": 5
+    },
+    {
+      "id": 1133,
+      "amount": "",
+      "name": "measuring cups and spoons",
+      "notes": "",
+      "uid": 6
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "pound",
+          "name": "jumbo lump or lump crabmeat",
+          "notes": "picked over for shells",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 227,
+          "id": 1134
+        },
+        {
+          "uid": 2,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "finely crushed buttery crackers or panko breadcrumbs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 1135
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "",
+          "name": "large egg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 111
+        },
+        {
+          "uid": 4,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "mayonnaise",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 934
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "Dijon mustard",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 964
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "Worcestershire sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1136
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "Old Bay seasoning",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1137
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "fresh lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1048
+        },
+        {
+          "uid": 9,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "finely grated lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1047
+        },
+        {
+          "uid": 10,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "finely sliced chives",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1138
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "finely chopped flat-leaf parsley",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1139
+        },
+        {
+          "uid": 12,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 226
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        },
+        {
+          "uid": 14,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "neutral oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 45
+        },
+        {
+          "uid": 15,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 117
+        }
+      ],
+      "name": "For the Crab Cakes",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 16,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "mayonnaise",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 934
+        },
+        {
+          "uid": 17,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "fresh lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1048
+        },
+        {
+          "uid": 18,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "finely grated lemon zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 1047
+        },
+        {
+          "uid": 19,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "finely sliced chives",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1138
+        },
+        {
+          "uid": 20,
+          "amount": "1",
+          "unit": "",
+          "name": "small garlic clove",
+          "notes": "finely grated",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 225
+        },
+        {
+          "uid": 21,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        }
+      ],
+      "name": "Lemon-Chive Aioli",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 22,
+          "amount": "",
+          "unit": "",
+          "name": "Lemon wedges",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 419
+        },
+        {
+          "uid": 23,
+          "amount": "",
+          "unit": "",
+          "name": "Chives or parsley",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1140
+        },
+        {
+          "uid": 24,
+          "amount": "",
+          "unit": "",
+          "name": "Microgreens",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1141
+        }
+      ],
+      "name": "For Serving",
+      "uid": 2
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>In a small bowl, stir together all of the lemon-chive aioli ingredients. Refrigerate until ready to serve.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>In a large bowl, whisk together the egg, mayonnaise, Dijon, Worcestershire, Old Bay, lemon juice, lemon zest, chives, parsley, salt, and a few grinds of black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Gently fold in the crabmeat and cracker crumbs. Try to keep the larger pieces of crab intact.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Form the mixture into 8 small cakes. Place on a parchment-lined plate or sheet pan.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Refrigerate for at least 30 minutes. This is the part where we resist the urge to call anything early.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Heat the oil and butter in a large skillet over medium heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Cook the crab cakes in batches for 3 to 4 minutes per side, until deeply golden and heated through.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Transfer to a paper towel-lined plate for a minute, then serve with lemon-chive aioli, lemon wedges, and herbs.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/f2036860fd7b.png",
+  "wordpressId": 918,
+  "schemaVersion": 1
+}

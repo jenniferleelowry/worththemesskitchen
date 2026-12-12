@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 756,
+  "slug": "caramelized-onion-and-gruy-re-meatloaf",
+  "title": "Caramelized Onion and Gruyère Meatloaf",
+  "date": "2026-09-10T13:18:37",
+  "modified": "2026-09-17T12:29:39",
+  "originalUrl": "https://worththemesskitchen.com/caramelized-onion-and-gruy-re-meatloaf/",
+  "categories": [
+    98,
+    103
+  ],
+  "tags": [
+    926,
+    979,
+    978
+  ],
+  "recipeIds": [
+    754
+  ],
+  "images": {
+    "hero": "/images/wordpress/02eaaf8e6a39.png",
+    "heroAlt": "Caramelized Onion and Gruyère Meatloaf recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Caramelized Onion and Gruyère Meatloaf - Worth the Mess Kitchen",
+    "description": "A nostalgic meatloaf made for grown-ups, with sweet caramelized onions, nutty Gruyère, a savory beef filling, and a glossy tangy glaze.",
+    "socialImage": "/images/wordpress/02eaaf8e6a39.png"
+  },
+  "discovery": {
+    "id": 756,
+    "title": "Caramelized Onion and Gruyère Meatloaf",
+    "url": "https://worththemesskitchen.com/caramelized-onion-and-gruy-re-meatloaf/",
+    "image": "/images/wordpress/3ac50d381302.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro';import RecipeGrid from '../../components/RecipeGrid.astro';import {categories,categoryPath,categoryIds,articles,plain} from '../../lib/content';
+export function getStaticPaths(){return categories().map(c=>({params:{path:categoryPath(c.id).replace(/^\/category\//,'').replace(/\/$/,'')},props:{category:c}}));}const {category}=Astro.props;const ids=categoryIds(category.id);const posts=articles().filter(p=>p.categories.some(id=>ids.includes(id))).sort((a,b)=>b.date.localeCompare(a.date));
+---
+<Base title={`${plain(category.name)} | Worth the Mess Kitchen`}><section class="page-intro"><p class="eyebrow">BROWSE THE KITCHEN</p><h1 set:html={category.name}/><p set:html={category.description}/></section><RecipeGrid posts={posts}/>{!posts.length&&<p>More recipes are coming to this collection.</p>}</Base>

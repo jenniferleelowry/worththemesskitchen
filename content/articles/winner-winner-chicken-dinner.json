@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 927,
+  "slug": "winner-winner-chicken-dinner",
+  "title": "Winner Winner Chicken Dinner",
+  "date": "2026-10-25T19:27:17",
+  "modified": "2026-10-25T21:19:36",
+  "originalUrl": "https://worththemesskitchen.com/winner-winner-chicken-dinner/",
+  "categories": [
+    98,
+    103
+  ],
+  "tags": [
+    1150,
+    1170,
+    1168,
+    1167,
+    973,
+    1148,
+    1166,
+    1169
+  ],
+  "recipeIds": [
+    925
+  ],
+  "images": {
+    "hero": "/images/wordpress/2b964884edad.png",
+    "heroAlt": "Winner Winner Chicken Dinner recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Winner Winner Chicken Dinner - Worth the Mess Kitchen",
+    "description": "Make herb-roasted chicken with crisp skin and a champagne-shallot pan sauce. A celebratory dinner with thyme, garlic, and a creamy finishing sauce.",
+    "socialImage": "/images/wordpress/2b964884edad.png"
+  },
+  "discovery": {
+    "id": 927,
+    "title": "Winner Winner Chicken Dinner",
+    "url": "https://worththemesskitchen.com/winner-winner-chicken-dinner/",
+    "image": "/images/wordpress/20ceeea1170d.png",
+    "yum": 5,
+    "effort": 4,
+    "score": "9.0",
+    "time": "",
+    "tags": [
+      "election-night",
+      "comfort-food",
+      "family-dinner",
+      "restaurant-inspired"
+    ]
+  }
+}

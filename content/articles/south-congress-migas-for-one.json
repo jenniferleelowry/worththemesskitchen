@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 482,
+  "slug": "south-congress-migas-for-one",
+  "title": "South Congress Migas for One",
+  "date": "2026-08-22T16:06:11",
+  "modified": "2026-08-25T22:40:51",
+  "originalUrl": "https://worththemesskitchen.com/south-congress-migas-for-one/",
+  "categories": [
+    359,
+    102,
+    103,
+    98
+  ],
+  "tags": [
+    514,
+    516,
+    517,
+    512,
+    515,
+    513
+  ],
+  "recipeIds": [
+    480
+  ],
+  "images": {
+    "hero": "/images/wordpress/438e2334e8b3.png",
+    "heroAlt": "South Congress Migas for One recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "South Congress Migas for One | Worth the Mess Kitchen",
+    "description": "Make South Congress-style migas for one with eggs, tortilla chips, salsa, cheese, and a fast Austin-inspired breakfast method.",
+    "socialImage": "/images/wordpress/438e2334e8b3.png"
+  },
+  "discovery": {
+    "id": 482,
+    "title": "South Congress Migas for One",
+    "url": "https://worththemesskitchen.com/south-congress-migas-for-one/",
+    "image": "/images/wordpress/472759b73a9c.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 941,
+  "slug": "the-landslide",
+  "title": "The Landslide",
+  "date": "2026-10-25T19:51:37",
+  "modified": "2026-10-25T21:19:23",
+  "originalUrl": "https://worththemesskitchen.com/the-landslide/",
+  "categories": [
+    98,
+    563,
+    1213
+  ],
+  "tags": [
+    1150,
+    1207,
+    1208,
+    1148,
+    1211,
+    1210,
+    1209,
+    1212
+  ],
+  "recipeIds": [
+    939
+  ],
+  "images": {
+    "hero": "/images/wordpress/13dd45b9375b.png",
+    "heroAlt": "The Landslide recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "The Landslide - Worth the Mess Kitchen",
+    "description": "Shake up The Landslide with gin, elderflower liqueur, fresh lemon, and dry sparkling wine. A bright cocktail for celebrations and election night.",
+    "socialImage": "/images/wordpress/13dd45b9375b.png"
+  },
+  "discovery": {
+    "id": 941,
+    "title": "The Landslide",
+    "url": "https://worththemesskitchen.com/the-landslide/",
+    "image": "/images/wordpress/1f7bd48b87ba.png",
+    "yum": 5,
+    "effort": 1,
+    "score": "10.0",
+    "time": "",
+    "tags": [
+      "election-night",
+      "cocktails",
+      "under-30-minutes"
+    ]
+  }
+}

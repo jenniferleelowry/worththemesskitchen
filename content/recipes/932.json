@@ -1,0 +1,568 @@
+{
+  "name": "The Polling-Bump Orange Soufflé",
+  "summary": "<p>A soufflé is exactly the right amount of drama for election night. This version is light, citrusy, and scented with fresh orange zest and Grand Marnier, with a golden rise that makes dessert feel like an event.</p>\n<p>A warm orange soufflé scented with fresh zest and Grand Marnier. It is light, dramatic, and exactly the sort of dessert that makes a celebration feel like an occasion.</p>\n<p>*Best served immediately, before anything has a chance to collapse.*</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "soufflés",
+  "prep_time": "25",
+  "cook_time": "14",
+  "total_time": "39",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 11,
+        "name": "French",
+        "slug": "french",
+        "term_group": 0,
+        "term_taxonomy_id": 11,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 1183,
+        "name": "citrus soufflé",
+        "slug": "citrus-souffle",
+        "term_group": 0,
+        "term_taxonomy_id": 1183,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1184,
+        "name": "election night dessert",
+        "slug": "election-night-dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 1184,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1185,
+        "name": "French dessert",
+        "slug": "french-dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 1185,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1182,
+        "name": "Grand Marnier soufflé",
+        "slug": "grand-marnier-souffle",
+        "term_group": 0,
+        "term_taxonomy_id": 1182,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1186,
+        "name": "individual soufflés",
+        "slug": "individual-souffles",
+        "term_group": 0,
+        "term_taxonomy_id": 1186,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1181,
+        "name": "orange soufflé",
+        "slug": "orange-souffle",
+        "term_group": 0,
+        "term_taxonomy_id": 1181,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 1171,
+      "amount": "",
+      "name": "four 6-ounce ramekins",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 691,
+      "amount": "",
+      "name": "Baking sheet",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 66,
+      "amount": "",
+      "name": "Small saucepan",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 430,
+      "amount": "",
+      "name": "whisk",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 174,
+      "amount": "",
+      "name": "mixing bowls",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 1172,
+      "amount": "",
+      "name": "electric mixer",
+      "notes": "",
+      "uid": 5
+    },
+    {
+      "id": 1173,
+      "amount": "",
+      "name": "rubber spatula",
+      "notes": "",
+      "uid": 6
+    },
+    {
+      "id": 1174,
+      "amount": "",
+      "name": "microplane or zester",
+      "notes": "",
+      "uid": 7
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "softened unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1175
+        },
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 43
+        }
+      ],
+      "name": "For the Ramekins",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 3,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 117
+        },
+        {
+          "uid": 4,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 51
+        },
+        {
+          "uid": 5,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "whole milk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 948
+        },
+        {
+          "uid": 6,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 43
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "finely grated orange zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1176
+        },
+        {
+          "uid": 8,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "fresh orange juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 1177
+        },
+        {
+          "uid": 9,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "Grand Marnier or other orange liqueur",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 52,
+          "id": 1178
+        },
+        {
+          "uid": 10,
+          "amount": "3",
+          "unit": "",
+          "name": "large egg yolks",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1179
+        },
+        {
+          "uid": 11,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 12,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 226
+        }
+      ],
+      "name": "Orange Base",
+      "uid": 1
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 13,
+          "amount": "4",
+          "unit": "",
+          "name": "large egg whites",
+          "notes": "room temperature",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 42
+        },
+        {
+          "uid": 14,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "cream of tartar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 83
+        },
+        {
+          "uid": 15,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 43
+        }
+      ],
+      "name": "Egg Whites",
+      "uid": 2
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "Powdered sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 118
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "Fresh orange zest",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1180
+        }
+      ],
+      "name": "To Finish",
+      "uid": 3
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oven to 400°F. Place a baking sheet in the oven to preheat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Butter four 6-ounce ramekins using upward strokes along the sides. Coat the insides with granulated sugar, tapping out the excess.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Melt 2 tablespoons butter in a saucepan over medium-low heat. Add the flour and whisk for about 1 minute.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Slowly whisk in the milk. Cook until thickened and smooth, about 2 to 3 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Remove from the heat. Whisk in 1/4 cup sugar, orange zest, orange juice, Grand Marnier, vanilla, and salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Let cool for 2 minutes, then whisk in the egg yolks one at a time.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>In a clean bowl, beat the egg whites and cream of tartar until foamy.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Gradually add 2 tablespoons sugar and beat until glossy medium-stiff peaks form.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Stir about one-quarter of the egg whites into the orange base to lighten it.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Gently fold in the remaining whites in two additions, taking care not to deflate them.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Divide the mixture among the prepared ramekins, filling nearly to the top.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Run a clean thumb around the inside rim of each ramekin to create a shallow channel; this helps the soufflés rise evenly.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Place the ramekins on the hot baking sheet.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>Bake for 12 to 14 minutes, until puffed and golden. Do not open the oven during the first 10 minutes.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 15,
+          "name": "",
+          "text": "<p>Dust immediately with powdered sugar and serve at once.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/578d7eecd2a4.png",
+  "wordpressId": 932,
+  "schemaVersion": 1
+}

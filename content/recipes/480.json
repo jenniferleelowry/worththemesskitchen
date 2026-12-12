@@ -1,0 +1,519 @@
+{
+  "name": "South Congress Migas for One",
+  "summary": "<p>South Congress Migas for One are fast, cheesy, a little crispy, and built for the kind of meal that feels more fun than the effort it takes.</p>\n<p>Corn tortilla pieces get crisped in the skillet, then folded into soft scrambled eggs with onion, cumin, cheese, green onion, and cilantro. Serve them with warm corn tortillas and refried black beans for a simple Austin-inspired plate that works just as well for breakfast as it does for an easy solo dinner.</p>",
+  "type": "food",
+  "servings": "1",
+  "servings_unit": "serving",
+  "prep_time": "5",
+  "cook_time": "10",
+  "total_time": "15",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 2,
+        "name": "Breakfast",
+        "slug": "breakfast",
+        "term_group": 0,
+        "term_taxonomy_id": 2,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 6,
+        "filter": "raw"
+      },
+      {
+        "term_id": 505,
+        "name": "Brunch",
+        "slug": "brunch",
+        "term_group": 0,
+        "term_taxonomy_id": 505,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 482,
+        "name": "Tex-Mex",
+        "slug": "tex-mex",
+        "term_group": 0,
+        "term_taxonomy_id": 482,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 2,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 508,
+        "name": "Austin migas",
+        "slug": "austin-migas",
+        "term_group": 0,
+        "term_taxonomy_id": 508,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 510,
+        "name": "corn tortilla migas",
+        "slug": "corn-tortilla-migas",
+        "term_group": 0,
+        "term_taxonomy_id": 510,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 511,
+        "name": "easy Tex-Mex breakfast",
+        "slug": "easy-tex-mex-breakfast",
+        "term_group": 0,
+        "term_taxonomy_id": 511,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 506,
+        "name": "migas for one",
+        "slug": "migas-for-one",
+        "term_group": 0,
+        "term_taxonomy_id": 506,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 509,
+        "name": "single serving migas",
+        "slug": "single-serving-migas",
+        "term_group": 0,
+        "term_taxonomy_id": 509,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 507,
+        "name": "South Congress migas",
+        "slug": "south-congress-migas",
+        "term_group": 0,
+        "term_taxonomy_id": 507,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 489,
+      "amount": "",
+      "name": "small skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 274,
+      "amount": "",
+      "name": "small mixing bowl",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 430,
+      "amount": "",
+      "name": "whisk",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 277,
+      "amount": "",
+      "name": "knife",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 4
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 small corn tortillas",
+          "notes": "cut into rough strips or squares",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 490
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon olive oil or neutral oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 491
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 large eggs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 447
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon milk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 492
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- Pinch of kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 493
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- Pinch of black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 494
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon finely chopped onion",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 495
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon chopped jalapeño",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 496
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon ground cumin",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 497
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup shredded Monterey Jack or cheddar cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 498
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 green onion",
+          "notes": "sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 499
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon chopped cilantro",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 500
+        }
+      ],
+      "name": "Migas",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- Warmed corn tortillas",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 501
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- Refried black beans",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 502
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- Salsa",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 481
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "- Avocado",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 503
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "- Hot sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 504
+        }
+      ],
+      "name": "For Serving",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat the oil in a small skillet over medium-high heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the tortilla pieces and cook for 3 to 4 minutes, tossing occasionally, until crisp around the edges but still a little chewy in the middle. Transfer to a plate.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Whisk together the eggs, milk, salt, and black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Add the onion and jalapeño to the skillet and cook for about 1 minute.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Add the cumin and sauté for 20 to 30 seconds, until fragrant.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Reduce the heat to medium-low and pour in the eggs.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Gently scramble until they are almost set.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Fold in the tortilla pieces and most of the cheese.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Sprinkle the remaining cheese over the top and cook just until melted.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Finish with green onion and cilantro.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Serve hot with warmed corn tortillas and refried black beans, plus salsa, avocado, or hot sauce if desired.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Series/category: Dinner for One, Not One Week.</p>\n<p>Austin angle: South Congress naming and Tex-Mex serving style.</p>\n<p>Primary promise: a 15-minute single-serving migas plate with crispy tortilla pieces, soft eggs, and classic Tex-Mex sides.</p>\n<p>Shortcut note: use pre-shredded cheese, store-bought salsa, and canned refried black beans.</p>\n<p>Serving note: warm the extra corn tortillas while the eggs finish cooking and heat the refried black beans in the microwave or a small saucepan.</p>\n<p>Suggested featured image filename: south-congress-migas-for-one-approved-featured.png</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/438e2334e8b3.png",
+  "wordpressId": 480,
+  "schemaVersion": 1
+}

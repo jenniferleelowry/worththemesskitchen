@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 368,
+  "slug": "high-fiber-morning-glory-muffins-2-0",
+  "title": "High-Fiber Morning Glory Muffins 2.0",
+  "date": "2026-08-20T23:34:18",
+  "modified": "2026-08-25T22:40:12",
+  "originalUrl": "https://worththemesskitchen.com/high-fiber-morning-glory-muffins-2-0/",
+  "categories": [
+    102,
+    98
+  ],
+  "tags": [
+    208,
+    206,
+    207
+  ],
+  "recipeIds": [
+    366
+  ],
+  "images": {
+    "hero": "/images/wordpress/c9cd28205818.png",
+    "heroAlt": "High-Fiber Morning Glory Muffins 2.0 recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "High-Fiber Morning Glory Muffins 2.0 | Worth the Mess Kitchen",
+    "description": "A higher-fiber Morning Glory muffin with oats, flax, carrot, apple, walnuts, and Greek yogurt for a practical breakfast bake.",
+    "socialImage": "/images/wordpress/c9cd28205818.png"
+  },
+  "discovery": {
+    "id": 368,
+    "title": "High-Fiber Morning Glory Muffins 2.0",
+    "url": "https://worththemesskitchen.com/high-fiber-morning-glory-muffins-2-0/",
+    "image": "/images/wordpress/f06cc4479b8a.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

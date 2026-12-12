@@ -3,7 +3,7 @@
 ## Foundation completed
 
 - [x] Separate code, articles, recipe data and images.
-- [x] Seed three public recipes from live WordPress, retaining original slugs/IDs.
+- [x] Import all 70 public articles and associated recipe data, retaining original slugs/IDs.
 - [x] Inventory remaining public post/page URLs and taxonomy.
 - [x] Add validation, static build and manual Pages workflow.
 - [x] Exclude secrets, private database backups and runtime state.
@@ -11,8 +11,8 @@
 ## P0 before production
 
 - [ ] Review representative pages against WordPress, including print and mobile presentation.
-- [ ] Complete all articles, recipes, collection pages, taxonomy archives and image mapping.
-- [ ] Export discovery metadata without inventing missing scores.
+- [x] Import articles/recipe data, build collection and taxonomy pages, and localize image assets. Editorial reconciliation remains open.
+- [x] Preserve the live public carousel dataset; displayed plugin defaults are identified as such.
 - [ ] Preserve title/meta/canonical/social metadata; generate validated recipe JSON-LD and sitemap.
 - [ ] Resolve remaining WordPress shortcodes, block-specific layouts and internal links.
 - [ ] Adapt reliable local editing/publishing flow.
@@ -22,7 +22,8 @@
 
 ## P1 after core launch
 
-- Discovery carousel, search/filters, ads, signup backend, related recipes, existing comments/ratings display and dashboard automation.
+- Completed in reader-experience pass: discovery carousel, search/filters and related recipes.
+- Remaining: ads, signup backend, existing comments/ratings display and dashboard automation.
 - Backups and rollback (per user priority).
 
 ## P2 optional

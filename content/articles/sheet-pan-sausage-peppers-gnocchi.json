@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 440,
+  "slug": "sheet-pan-sausage-peppers-gnocchi",
+  "title": "Sheet-Pan Sausage, Peppers & Gnocchi",
+  "date": "2026-08-21T23:15:39",
+  "modified": "2026-08-25T22:40:37",
+  "originalUrl": "https://worththemesskitchen.com/sheet-pan-sausage-peppers-gnocchi/",
+  "categories": [
+    358,
+    103,
+    98
+  ],
+  "tags": [
+    303,
+    382,
+    380,
+    381,
+    379,
+    331
+  ],
+  "recipeIds": [
+    438
+  ],
+  "images": {
+    "hero": null,
+    "heroAlt": ""
+  },
+  "seo": {
+    "title": "Sheet-Pan Sausage, Peppers & Gnocchi | Worth the Mess Kitchen",
+    "description": "Make sheet pan sausage, peppers, and gnocchi with crisp edges, sweet peppers, and a low-effort weeknight dinner method.",
+    "socialImage": ""
+  },
+  "discovery": {
+    "id": 440,
+    "title": "Sheet-Pan Sausage, Peppers & Gnocchi",
+    "url": "https://worththemesskitchen.com/sheet-pan-sausage-peppers-gnocchi/",
+    "image": "",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 789,
+  "slug": "butternut-squash-mac-and-cheese-with-sage-breadcrumbs",
+  "title": "Butternut Squash Mac and Cheese with Sage Breadcrumbs",
+  "date": "2026-09-12T00:39:47",
+  "modified": "2026-09-13T19:32:44",
+  "originalUrl": "https://worththemesskitchen.com/butternut-squash-mac-and-cheese-with-sage-breadcrumbs/",
+  "categories": [
+    98,
+    103
+  ],
+  "tags": [
+    972,
+    976,
+    971,
+    975,
+    973,
+    977,
+    974,
+    467
+  ],
+  "recipeIds": [
+    787
+  ],
+  "images": {
+    "hero": "/images/wordpress/58e594b73bcf.png",
+    "heroAlt": "Butternut Squash Mac and Cheese with Sage Breadcrumbs recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Butternut Squash Mac and Cheese with Sage Breadcrumbs - Worth the Mess Kitchen",
+    "description": "Make creamy butternut squash mac and cheese with sage breadcrumbs. A comforting pasta casserole with a crisp topping for a cozy family dinner.",
+    "socialImage": "/images/wordpress/58e594b73bcf.png"
+  },
+  "discovery": {
+    "id": 789,
+    "title": "Butternut Squash Mac and Cheese with Sage Breadcrumbs",
+    "url": "https://worththemesskitchen.com/butternut-squash-mac-and-cheese-with-sage-breadcrumbs/",
+    "image": "/images/wordpress/1bc302bf58f3.png",
+    "yum": 4,
+    "effort": 4,
+    "score": "9.0",
+    "time": "",
+    "tags": [
+      "under-30-minutes",
+      "615-dinner",
+      "comfort-food",
+      "fall-favorites"
+    ]
+  }
+}

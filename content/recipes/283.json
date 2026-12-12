@@ -1,0 +1,430 @@
+{
+  "name": "Small-Batch Hummingbird Cake",
+  "summary": "<p>A small-batch hummingbird cake for one or two people who want the banana-pineapple-pecan comfort of the Southern classic without committing to a party-sized layer cake. This version keeps the cream cheese frosting, toasted pecans, and soft spice, but scales the whole thing into a manageable everyday bake.</p>",
+  "type": "food",
+  "servings": "4",
+  "servings_unit": "small slices",
+  "prep_time": "20",
+  "cook_time": "28",
+  "total_time": "48",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 8,
+        "name": "Dessert",
+        "slug": "dessert",
+        "term_group": 0,
+        "term_taxonomy_id": 8,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 11,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 119,
+        "name": "Southern",
+        "slug": "southern",
+        "term_group": 0,
+        "term_taxonomy_id": 119,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 121,
+        "name": "banana pineapple cake",
+        "slug": "banana-pineapple-cake",
+        "term_group": 0,
+        "term_taxonomy_id": 121,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 122,
+        "name": "hummingbird snack cake",
+        "slug": "hummingbird-snack-cake",
+        "term_group": 0,
+        "term_taxonomy_id": 122,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 120,
+        "name": "small batch hummingbird cake",
+        "slug": "small-batch-hummingbird-cake",
+        "term_group": 0,
+        "term_taxonomy_id": 120,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 107,
+      "amount": "",
+      "name": "6-inch round cake pan",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 65,
+      "amount": "",
+      "name": "Mixing bowl",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 108,
+      "amount": "",
+      "name": "hand mixer",
+      "notes": "",
+      "uid": 2
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "",
+          "name": "very ripe banana",
+          "notes": "mashed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 109
+        },
+        {
+          "uid": 2,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "crushed pineapple with 1 tablespoon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 158
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "",
+          "name": "large egg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 111
+        },
+        {
+          "uid": 4,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "neutral oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 45
+        },
+        {
+          "uid": 5,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "packed light brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 112
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 7,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 51
+        },
+        {
+          "uid": 8,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "baking soda",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 87
+        },
+        {
+          "uid": 9,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 80
+        },
+        {
+          "uid": 10,
+          "amount": "1/8",
+          "unit": "teaspoon",
+          "name": "fine salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 113
+        },
+        {
+          "uid": 11,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "toasted chopped pecans",
+          "notes": "plus more for topping",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 114
+        }
+      ],
+      "name": "Cake",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 12,
+          "amount": "2",
+          "unit": "ounces",
+          "name": "cream cheese",
+          "notes": "softened",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 116
+        },
+        {
+          "uid": 13,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "unsalted butter",
+          "notes": "softened",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 44,
+          "id": 117
+        },
+        {
+          "uid": 14,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "powdered sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 19,
+          "id": 118
+        },
+        {
+          "uid": 15,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 46,
+          "id": 47
+        },
+        {
+          "uid": 16,
+          "amount": "Pinch",
+          "unit": "",
+          "name": "salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 54
+        }
+      ],
+      "name": "Cream Cheese Frosting",
+      "uid": 1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Heat oven to 350 F. Grease a 6-inch round cake pan or an 8x4-inch loaf pan and line the bottom with parchment.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>In a bowl, whisk banana, pineapple, egg, oil, brown sugar, and vanilla until combined.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Add flour, baking soda, cinnamon, and salt. Stir just until no dry patches remain.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Fold in toasted pecans.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Scrape batter into the prepared pan and smooth the top.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Bake 24 to 30 minutes, until the center springs back and a toothpick comes out with moist crumbs.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Cool completely before frosting.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Beat cream cheese and butter until smooth. Beat in powdered sugar, vanilla, and salt.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Frost the cooled cake and finish with toasted pecans.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": 0
+    }
+  ],
+  "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/6783d07ded19.png",
+  "wordpressId": 283,
+  "schemaVersion": 1
+}

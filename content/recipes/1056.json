@@ -1,0 +1,248 @@
+{
+  "name": "Alex’s Orange-Splash Margarita",
+  "summary": "<p>A margarita on the rocks with tequila, fresh lime, triple sec and a splash of orange juice—no salt rim.</p>",
+  "type": "food",
+  "servings": "1",
+  "servings_unit": "cocktail",
+  "prep_time": "5",
+  "cook_time": "0",
+  "total_time": "5",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 576,
+        "name": "Cocktail",
+        "slug": "cocktail",
+        "term_group": 0,
+        "term_taxonomy_id": 576,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 7,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [],
+    "keyword": [
+      {
+        "term_id": 1395,
+        "name": "Alex Orange Splash Margarita",
+        "slug": "alex-orange-splash-margarita",
+        "term_group": 0,
+        "term_taxonomy_id": 1395,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1396,
+        "name": "margarita without salt",
+        "slug": "margarita-without-salt",
+        "term_group": 0,
+        "term_taxonomy_id": 1396,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1354,
+        "name": "Money Well Studio",
+        "slug": "money-well-studio",
+        "term_group": 0,
+        "term_taxonomy_id": 1354,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 4,
+        "filter": "raw"
+      },
+      {
+        "term_id": 1394,
+        "name": "orange juice margarita",
+        "slug": "orange-juice-margarita",
+        "term_group": 0,
+        "term_taxonomy_id": 1394,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "uid": 0,
+      "id": 564,
+      "amount": "",
+      "name": "cocktail shaker",
+      "notes": ""
+    },
+    {
+      "uid": 1,
+      "id": 565,
+      "amount": "",
+      "name": "jigger",
+      "notes": ""
+    },
+    {
+      "uid": 2,
+      "id": 1194,
+      "amount": "",
+      "name": "strainer",
+      "notes": ""
+    },
+    {
+      "uid": 3,
+      "id": 1241,
+      "amount": "",
+      "name": "rocks glass",
+      "notes": ""
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "2",
+          "unit": "ounces",
+          "name": "tequila",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 115,
+          "id": 1379
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "ounce",
+          "name": "freshly squeezed lime juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "unit_id": 1196,
+          "id": 1390
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "¾ ounce triple sec",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1391
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "½–1 ounce orange juice",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1392
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "Ice",
+          "notes": "for shaking and serving",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 573
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "Optional: 1 lime wedge or orange slice",
+          "notes": "for garnish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 1393
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Fill a cocktail shaker with ice. Add the tequila, lime juice, triple sec and ½ ounce orange juice.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Shake until well chilled.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Strain over fresh ice in a rocks glass without a salt rim.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Taste and add a little more orange juice if desired, up to 1 ounce total. Garnish with lime or orange if using.</p>",
+          "image": 0,
+          "ingredients": [],
+          "equipment": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "<ul>\n<li>Start with ½ ounce orange juice; use up to 1 ounce for a softer, sweeter drink.</li>\n<li>Skip the salt rim to match Alex’s preference.</li>\n<li>Preparation time is an editorial estimate, not a timing published by the source.</li>\n</ul>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/5c51c573b529.png",
+  "wordpressId": 1056,
+  "schemaVersion": 1
+}

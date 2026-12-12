@@ -1,0 +1,341 @@
+{
+  "name": "Mediterranean Girl Dinner: Whipped Feta + Jammy Egg Plate",
+  "summary": "<p>Some nights, dinner does not need a skillet full of ingredients or a sink full of dishes. This is my version of Mediterranean Girl Dinner: a plate of all the things I actually want to eat, anchored by a jammy egg and creamy whipped feta so it still feels like dinner.</p>\n<p>The feta takes about a minute to mash together, the egg cooks while you slice the vegetables, and the rest is simply arranging things on a plate. It is salty, creamy, fresh, crunchy and exactly the kind of dinner that feels a little special without requiring much effort.</p>",
+  "type": "food",
+  "servings": "0",
+  "servings_unit": "",
+  "prep_time": "0",
+  "cook_time": "0",
+  "total_time": "0",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 153,
+        "name": "Dinner",
+        "slug": "dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 153,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 20,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 237,
+        "name": "Mediterranean-inspired",
+        "slug": "mediterranean-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 237,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 3,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 297,
+        "name": "6:15 dinner",
+        "slug": "615-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 297,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 9,
+        "filter": "raw"
+      },
+      {
+        "term_id": 675,
+        "name": "girl dinner",
+        "slug": "girl-dinner",
+        "term_group": 0,
+        "term_taxonomy_id": 675,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 ounces feta cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 663
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons plain Greek yogurt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 664
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon extra-virgin olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 650
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 teaspoon fresh lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 665
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- Freshly ground black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 661
+        }
+      ],
+      "name": "Whipped Feta",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 large egg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 666
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup sliced cucumber",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 667
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/2 cup cherry tomatoes",
+          "notes": "halved",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 668
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 cup olives",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 669
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 small pita",
+          "notes": "warmed and cut into wedges",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 657
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon chopped pistachios",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 670
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- Pinch of dried oregano",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 671
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- Extra-virgin olive oil",
+          "notes": "for finishing",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 672
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- Lemon wedge",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 673
+        }
+      ],
+      "name": "For the Plate",
+      "uid": 15
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Bring a small saucepan of water to a boil. Carefully lower in the egg and cook for 7 minutes for a jammy center.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>While the egg cooks, mash the feta, Greek yogurt, olive oil and lemon juice together with a fork until creamy but still slightly textured. Season with black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Transfer the cooked egg to cold water for about 1 minute, then peel and cut in half.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Spread the whipped feta onto one side of a dinner plate.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Arrange the cucumber, tomatoes, olives and warm pita around the feta.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Add the jammy egg and sprinkle the plate with pistachios and oregano.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Finish with a light drizzle of olive oil and a squeeze of lemon, if desired.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "",
+  "nutrition": [],
+  "image_url": "/images/wordpress/674c60d7be08.png",
+  "wordpressId": 607,
+  "schemaVersion": 1
+}

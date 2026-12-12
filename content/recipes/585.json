@@ -1,0 +1,564 @@
+{
+  "name": "Julio's-Inspired Rice, Bean & Avocado Breakfast Tacos",
+  "summary": "<p>There are breakfast tacos, and then there are Austin breakfast tacos. In Austin, almost anything can make sense tucked into a warm flour tortilla before noon, especially when the combination is simple, filling, and just a little unexpected.</p>\n<p>This one is inspired by Julio&#x27;s in Hyde Park, one of those wonderfully unfussy neighborhood places that feels like part of Austin itself. Julio&#x27;s has been serving fresh Mexican food on Duval Street since 1983, and its breakfast taco menu includes exactly the kind of choose-your-own combination that makes Austin breakfast tacos so much fun: refried beans, cheese, rice, avocado, eggs, chorizo, potatoes, and more.</p>\n<p>Our version skips the egg entirely and leans into a combination that deserves more attention: creamy lard-refried beans, lightly seasoned breakfast rice, cheese melted just enough under the broiler, and cool sliced avocado. The result is hearty without being heavy and simple enough that every layer matters.</p>\n<p>This is not meant to copy Julio&#x27;s recipe. It is a love letter to the kind of breakfast taco that makes Julio&#x27;s, Hyde Park, and Austin such a great place to eat in the morning.</p>",
+  "type": "food",
+  "servings": "2",
+  "servings_unit": "servings",
+  "prep_time": "30",
+  "cook_time": "20",
+  "total_time": "30",
+  "custom_time": "0",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "term_id": 2,
+        "name": "Breakfast",
+        "slug": "breakfast",
+        "term_group": 0,
+        "term_taxonomy_id": 2,
+        "taxonomy": "wprm_course",
+        "description": "",
+        "parent": 0,
+        "count": 6,
+        "filter": "raw"
+      }
+    ],
+    "cuisine": [
+      {
+        "term_id": 635,
+        "name": "Tex-Mex Inspired",
+        "slug": "tex-mex-inspired",
+        "term_group": 0,
+        "term_taxonomy_id": 635,
+        "taxonomy": "wprm_cuisine",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ],
+    "keyword": [
+      {
+        "term_id": 636,
+        "name": "Austin breakfast tacos",
+        "slug": "austin-breakfast-tacos",
+        "term_group": 0,
+        "term_taxonomy_id": 636,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 639,
+        "name": "avocado breakfast taco",
+        "slug": "avocado-breakfast-taco",
+        "term_group": 0,
+        "term_taxonomy_id": 639,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 640,
+        "name": "Hyde Park Austin tacos",
+        "slug": "hyde-park-austin-tacos",
+        "term_group": 0,
+        "term_taxonomy_id": 640,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 637,
+        "name": "Julio's inspired breakfast taco",
+        "slug": "julios-inspired-breakfast-taco",
+        "term_group": 0,
+        "term_taxonomy_id": 637,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 638,
+        "name": "rice and bean breakfast taco",
+        "slug": "rice-and-bean-breakfast-taco",
+        "term_group": 0,
+        "term_taxonomy_id": 638,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      },
+      {
+        "term_id": 641,
+        "name": "vegetarian breakfast tacos",
+        "slug": "vegetarian-breakfast-tacos",
+        "term_group": 0,
+        "term_taxonomy_id": 641,
+        "taxonomy": "wprm_keyword",
+        "description": "",
+        "parent": 0,
+        "count": 1,
+        "filter": "raw"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": 489,
+      "amount": "",
+      "name": "small skillet",
+      "notes": "",
+      "uid": 0
+    },
+    {
+      "id": 617,
+      "amount": "",
+      "name": "medium skillet",
+      "notes": "",
+      "uid": 1
+    },
+    {
+      "id": 618,
+      "amount": "",
+      "name": "potato masher or sturdy spoon",
+      "notes": "",
+      "uid": 2
+    },
+    {
+      "id": 619,
+      "amount": "",
+      "name": "sheet pan",
+      "notes": "",
+      "uid": 3
+    },
+    {
+      "id": 620,
+      "amount": "",
+      "name": "broiler",
+      "notes": "",
+      "uid": 4
+    },
+    {
+      "id": 277,
+      "amount": "",
+      "name": "knife",
+      "notes": "",
+      "uid": 5
+    },
+    {
+      "id": 278,
+      "amount": "",
+      "name": "cutting board",
+      "notes": "",
+      "uid": 6
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 cup canned pinto beans",
+          "notes": "drained, with 1/4 cup bean liquid reserved",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 621
+        },
+        {
+          "uid": 2,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon lard",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 622
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 623
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "- Small pinch ground cumin",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 624
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 to 3 tablespoons reserved bean liquid or water",
+          "notes": "as needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 625
+        }
+      ],
+      "name": "Creamy Refried Beans",
+      "uid": 0
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 cup cooked white rice",
+          "notes": "preferably chilled or day-old",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 626
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 417
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons finely diced yellow or white onion",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 627
+        },
+        {
+          "uid": 9,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 small garlic clove",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 628
+        },
+        {
+          "uid": 10,
+          "amount": "",
+          "unit": "",
+          "name": "- 2 tablespoons tomato sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 629
+        },
+        {
+          "uid": 11,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon ground cumin",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 497
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "- 1/4 teaspoon kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 623
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "- Pinch black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 630
+        },
+        {
+          "uid": 14,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 tablespoon water",
+          "notes": "if needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 342
+        }
+      ],
+      "name": "Breakfast Taco Rice",
+      "uid": 20
+    },
+    {
+      "ingredients": [
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "- 4 medium flour tortillas",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 631
+        },
+        {
+          "uid": 16,
+          "amount": "",
+          "unit": "",
+          "name": "- 3/4 cup shredded Monterey Jack",
+          "notes": "cheddar-Jack, or mild cheddar cheese",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 632
+        },
+        {
+          "uid": 17,
+          "amount": "",
+          "unit": "",
+          "name": "- 1 ripe avocado",
+          "notes": "sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 633
+        },
+        {
+          "uid": 18,
+          "amount": "",
+          "unit": "",
+          "name": "- Lime wedges",
+          "notes": "for serving",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 166
+        },
+        {
+          "uid": 19,
+          "amount": "",
+          "unit": "",
+          "name": "- Chopped fresh cilantro",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          },
+          "id": 634
+        }
+      ],
+      "name": "For the Tacos",
+      "uid": 21
+    }
+  ],
+  "instructions": [
+    {
+      "instructions": [
+        {
+          "uid": 1,
+          "name": "",
+          "text": "<p>Make the beans. Melt the lard in a small skillet over medium heat.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 2,
+          "name": "",
+          "text": "<p>Add the drained pinto beans, salt, and cumin if using. Mash the beans thoroughly with a potato masher or the back of a sturdy spoon.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 3,
+          "name": "",
+          "text": "<p>Add the reserved bean liquid 1 tablespoon at a time while continuing to mash and stir. Cook for 4 to 5 minutes, until the beans are very smooth, creamy, and easy to spread. They should be thicker than a dip but softer than traditional refried beans. Remove from the heat and keep warm.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 4,
+          "name": "",
+          "text": "<p>Make the breakfast rice. Melt the butter in a medium skillet over medium heat. Add the onion and cook for about 2 minutes, until softened.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 5,
+          "name": "",
+          "text": "<p>Add the garlic and cook for about 30 seconds.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 6,
+          "name": "",
+          "text": "<p>Stir in the tomato sauce, cumin, salt, and black pepper.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 7,
+          "name": "",
+          "text": "<p>Add the cooked rice and toss until evenly coated and heated through. If the rice feels dry, add 1 tablespoon water. The finished rice should be buttery and lightly seasoned, with just a hint of tomato and cumin rather than a strong Mexican-rice flavor.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 8,
+          "name": "",
+          "text": "<p>Heat the broiler. Arrange the flour tortillas on a sheet pan and warm them briefly until soft and pliable.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 9,
+          "name": "",
+          "text": "<p>Spread each tortilla with a thin, even layer of the creamy refried beans.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 10,
+          "name": "",
+          "text": "<p>Spoon about 1/4 cup of breakfast rice over the beans.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 11,
+          "name": "",
+          "text": "<p>Sprinkle each taco with shredded cheese.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 12,
+          "name": "",
+          "text": "<p>Place the open tacos under the broiler for 30 to 60 seconds, watching closely, until the cheese has just softened and begun to melt. Do not let it brown heavily.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 13,
+          "name": "",
+          "text": "<p>Remove from the broiler and top each taco with sliced avocado.</p>",
+          "image": 0,
+          "ingredients": []
+        },
+        {
+          "uid": 14,
+          "name": "",
+          "text": "<p>Finish with chopped cilantro if desired and serve immediately with lime wedges.</p>",
+          "image": 0,
+          "ingredients": []
+        }
+      ],
+      "name": "",
+      "uid": -1
+    }
+  ],
+  "notes": "<p>For the smoothest beans, reserve a little liquid from the can before draining. Add it gradually because the beans can loosen quickly.</p>\n<p>The bean consistency matters here. They should spread easily across the tortilla with the back of a spoon without tearing the tortilla or running off the sides.</p>\n<p>Day-old rice works especially well because the grains stay separate when reheated with the butter and seasonings.</p>\n<p>Watch the tacos continuously under the broiler. Depending on the oven, the cheese may melt in less than 30 seconds.</p>\n<p>Add the avocado only after t </p>\n",
+  "nutrition": [],
+  "image_url": "/images/wordpress/165e15729a27.png",
+  "wordpressId": 585,
+  "schemaVersion": 1
+}

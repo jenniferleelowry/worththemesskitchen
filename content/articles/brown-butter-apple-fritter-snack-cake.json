@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 782,
+  "slug": "brown-butter-apple-fritter-snack-cake",
+  "title": "Brown Butter Apple Fritter Snack Cake",
+  "date": "2026-09-12T00:14:25",
+  "modified": "2026-09-12T00:14:25",
+  "originalUrl": "https://worththemesskitchen.com/brown-butter-apple-fritter-snack-cake/",
+  "categories": [
+    101,
+    100,
+    98
+  ],
+  "tags": [
+    954,
+    953,
+    956,
+    957,
+    952,
+    958,
+    959,
+    955
+  ],
+  "recipeIds": [
+    767
+  ],
+  "images": {
+    "hero": "/images/wordpress/27106e4a2ce4.png",
+    "heroAlt": "Brown Butter Apple Fritter Snack Cake recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Brown Butter Apple Fritter Snack Cake - Worth the Mess Kitchen",
+    "description": "Bake brown butter apple fritter snack cake with tender apples and a cinnamon-brown sugar swirl. Apple fritter flavor without deep-frying.",
+    "socialImage": "/images/wordpress/27106e4a2ce4.png"
+  },
+  "discovery": {
+    "id": 782,
+    "title": "Brown Butter Apple Fritter Snack Cake",
+    "url": "https://worththemesskitchen.com/brown-butter-apple-fritter-snack-cake/",
+    "image": "/images/wordpress/570c45a4b4b3.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}

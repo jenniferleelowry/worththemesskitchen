@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "wordpressId": 1090,
+  "slug": "sausage-and-fennel-cornbread-stuffing",
+  "title": "Sausage and Fennel Cornbread Stuffing",
+  "date": "2026-11-26T00:55:31",
+  "modified": "2026-11-26T15:09:24",
+  "originalUrl": "https://worththemesskitchen.com/sausage-and-fennel-cornbread-stuffing/",
+  "categories": [
+    98
+  ],
+  "tags": [
+    1476,
+    1478,
+    1477,
+    1446,
+    1429,
+    1427
+  ],
+  "recipeIds": [
+    1088
+  ],
+  "images": {
+    "hero": "/images/wordpress/956e525997c0.png",
+    "heroAlt": "Sausage and Fennel Cornbread Stuffing recipe photo from Worth the Mess Kitchen"
+  },
+  "seo": {
+    "title": "Sausage and Fennel Cornbread Stuffing - Worth the Mess Kitchen",
+    "description": "Make sausage and fennel cornbread stuffing with thyme and tarragon. A savory Thanksgiving side that brings a fresh twist to a holiday favorite.",
+    "socialImage": "/images/wordpress/956e525997c0.png"
+  },
+  "discovery": {
+    "id": 1090,
+    "title": "Sausage and Fennel Cornbread Stuffing",
+    "url": "https://worththemesskitchen.com/sausage-and-fennel-cornbread-stuffing/",
+    "image": "/images/wordpress/134343cf664c.png",
+    "yum": 5,
+    "effort": 2,
+    "score": "9.0",
+    "time": "",
+    "tags": []
+  }
+}
