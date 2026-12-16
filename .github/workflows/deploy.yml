@@ -1,4 +1,4 @@
-name: Publish reviewed preview to GitHub Pages
+name: Publish website to GitHub Pages
 on:
   push:
     branches: [main]
@@ -25,7 +25,15 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://jenniferleelowry.github.io' }}
+          BASE_PATH: ${{ vars.BASE_PATH || '/worththemesskitchen' }}
+          PUBLIC_INDEX_SITE: ${{ vars.PUBLIC_INDEX_SITE || 'false' }}
           PUBLIC_NEWSLETTER_ENDPOINT: ${{ vars.PUBLIC_NEWSLETTER_ENDPOINT }}
+      - run: npm run check:parity
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://jenniferleelowry.github.io' }}
+          BASE_PATH: ${{ vars.BASE_PATH || '/worththemesskitchen' }}
+          PUBLIC_INDEX_SITE: ${{ vars.PUBLIC_INDEX_SITE || 'false' }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
