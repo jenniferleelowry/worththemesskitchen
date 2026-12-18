@@ -491,7 +491,8 @@
           "text": "<p>Combine flour, sugar and salt. Cut in cold butter until pea-sized pieces remain.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 2,
@@ -499,7 +500,8 @@
           "text": "<p>Add ice water a tablespoon at a time, tossing until the dough holds together when squeezed. Do not knead.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 3,
@@ -507,7 +509,8 @@
           "text": "<p>Shape into a disk, wrap and refrigerate for 60 minutes.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 4,
@@ -515,7 +518,8 @@
           "text": "<p>Roll to a 12-inch circle on a lightly floured surface. Transfer to a 9-inch deep-dish pie plate, trim and crimp the edges. Refrigerate while preparing the filling.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         }
       ],
       "name": "Make the pie crust",
@@ -529,7 +533,8 @@
           "text": "<p>Preheat the oven to 400°F (204°C) with a rack in the lower-middle position.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 6,
@@ -537,7 +542,8 @@
           "text": "<p>Peel, core and slice apples about 1/4 inch thick. Toss with both sugars, flour, lemon juice, cinnamon, nutmeg, salt and vanilla.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 7,
@@ -545,7 +551,8 @@
           "text": "<p>In another bowl, combine the crumble flour, brown sugar, cinnamon and salt. Rub in the cold butter until uneven clumps form.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 8,
@@ -553,7 +560,8 @@
           "text": "<p>Transfer the apple mixture to the chilled crust, arranging the slices to minimize large gaps. Scatter the crumble evenly over the apples.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         }
       ],
       "name": "Prepare the apples and crumble",
@@ -567,7 +575,8 @@
           "text": "<p>Place the pie on a room-temperature rimmed baking sheet. Bake at 400°F for 20 minutes.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 10,
@@ -575,7 +584,8 @@
           "text": "<p>Reduce the oven to 350°F (175°C) and bake for another 40–50 minutes, until the filling bubbles near the center and the apples are tender when pierced. Shield the crust or topping loosely with foil if browning too quickly.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 11,
@@ -583,7 +593,8 @@
           "text": "<p>Cool on a wire rack for at least 3 hours before slicing so the filling can set.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         }
       ],
       "name": "Bake and cool",
@@ -597,7 +608,8 @@
           "text": "<p>Combine sugar and water in a heavy-bottomed saucepan. Heat over medium heat until dissolved, then bring to a boil. Do not stir once boiling; gently swirl the pan if needed.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 13,
@@ -605,7 +617,8 @@
           "text": "<p>Cook until deep amber, about 7–10 minutes, watching carefully to avoid burning.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 14,
@@ -613,7 +626,8 @@
           "text": "<p>Remove from heat. Carefully whisk in butter, then slowly add the warm cream. The mixture will bubble vigorously; use a deep pan and keep hands and face clear of steam and splashes.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 15,
@@ -621,7 +635,8 @@
           "text": "<p>If any caramel hardens, return to low heat and stir until smooth. Add salt to taste. Allow to cool until comfortably warm before serving.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 16,
@@ -629,7 +644,8 @@
           "text": "<p>Serve the pie with a spoonful of caramel per slice. The sauce makes approximately 1 1/4 cups; reserve leftovers for another dessert.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         }
       ],
       "name": "Make the salted caramel",
@@ -643,7 +659,8 @@
           "text": "<p>A blend of tart and sweet apples creates a balanced filling with contrasting textures.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 18,
@@ -651,7 +668,8 @@
           "text": "<p>A homemade all-butter crust provides flaky layers beneath the fruit.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 19,
@@ -659,7 +677,8 @@
           "text": "<p>Brown sugar crumble adds crunch and caramel-like flavor without a second pastry crust.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 20,
@@ -667,7 +686,8 @@
           "text": "<p>Salted caramel is served separately so the apple flavor remains the centerpiece.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         }
       ],
       "name": "What Makes Our Recipe Different",
@@ -681,7 +701,8 @@
           "text": "<p>Refrigerate pie dough up to 2 days before rolling.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 22,
@@ -689,7 +710,8 @@
           "text": "<p>Bake the pie a day ahead; cover after cooling and refrigerate for up to 4 days. Rewarm slices at 325°F if desired.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 23,
@@ -697,7 +719,8 @@
           "text": "<p>Refrigerate caramel in a sealed container for up to 2 weeks. Warm gently before serving.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 24,
@@ -705,7 +728,8 @@
           "text": "<p>Use firm baking apples; avoid relying exclusively on soft varieties such as McIntosh.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         }
       ],
       "name": "Make-Ahead and Storage",
@@ -714,7 +738,7 @@
   ],
   "notes": "<p>Test and adjust seasoning, timing, and visual cues before publishing.</p>\n",
   "nutrition": {
-    "calories": 510
+    "calories": "510"
   },
   "image_url": "/images/wordpress/d08029635df4.png",
   "wordpressId": 1148,
