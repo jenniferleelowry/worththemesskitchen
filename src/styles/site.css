@@ -32,3 +32,6 @@ body.recipe-page{background:#faf9f6}.recipe-page .site-header{background:white;m
 /* Keep the expanded navigation usable on narrower desktop and tablet screens. */
 @media (min-width:761px) and (max-width:1100px){.site-header:not(.compact-header) .menu-toggle{display:block;background:white;border:1px solid #ccc;padding:6px 12px;margin-left:auto}.site-header:not(.compact-header) .cook-link{display:none}.site-header:not(.compact-header) #main-nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:10px 0}.site-header:not(.compact-header) #main-nav.is-open{display:flex}}
 @media (min-width:1101px) and (max-width:1300px){.site-header:not(.compact-header) .tagline{display:none}.site-header:not(.compact-header) #main-nav{gap:16px}}
+
+/* Searchable cocktail cards share the breakfast archive presentation. */
+.archive-card.tile{padding:0;border:1px solid #eee}

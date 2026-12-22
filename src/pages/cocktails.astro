@@ -1,4 +1,6 @@
 ---
-import Collection from '../components/Collection.astro';
+import Archive from '../components/Archive.astro';
+import {byCategory} from '../lib/content';
+const posts=byCategory('cocktails').sort((a,b)=>b.date.localeCompare(a.date));
 ---
-<Collection slug="cocktails"/>
+<Archive title="Cocktail Recipes" description="Fresh, polished drinks with clear home-bar measurements and a little dinner-party charm." posts={posts} path="/cocktails/" showSearch showAll/>
