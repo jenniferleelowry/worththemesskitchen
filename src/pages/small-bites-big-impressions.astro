@@ -1,4 +1,6 @@
 ---
-import Collection from '../components/Collection.astro';
+import Archive from '../components/Archive.astro';
+import {byCategory} from '../lib/content';
+const posts=byCategory('small-bites-entertaining').sort((a,b)=>b.date.localeCompare(a.date));
 ---
-<Collection slug="small-bites-big-impressions"/>
+<Archive title="Small Bites, Big Impressions" description="From elegant appetizers and crispy croquettes to savory pastries and cocktail-party favorites, discover little indulgences that make entertaining feel special." posts={posts} path="/small-bites-big-impressions/" searchLabel="Search small bites" showSearch showAll fallbackRecipeImage/>

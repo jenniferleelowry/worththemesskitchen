@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const html=p=>fs.readFileSync(`dist/${p}/index.html`,'utf8');
-for(const [path,phrases] of Object.entries({'small-batch-recipes':['Small Batch Recipes','archive-card','data-recipe-search'],'dinner-recipes':['Dinner Recipes','Browse 6:15 Dinner','archive-card','data-recipe-search'],'cocktails':['Cocktail Recipes','archive-card','data-recipe-search']}))for(const phrase of phrases)assert.ok(html(path).includes(phrase),`${path}: missing ${phrase}`);
+for(const [path,phrases] of Object.entries({'small-batch-recipes':['Small Batch Recipes','archive-card','data-recipe-search'],'dinner-recipes':['Dinner Recipes','Browse 6:15 Dinner','archive-card','data-recipe-search'],'cocktails':['Cocktail Recipes','archive-card','data-recipe-search'],'small-bites-big-impressions':['Small Bites, Big Impressions','archive-card','data-recipe-search']}))for(const phrase of phrases)assert.ok(html(path).includes(phrase),`${path}: missing ${phrase}`);
 const pie=html('dutch-apple-pie-with-homemade-salted-caramel');
 assert.ok(pie.includes('5 hours 55 minutes'));
 assert.ok(pie.includes('510 kcal'));
