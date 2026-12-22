@@ -1,0 +1,401 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Creamy Pesto Fusilli with Balsamic-Glazed Red Onions",
+  "summary": "<p>A silky basil pesto cream sauce coats tender fusilli with baby spinach and Parmesan, finished with sweet-tangy balsamic-glazed red onions, toasted pine nuts and fresh chives. Inspired by The Hearth by Lynn Crawford at Toronto Pearson Airport.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "4",
+  "servings_unit": "servings",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "10",
+  "prep_time_zero": "",
+  "cook_time": "25",
+  "cook_time_zero": "",
+  "total_time": "35",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Main Course"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "Italian-inspired"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "creamy pesto fusilli"
+      },
+      {
+        "name": "balsamic red onions"
+      },
+      {
+        "name": "pesto cream pasta"
+      },
+      {
+        "name": "spinach pasta"
+      },
+      {
+        "name": "easy pasta dinner"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "large pot"
+    },
+    {
+      "name": "colander"
+    },
+    {
+      "name": "large skillet"
+    },
+    {
+      "name": "small skillet"
+    },
+    {
+      "name": "measuring cups"
+    },
+    {
+      "name": "tongs"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "Balsamic-Glazed Red Onions",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "",
+          "name": "large red onion",
+          "notes": "sliced into thin wedges",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "balsamic vinegar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Creamy Pesto Fusilli",
+      "uid": 1,
+      "ingredients": [
+        {
+          "uid": 7,
+          "amount": "12",
+          "unit": "ounces",
+          "name": "fusilli pasta",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "heavy cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "basil pesto",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 10,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "freshly grated Parmesan cheese",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 11,
+          "amount": "2",
+          "unit": "",
+          "name": "cloves garlic",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 12,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 13,
+          "amount": "2",
+          "unit": "cups",
+          "name": "fresh baby spinach",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 14,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "reserved pasta cooking water",
+          "notes": "as needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "Salt and freshly ground black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Garnish",
+      "uid": 2,
+      "ingredients": [
+        {
+          "uid": 16,
+          "amount": "3",
+          "unit": "tablespoons",
+          "name": "pine nuts",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 17,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "finely chopped fresh chives",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 18,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly shaved Parmesan cheese",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Prepare the balsamic-glazed red onions.</strong> Heat the olive oil and butter in a skillet over medium-low heat. Add the red onion and salt. Cook for 12–15 minutes, stirring occasionally, until softened and lightly caramelized. Add the balsamic vinegar and brown sugar and cook for another 3–5 minutes until glossy and reduced. Set aside.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Cook the pasta.</strong> While the onions cook, bring a large pot of salted water to a boil. Cook the fusilli according to the package directions until al dente. Reserve 1/2 cup of pasta water, then drain.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Toast the pine nuts.</strong> In a dry skillet over medium-low heat, toast the pine nuts for 2–3 minutes, stirring frequently, until golden and fragrant. Transfer to a plate.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Make the pesto cream sauce.</strong> Melt the butter in a large skillet over medium-low heat. Add the garlic and sauté for 30 seconds. Pour in the heavy cream and gently simmer for 3–4 minutes. Stir in the grated Parmesan until melted. Reduce the heat to low and stir in the basil pesto.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Combine the pasta and sauce.</strong> Add the cooked fusilli and baby spinach. Toss gently until the spinach wilts and the pasta is coated. Add reserved pasta water a little at a time until the sauce is silky. Season with salt and pepper to taste.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Assemble and serve.</strong> Divide among shallow bowls. Top with the balsamic-glazed red onions, toasted pine nuts, fresh chives and shaved Parmesan. Serve immediately.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Make Ahead",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 7,
+          "text": "<p>The balsamic onions can be prepared up to 3 days ahead and refrigerated in an airtight container. Rewarm gently before serving. Pine nuts can be toasted a day ahead. Prepare the pasta and cream sauce just before serving for the best texture.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<p>Keep the balsamic onions separate until plating to preserve the green color of the sauce. Avoid boiling the sauce after adding the pesto. Fresh refrigerated pesto works particularly well. Use a vegetarian-rennet hard cheese and suitable pesto if preparing a strictly vegetarian dish. Refrigerate leftovers for up to 3 days and reheat gently with a splash of milk or water. Estimated nutrition: approximately 780 calories per serving; actual values vary with pesto, cheese and garnish quantities. Effort: 2/5. Worth the Mess: 9/10.</p>",
+  "nutrition": {
+    "calories": "780"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2359548909,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/85e765a21a52581431486312.png"
+}
