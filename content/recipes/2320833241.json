@@ -1,0 +1,346 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Roasted Green Chile & Dixon Red Chile Mac and Cheese",
+  "summary": "<p>Creamy cavatappi with roasted Hatch green chiles, white cheddar, Monterey Jack and ribbons of homemade Dixon red chile sauce, baked in a cast-iron skillet under a bubbly golden cheese topping.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "6",
+  "servings_unit": "servings",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "15",
+  "prep_time_zero": "",
+  "cook_time": "35",
+  "cook_time_zero": "",
+  "total_time": "50",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Main Course"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "New Mexican-inspired / Southwestern"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "green chile mac and cheese"
+      },
+      {
+        "name": "Dixon red chile sauce"
+      },
+      {
+        "name": "cavatappi"
+      },
+      {
+        "name": "baked mac and cheese"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "large pot"
+    },
+    {
+      "name": "colander"
+    },
+    {
+      "name": "saucepan"
+    },
+    {
+      "name": "whisk"
+    },
+    {
+      "name": "12-inch cast-iron skillet"
+    },
+    {
+      "name": "cheese grater"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "Mac and Cheese",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "pound",
+          "name": "cavatappi pasta",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "4",
+          "unit": "tablespoons",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "4",
+          "unit": "tablespoons",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "2 1/2",
+          "unit": "cups",
+          "name": "whole milk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "heavy cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "8",
+          "unit": "ounces",
+          "name": "sharp white cheddar",
+          "notes": "freshly grated",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "8",
+          "unit": "ounces",
+          "name": "Monterey Jack",
+          "notes": "freshly grated",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "roasted Hatch green chiles",
+          "notes": "diced and drained",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "Dixon Red Chile Sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "Dijon mustard",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 11,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "garlic powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 12,
+          "amount": "",
+          "unit": "",
+          "name": "Salt and freshly ground black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cheese Topping",
+      "uid": 1,
+      "ingredients": [
+        {
+          "uid": 13,
+          "amount": "2",
+          "unit": "ounces",
+          "name": "sharp white cheddar",
+          "notes": "freshly grated",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 14,
+          "amount": "2",
+          "unit": "ounces",
+          "name": "Monterey Jack",
+          "notes": "freshly grated",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Prepare the pasta.</strong> Preheat the oven to 375°F. Cook the cavatappi for two minutes less than the package instructions. Drain.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Make the béchamel.</strong> Melt the butter in a saucepan over medium heat. Whisk in the flour and cook for two minutes. Gradually add the milk and cream, whisking until smooth. Gently simmer until thickened.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Make the cheese sauce.</strong> Reduce the heat to low. Add the Dijon mustard, garlic powder, white cheddar and Monterey Jack, stirring until melted and creamy.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Add the green chiles.</strong> Fold the roasted green chiles into the cheese sauce and season to taste.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Incorporate the Dixon sauce.</strong> Toss the cavatappi with the cheese sauce. Add the Dixon sauce and gently fold through, leaving subtle ribbons of red chile flavor.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Assemble.</strong> Transfer to a lightly greased 12-inch cast-iron skillet and scatter the remaining grated cheese evenly over the pasta. If the skillet is too shallow, use a 9-by-13-inch baking dish or divide between two smaller skillets.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 7,
+          "text": "<p><strong>Bake and serve.</strong> Bake uncovered for 18–22 minutes, until bubbling and golden. Broil for another 1–2 minutes if needed, watching closely. Rest for five minutes before serving.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Make Ahead",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 8,
+          "text": "<p>Prepare the Dixon sauce in advance. Assemble the mac and cheese up to one day ahead, refrigerate covered, and allow extra baking time if starting cold.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<p>Use freshly grated cheese and keep the heat low while melting it into the sauce. Freshly roasted, frozen or canned green chiles work well; drain off excess liquid. The prep and cook times assume the Dixon sauce is already made. Calories and times are estimates. Effort: 3/5. Worth the Mess: 10/10.</p>",
+  "nutrition": {
+    "calories": "890"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2320833241,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/e8079e4644abffba9c27b7b5.png"
+}
