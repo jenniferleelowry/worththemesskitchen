@@ -1,4 +1,6 @@
 ---
-import Collection from '../components/Collection.astro';
+import Archive from '../components/Archive.astro';
+import {byCategory} from '../lib/content';
+const posts=byCategory('dinner').sort((a,b)=>b.date.localeCompare(a.date)).map(p=>p.slug==='sheet-pan-sausage-peppers-gnocchi'&&!p.images.hero?{...p,images:{...p.images,hero:'/images/recipes/sheet-pan-sausage-peppers-gnocchi.png'}}:p);
 ---
-<Collection slug="dinner-recipes"/>
+<Archive title="Dinner Recipes" description="Practical dinners for real evenings, from quick skillet meals to cozy sheet-pan favorites." posts={posts} path="/dinner-recipes/" searchLabel="Search dinner recipes" showSearch showAll fallbackRecipeImage extraLink="/category/recipes/dinner/615-dinner/" extraLinkLabel="Browse 6:15 Dinner"/>
