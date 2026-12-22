@@ -1,6 +1,19 @@
 {
   "cards": [
     {
+      "id": 2898183881,
+      "yum": 5,
+      "effort": 2,
+      "score": "9.0",
+      "tags": [
+        "under-30-minutes"
+      ],
+      "title": "Dixon Red Chile Sauce (Inspired by The Fort)",
+      "url": "https://www.worththemesskitchen.com/dixon-red-chile-sauce-inspired-by-the-fort/",
+      "image": "/images/staging/e8079e4644abffba9c27b7b5.png",
+      "time": "25 minutes"
+    },
+    {
       "id": 2359548909,
       "yum": 5,
       "effort": 2,

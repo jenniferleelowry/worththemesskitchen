@@ -1,0 +1,279 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Dixon Red Chile Sauce (Inspired by The Fort)",
+  "summary": "<p>A smooth, earthy New Mexican red chile gravy with medium heat, garlic, Mexican oregano and a golden roux. Adapted from The Fort restaurant&#x27;s published Dixon red chile sauce, it&#x27;s equally delicious with grilled steak, eggs and enchiladas.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "8",
+  "servings_unit": "1/4-cup portions",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "10",
+  "prep_time_zero": "",
+  "cook_time": "15",
+  "cook_time_zero": "",
+  "total_time": "25",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Sauce"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "New Mexican / Southwestern"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "Dixon red chile sauce"
+      },
+      {
+        "name": "New Mexican red chile gravy"
+      },
+      {
+        "name": "The Fort red chile sauce"
+      },
+      {
+        "name": "homemade red chile sauce"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "blender"
+    },
+    {
+      "name": "medium saucepan"
+    },
+    {
+      "name": "whisk"
+    },
+    {
+      "name": "measuring cups"
+    },
+    {
+      "name": "measuring spoons"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "Red Chile Purée",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "12",
+          "unit": "",
+          "name": "dried New Mexican red chile pods",
+          "notes": "or 1/2 cup pure medium-heat New Mexican red chile powder (Dixon preferred)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "",
+          "name": "clove garlic",
+          "notes": "peeled",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "dried Mexican oregano",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "hot water",
+          "notes": "plus more as needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Red Chile Sauce",
+      "uid": 1,
+      "ingredients": [
+        {
+          "uid": 6,
+          "amount": "6",
+          "unit": "tablespoons",
+          "name": "canola oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "4",
+          "unit": "tablespoons",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "cup",
+          "name": "prepared red chile purée",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "cup",
+          "name": "chicken broth",
+          "notes": "plus more as needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Prepare the chiles.</strong> If using dried pods, toast them briefly in a low oven until fragrant, taking care not to scorch them. Remove the stems and shake out the seeds. Skip this step if using chile powder.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Make the purée.</strong> Blend the prepared chiles or powder with garlic, salt, Mexican oregano and hot water until evenly smooth. If the whole pods are tough, allow them to soften in the hot water before blending. Add water in small amounts as necessary to produce a pourable purée; measure out one cup.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Make the roux.</strong> Warm the canola oil over medium heat in a saucepan. Whisk in the flour and continue stirring until the mixture turns golden and develops a lightly toasted aroma.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Add the chile purée.</strong> Stir the measured purée and remaining salt into the roux. Cook briefly, stirring the entire time (about 30 seconds).</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Finish the sauce.</strong> Slowly pour in the chicken broth while whisking to prevent lumps. Let the sauce come to a gentle simmer and adjust its consistency with additional broth if necessary. It should flow easily from a spoon but still coat it lightly. Taste and adjust seasoning before serving.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Make Ahead",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 6,
+          "text": "<p>Refrigerate the cooled sauce promptly in a covered container for up to 3 days, or freeze in small portions for up to 3 months for best quality. Warm gently, whisking in a little broth or water if the sauce has thickened.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<p>Use pure ground red chile, not a chili seasoning blend containing cumin or other spices. Dixon is preferred, but other medium or mild New Mexican red chiles will work. The recipe uses a total of 1 teaspoon salt across the purée and sauce. Choose low-sodium broth and reduce the added salt if preferred. Avoid scorching dried chiles or the roux, as either can give the sauce a bitter flavor. Use care when blending hot liquid; follow your blender&#x27;s hot-liquid instructions. Estimated yield: about 2 cups, depending on how much broth is added. Timing and approximate nutrition are home-cooking estimates and have not been tested. Effort: 2/5. Worth the Mess: 9/10.</p>",
+  "nutrition": {
+    "calories": "125"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2898183881,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/e8079e4644abffba9c27b7b5.png"
+}
