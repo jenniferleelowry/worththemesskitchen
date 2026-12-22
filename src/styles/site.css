@@ -28,3 +28,7 @@ body.recipe-page{background:#faf9f6}.recipe-page .site-header{background:white;m
 
 /* A visible search field is available on every page. */
 .site-header{flex-wrap:wrap}.header-search{order:1;flex:0 0 100%;display:flex;justify-content:center;gap:8px}.header-search input{width:min(100%,360px);min-width:0;padding:9px 12px;border:1px solid #c9c6c0;border-radius:4px;background:#fff;color:#282b2b}.header-search button{border:0;border-radius:4px;padding:9px 18px;background:#486147;color:#fff}.header-search button:hover{background:#354b34}.compact-header .header-search{justify-content:flex-end}.search-section{scroll-margin-top:20px}@media(max-width:760px){.header-search,.compact-header .header-search{justify-content:stretch}.header-search input{width:100%;flex:1}.site-header{row-gap:12px}}
+
+/* Keep the expanded navigation usable on narrower desktop and tablet screens. */
+@media (min-width:761px) and (max-width:1100px){.site-header:not(.compact-header) .menu-toggle{display:block;background:white;border:1px solid #ccc;padding:6px 12px;margin-left:auto}.site-header:not(.compact-header) .cook-link{display:none}.site-header:not(.compact-header) #main-nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:10px 0}.site-header:not(.compact-header) #main-nav.is-open{display:flex}}
+@media (min-width:1101px) and (max-width:1300px){.site-header:not(.compact-header) .tagline{display:none}.site-header:not(.compact-header) #main-nav{gap:16px}}
