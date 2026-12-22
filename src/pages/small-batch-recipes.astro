@@ -1,4 +1,6 @@
 ---
-import Collection from '../components/Collection.astro';
+import Archive from '../components/Archive.astro';
+import {byCategory} from '../lib/content';
+const posts=byCategory('small-batch-recipes').sort((a,b)=>b.date.localeCompare(a.date));
 ---
-<Collection slug="small-batch-recipes"/>
+<Archive title="Small Batch Recipes" description="Recipes scaled for one or two people, smaller households, and everyday cooking without a lot of leftovers." posts={posts} path="/small-batch-recipes/" searchLabel="Search small-batch recipes" showSearch showAll fallbackRecipeImage/>
