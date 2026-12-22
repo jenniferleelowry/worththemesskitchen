@@ -124,5 +124,12 @@
     "name": "Uncategorized",
     "description": "",
     "parent": 0
+  },
+  {
+    "id": 2000000001,
+    "slug": "sauces-condiments",
+    "name": "Sauces &amp; Condiments",
+    "description": "Homemade sauces, aioli, oils and condiments.",
+    "parent": 98
   }
 ]
