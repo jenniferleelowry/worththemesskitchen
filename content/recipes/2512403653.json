@@ -1,0 +1,181 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Garlic Aioli for Steak and Fries",
+  "summary": "<p>Rich, golden and unapologetically garlicky, this olive oil aioli is made by hand with egg yolk in a mortar. It&#x27;s the sauce we bring to the table for steak and fries—no ketchup needed. Makes about 3/4 cup.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "8",
+  "servings_unit": "servings",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "15",
+  "prep_time_zero": "",
+  "cook_time": "0",
+  "cook_time_zero": "",
+  "total_time": "15",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Sauce"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "Catalan and French inspired"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "garlic aioli for steak and fries"
+      },
+      {
+        "name": "homemade aioli with egg yolk"
+      },
+      {
+        "name": "mortar and pestle aioli"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "mortar and pestle"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "2",
+          "unit": "",
+          "name": "medium garlic cloves",
+          "notes": "peeled",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "fine sea salt",
+          "notes": "plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "",
+          "name": "large pasteurized (or unpasteurized",
+          "notes": "heed the warnings) egg yolk",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "mild olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "",
+          "name": "to 2 teaspoons cold water",
+          "notes": "as needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p>Add the garlic and salt to a mortar. Pound and grind with the pestle until the garlic is a very smooth paste, scraping down the sides as needed.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p>Add the pasteurized egg yolk. Work with the pestle until thoroughly combined and creamy.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p>Add the olive oil a few drops at a time while working the pestle continuously. Wait until each addition is incorporated before adding more. If oil pools on top, stop pouring and work it in before continuing.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p>Once the aioli is thickening and holding together, add the remaining oil in a very thin, slow stream, working constantly. Scrape down the sides as needed. If it becomes too thick, work in a teaspoon of cold water; add a little more only if needed.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p>Taste and adjust the salt. Serve with hot fries and steak, or cover and refrigerate promptly until serving.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<p>RAW EGG WARNING: This aioli contains uncooked egg yolk. Raw or undercooked eggs can contain Salmonella and cause serious foodborne illness, especially for pregnant people, young children, older adults, and people with weakened immune systems. Use a pasteurized shell egg or pasteurized egg-yolk product; pasteurization reduces risk but does not guarantee safety. Keep the aioli refrigerated at 40°F (4°C) or below. Make it fresh and use leftovers within 24 hours; discard if left at room temperature for more than 2 hours, or 1 hour above 90°F (32°C). Do not store at room temperature. If the aioli separates, put a teaspoon of water in a clean bowl and slowly whisk in the broken sauce a little at a time until creamy again. For a gentler olive flavor, replace up to half the olive oil with a neutral oil.</p>",
+  "nutrition": {
+    "calories": ""
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2512403653,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/28175fa874f2a08aeb20621d.png"
+}
