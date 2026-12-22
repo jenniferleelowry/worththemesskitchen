@@ -1,6 +1,19 @@
 {
   "cards": [
     {
+      "id": 2512403653,
+      "title": "Garlic Aioli for Steak and Fries",
+      "url": "https://www.worththemesskitchen.com/garlic-aioli-for-steak-and-fries/",
+      "image": "/images/staging/28175fa874f2a08aeb20621d.png",
+      "yum": 5,
+      "effort": 2,
+      "score": "9.0",
+      "time": "15 minutes",
+      "tags": [
+        "under-30-minutes"
+      ]
+    },
+    {
       "id": 1150,
       "title": "Dutch Apple Pie with Homemade Salted Caramel",
       "url": "https://worththemesskitchen.com/dutch-apple-pie-with-homemade-salted-caramel/",
