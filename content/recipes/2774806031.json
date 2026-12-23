@@ -1,0 +1,249 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Bucatini Carbonara with Pancetta & Crushed Black Pepper",
+  "summary": "<p>Thick, hollow bucatini tossed in a silky sauce of three whole eggs and Pecorino Romano, with golden pancetta and hand-crushed black pepper. No cream required.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "4",
+  "servings_unit": "servings",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "10",
+  "prep_time_zero": "",
+  "cook_time": "15",
+  "cook_time_zero": "",
+  "total_time": "25",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Main Course"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "Italian-inspired"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "bucatini carbonara"
+      },
+      {
+        "name": "pancetta carbonara"
+      },
+      {
+        "name": "Pecorino Romano pasta"
+      },
+      {
+        "name": "egg and cheese pasta"
+      },
+      {
+        "name": "carbonara without cream"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "large pot"
+    },
+    {
+      "name": "large skillet"
+    },
+    {
+      "name": "mixing bowl"
+    },
+    {
+      "name": "whisk"
+    },
+    {
+      "name": "fine cheese grater"
+    },
+    {
+      "name": "mortar and pestle"
+    },
+    {
+      "name": "tongs"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "12",
+          "unit": "ounces",
+          "name": "(340 g) bucatini",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "4",
+          "unit": "ounces",
+          "name": "(113 g) pancetta",
+          "notes": "diced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "3",
+          "unit": "",
+          "name": "large whole eggs",
+          "notes": "preferably pasteurized",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "3",
+          "unit": "ounces",
+          "name": "(85 g) Pecorino Romano",
+          "notes": "finely grated (about 1 cup, depending on the grater), plus extra for serving if desired",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "whole black peppercorns",
+          "notes": "coarsely crushed by hand, plus more to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "",
+          "unit": "",
+          "name": "Salt",
+          "notes": "for the pasta water",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "cup",
+          "name": "reserved pasta cooking water",
+          "notes": "as needed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Crush the pepper and prepare the sauce.</strong> Use a mortar and pestle or the bottom of a heavy pan to coarsely crush the peppercorns. In a mixing bowl, whisk the eggs with the finely grated Romano and most of the crushed pepper until well combined.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Cook the bucatini.</strong> Bring a large pot of moderately salted water to a boil. Cook the bucatini until al dente according to the package directions. Before draining, reserve 1 cup of the starchy pasta cooking water.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Render the pancetta.</strong> While the pasta cooks, add the diced pancetta to a cold large skillet. Set over medium heat and cook for 7–10 minutes, stirring occasionally, until the fat has rendered and the pancetta is golden with crisp edges. Keep the rendered fat in the skillet.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Toss the pasta with pancetta.</strong> Transfer the hot, drained bucatini into the skillet and toss thoroughly to coat it with the pancetta and rendered fat. Remove the skillet completely from the heat. Let it cool briefly until the fat is no longer sizzling.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Create the carbonara sauce.</strong> Slowly whisk 2–3 tablespoons of hot reserved pasta water into the egg and cheese mixture. Pour it over the pasta off the heat, tossing constantly with tongs. Add more pasta water, a tablespoon at a time, until the sauce is glossy and coats each strand. If needed, briefly hold the pan over very low heat while continually tossing; avoid letting the sauce boil or scramble.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Serve immediately.</strong> Divide among shallow bowls and finish with the remaining crushed black pepper and additional grated Romano, if desired.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Make Ahead",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 7,
+          "text": "<p>Grate the cheese, dice the pancetta and crush the peppercorns ahead of time. Cook and assemble the pasta just before serving for the best texture.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<ul><li>Carbonara gets its creamy texture from eggs, cheese, rendered pancetta fat and starchy pasta water, not heavy cream.</li><li>Salt the pasta water moderately because both pancetta and Romano contribute plenty of salt.</li><li>Finely grate the cheese so it blends smoothly into the sauce.</li><li>Parmesan can replace Romano by weight for a milder, nuttier flavor, or use a half-and-half mixture.</li><li>Because the sauce is gently heated rather than boiled, pasteurized eggs are a good choice.</li><li>Carbonara is best served immediately. Refrigerate leftovers promptly and reheat gently; the sauce may thicken or lose some silkiness.</li><li>Estimated nutrition: approximately 560 calories per serving, depending on the cheese and pancetta used.</li></ul>\n<p>Effort: 2/5. Worth the Mess: 10/10.</p>",
+  "nutrition": {
+    "calories": "560"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2774806031,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/5a363879bed02c044332a4f2.png"
+}
