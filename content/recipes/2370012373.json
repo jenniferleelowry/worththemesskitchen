@@ -1,0 +1,417 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Homemade Gingerbread House Dough & Royal Icing",
+  "summary": "<p>A firm, deeply spiced gingerbread dough designed to retain its shape when baked, paired with stiff royal icing to build a festive six-piece gingerbread cottage. No baking powder or baking soda is needed.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "1",
+  "servings_unit": "medium-to-large gingerbread house",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "20",
+  "prep_time_zero": "",
+  "cook_time": "20",
+  "cook_time_zero": "",
+  "total_time": "120",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Dessert / Holiday Baking Project"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "Christmas baking"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "gingerbread house dough"
+      },
+      {
+        "name": "structural gingerbread"
+      },
+      {
+        "name": "construction gingerbread"
+      },
+      {
+        "name": "royal icing"
+      },
+      {
+        "name": "homemade gingerbread house"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "mixing bowls"
+    },
+    {
+      "name": "electric mixer"
+    },
+    {
+      "name": "rolling pin"
+    },
+    {
+      "name": "parchment paper"
+    },
+    {
+      "name": "baking sheets"
+    },
+    {
+      "name": "sharp knife"
+    },
+    {
+      "name": "ruler"
+    },
+    {
+      "name": "paper templates"
+    },
+    {
+      "name": "piping bag"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "Structural Gingerbread Dough",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "5",
+          "unit": "cups",
+          "name": "(600 g) all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "ground ginger",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "ground cinnamon",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "ground cloves",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "ground nutmeg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "unsalted butter",
+          "notes": "softened",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "cup",
+          "name": "packed dark brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "unsulfured molasses (not blackstrap)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "",
+          "name": "large egg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Royal Icing",
+      "uid": 1,
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "4",
+          "unit": "cups",
+          "name": "powdered sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 12,
+          "amount": "3",
+          "unit": "tablespoons",
+          "name": "meringue powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 13,
+          "amount": "5",
+          "unit": "",
+          "name": "–6 tablespoons warm water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "Mix and Shape the Gingerbread",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Combine the dry ingredients.</strong> Whisk together flour, ginger, cinnamon, cloves, nutmeg and salt.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Mix butter and sugar.</strong> Beat until smooth, avoiding whipping in too much air. Mix in the molasses and egg until incorporated.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Make the dough.</strong> Gradually add the dry ingredients until a stiff, workable dough forms.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Chill.</strong> Divide into two flattened disks, wrap and refrigerate for at least one hour.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Roll and cut.</strong> Roll the chilled dough directly on parchment paper to approximately 1/4 inch thick. Use the paper patterns in the accompanying cutting guide to cut the walls and roof panels. Remove scraps without moving the pieces. Cut doors and windows if desired.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Chill the cut pieces.</strong> Refrigerate for 15–20 minutes. Preheat the oven to 350°F.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 7,
+          "text": "<p><strong>Bake.</strong> Bake 15–20 minutes per batch, or until the pieces are firm with slightly darkened edges. Larger panels may need more time.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 8,
+          "text": "<p><strong>Trim while warm.</strong> Set the paper patterns over the baked pieces and carefully trim uneven edges with a straight-edged knife.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 9,
+          "text": "<p><strong>Cool completely.</strong> Cool the gingerbread flat, preferably overnight before assembling.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Make the Royal Icing",
+      "uid": 1,
+      "instructions": [
+        {
+          "uid": 10,
+          "text": "<p>Combine powdered sugar, meringue powder and 5 tablespoons of water in a clean bowl.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 11,
+          "text": "<p>Beat for 5–7 minutes until stiff peaks form. Add the remaining water sparingly if required. Keep the icing thick enough to hold its shape without running.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 12,
+          "text": "<p>Transfer to a piping bag, keeping unused icing covered.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Assemble and Decorate",
+      "uid": 2,
+      "instructions": [
+        {
+          "uid": 13,
+          "text": "<p>Decorate walls while laying flat, if desired, and allow decorations to set.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 14,
+          "text": "<p>Pipe icing along the wall edges and join the four walls on a sturdy board or platter. Use cans or mugs to support the pieces while drying.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 15,
+          "text": "<p>Allow the wall assembly to set for approximately 30–60 minutes or until firmly stable.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 16,
+          "text": "<p>Pipe icing along the roof supports and ridge, attach both roof panels and support them until firm.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 17,
+          "text": "<p>Decorate with additional icing, candies or other festive edible decorations.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Make Ahead",
+      "uid": 3,
+      "instructions": [
+        {
+          "uid": 18,
+          "text": "<p>Bake panels the day before assembly. Store completely cooled pieces flat in a dry, airtight container. Prepare icing just before construction and keep it covered between uses. Allow assembled houses to dry thoroughly before moving.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<ul><li>This dough is for sturdy construction panels rather than soft gingerbread cookies.</li><li>No baking powder or baking soda is intentionally included.</li><li>If the dough seems too dry to roll, add water a teaspoon at a time. Keep extra flour to a minimum.</li><li>In a dry high-altitude kitchen, watch the edges and start checking at the shorter baking time.</li><li>Bake similarly sized pieces together so small pieces do not overbake.</li><li>The listed total time covers mixing, chilling and one baking batch only; allow additional time for batches, cooling, assembly and decorating.</li><li>Estimated yield depends on the template sizes, rolling thickness and trimming.</li><li>The proposed formula and timing have not been independently kitchen-tested.</li></ul>\n<p>Effort: 4/5. Worth the Mess: 10/10.</p>",
+  "nutrition": {
+    "calories": ""
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2370012373,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/76b32b4f5e2bce4eb710e1c2.png"
+}
