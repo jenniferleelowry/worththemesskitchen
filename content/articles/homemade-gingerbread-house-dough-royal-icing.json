@@ -2,35 +2,30 @@
   "schemaVersion": 1,
   "wordpressId": 2370012373,
   "slug": "homemade-gingerbread-house-dough-royal-icing",
-  "title": "Cranberry Orange Walnut Bread",
+  "title": "Homemade Gingerbread House Dough & Royal Icing",
   "date": "2026-12-23T13:44:03",
-  "modified": "2026-12-27T13:22:27",
+  "modified": "2026-12-23T13:44:13",
   "originalUrl": "https://www.worththemesskitchen.com/homemade-gingerbread-house-dough-royal-icing/",
-  "categories": [
-    359,
-    100
-  ],
+  "categories": [],
   "tags": [
     1512,
     1511,
     1520,
-    1085,
-    1189,
-    1510
+    1085
   ],
   "recipeIds": [
     2370012373
   ],
   "images": {
-    "hero": "/images/staging/d031aec1fb53deac3cbad722.jpg",
-    "heroAlt": "Cranberry Orange Walnut Bread"
+    "hero": "/images/staging/76b32b4f5e2bce4eb710e1c2.png",
+    "heroAlt": "Homemade Gingerbread House Dough & Royal Icing"
   },
   "seo": {
-    "title": "Cranberry Orange Walnut Bread - Worth the Mess Kitchen",
-    "description": "A festive quick bread with tart cranberries, fresh orange zest and crunchy walnuts, adapted for high-altitude baking.",
-    "socialImage": "/images/staging/d031aec1fb53deac3cbad722.jpg",
-    "focusKeyphrase": "cranberry orange walnut bread"
+    "title": "Homemade Gingerbread House Dough & Royal Icing - Worth the Mess Kitchen",
+    "description": "A firm, deeply spiced gingerbread dough designed to retain its shape when baked, paired with stiff royal icing to build a festive six-piece gingerbread",
+    "socialImage": "/images/staging/76b32b4f5e2bce4eb710e1c2.png",
+    "focusKeyphrase": ""
   },
   "author": "Jennifer",
-  "excerpt": "<p>A festive quick bread with tart cranberries, fresh orange zest and crunchy walnuts, adapted for high-altitude baking. Makes one loaf (10 slices).</p>"
+  "excerpt": "<p>A firm, deeply spiced gingerbread dough designed to retain its shape when baked, paired with stiff royal icing to build a festive six-piece gingerbread cottage. No baking powder or baking soda is needed.</p>"
 }
