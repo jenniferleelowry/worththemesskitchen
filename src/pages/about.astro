@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import {base,read} from '../lib/content';
+const artwork = read('content/home-artwork.json');
+---
+<Base title="About Jennifer | Worth the Mess Kitchen" description="Meet Jennifer, the home cook behind Worth the Mess Kitchen, and discover the story behind her recipes.">
+  <article class="info-page">
+    <p class="eyebrow">WELCOME TO MY KITCHEN</p>
+    <h1>Good food is worth the mess.</h1>
+    <p class="lead">I'm Jennifer, the home cook behind Worth the Mess Kitchen. I'm so glad you're here.</p>
+    {artwork.aboutImage && <img class="info-hero" src={base(artwork.aboutImage)} alt="A welcoming kitchen with a sunny island and open shelving"/>}
+    <h2>Food for real life</h2>
+    <p>I've spent years making food for friends and family, collecting ideas and adapting recipes for the way we cook and eat today. This is where I share the dishes, little traditions, and kitchen discoveries that make gathering around the table feel special—even when the sink is full afterward.</p>
+    <p>My approach comes from cooking in a home kitchen: finding flavors I love, making recipes approachable, and thinking about the details that help another cook bring a dish to the table. You'll find weeknight dinners, small-batch bakes, desserts, cocktails, and plenty of ideas for sharing.</p>
+    <h2>A little tradition, a little curiosity</h2>
+    <p>Some recipes start with family traditions, like the Catalan- and French-inspired garlic aioli we love with steak and fries. Others grow from favorite meals, travel, or simply wanting to make something comforting for the people around me. I hope the stories and practical notes help you make each recipe your own.</p>
+    <p>Pull up a chair, find something delicious, and don't worry too much about the dishes. They're part of the fun.</p>
+    <p>With love,<br/>Jennifer</p>
+    <p><a class="button" href={base('/recipes/')}>Explore the recipes</a></p>
+  </article>
+</Base>
