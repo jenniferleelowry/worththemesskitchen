@@ -131,5 +131,12 @@
     "name": "Sauces &amp; Condiments",
     "description": "Homemade sauces, aioli, oils and condiments.",
     "parent": 98
+  },
+  {
+    "id": 2000000002,
+    "slug": "baking",
+    "name": "Baking",
+    "description": "Explore cakes, cookies, muffins, breads and other baked favorites from the Worth the Mess Kitchen.",
+    "parent": 98
   }
 ]

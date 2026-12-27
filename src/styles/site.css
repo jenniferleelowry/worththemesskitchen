@@ -38,3 +38,6 @@ body.recipe-page{background:#faf9f6}.recipe-page .site-header{background:white;m
 
 /* Informational pages and footer navigation */
 .info-page{max-width:800px;margin:55px auto 80px}.info-page h1{margin:.35em 0}.info-page h2{font-size:1.8rem;margin:1.6em 0 .5em}.info-page p{line-height:1.8}.info-page a:not(.button){color:var(--rust);overflow-wrap:anywhere}.info-hero{display:block;width:100%;max-height:430px;object-fit:cover;margin:32px 0;border-radius:4px}.footer-links{display:flex;gap:12px 24px;flex-wrap:wrap}.footer-links a{white-space:nowrap}@media(max-width:760px){footer{flex-wrap:wrap;gap:14px}.info-page{margin:35px auto 60px}.info-page h2{font-size:1.55rem}}
+
+@media(min-width:761px){.category-tiles{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(min-width:761px) and (max-width:1200px){.site-header{flex-wrap:wrap}.menu-toggle{display:block;background:white;border:1px solid #ccc;padding:6px 12px;margin-left:auto}#main-nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:10px 0;order:3}#main-nav.is-open{display:flex}.cook-link{display:none}}
