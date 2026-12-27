@@ -19,7 +19,9 @@
   ],
   "images": {
     "hero": "/images/wordpress/b4fee0003ced.png",
-    "heroAlt": "Homemade Dutch apple pie with golden streusel, a rustic butter crust and salted caramel drizzle"
+    "heroAlt": "Homemade Dutch apple pie with golden streusel, a rustic butter crust and salted caramel drizzle",
+    "banner": "/images/staging/dutch-apple-pie-slice-banner.png",
+    "bannerAlt": "Slice of Dutch apple pie with a golden streusel topping"
   },
   "seo": {
     "title": "Dutch Apple Pie with Homemade Salted Caramel - Worth the Mess Kitchen",
