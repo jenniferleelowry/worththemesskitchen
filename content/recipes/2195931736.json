@@ -1,0 +1,236 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Cardamom & Spiced Brown Sugar Simple Syrup",
+  "summary": "<p>A warmly aromatic simple syrup infused with toasted green cardamom, cinnamon and star anise. Equal parts white and brown sugar add beautiful amber color and subtle molasses richness, making it especially good in a whiskey sour.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "24",
+  "servings_unit": "tablespoons (approximate yield: 1 1/2 cups)",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "5",
+  "prep_time_zero": "",
+  "cook_time": "7",
+  "cook_time_zero": "",
+  "total_time": "42",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Cocktails & Drinks"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "American"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "cardamom simple syrup"
+      },
+      {
+        "name": "spiced simple syrup"
+      },
+      {
+        "name": "brown sugar syrup"
+      },
+      {
+        "name": "whiskey sour syrup"
+      },
+      {
+        "name": "cinnamon star anise syrup"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "mortar and pestle or chef's knife"
+    },
+    {
+      "name": "small saucepan"
+    },
+    {
+      "name": "measuring cups"
+    },
+    {
+      "name": "fine-mesh sieve"
+    },
+    {
+      "name": "clean airtight glass bottle or jar"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "7",
+          "unit": "",
+          "name": "green cardamom pods",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "",
+          "name": "whole star anise",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "2",
+          "unit": "",
+          "name": "cinnamon sticks",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "granulated white sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "light brown sugar",
+          "notes": "packed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "cup",
+          "name": "water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Crush the cardamom.</strong> Using a mortar and pestle or the flat side of a chef&#x27;s knife, lightly crush the cardamom pods to crack their shells and expose the fragrant seeds. There is no need to grind them into powder.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Toast the spices.</strong> Place the crushed cardamom, star anise and cinnamon sticks in a dry saucepan over medium-low heat. Toast for 2 minutes, stirring occasionally, until fragrant.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Add the sugar and water.</strong> Add the water, white sugar and brown sugar to the saucepan. Stir until the sugar has dissolved. The total sugar-to-water ratio is 1:1 by volume.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Simmer.</strong> Bring to a gentle simmer and cook for 5 minutes.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Steep.</strong> Remove the saucepan from the heat and let the spices steep in the syrup for 30 minutes.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Strain.</strong> Pour through a fine-mesh sieve to remove the whole spices, shells and seeds.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 7,
+          "text": "<p><strong>Store.</strong> Transfer the cooled syrup to a clean, airtight glass bottle or jar. Refrigerate promptly and use within 3 weeks at most; discard sooner if it develops mold, unexpected cloudiness, bubbling or an off odor.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Make Ahead",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 8,
+          "text": "<p>Prepare the syrup in advance and store refrigerated in a clean, airtight container. Chill before using in cold cocktails.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<p>The classic simple syrup ratio is one part total sugar to one part water by volume. You can use all white sugar, but a 50/50 blend of white and brown sugar adds a beautiful amber color and subtle molasses flavor. Toast the spices gently and avoid scorching them. Lightly cracking the cardamom is enough to expose the aromatic seeds. The yield and nutrition are estimates and depend on evaporation. Allow additional time for cooling if needed. Effort: 2/5. Worth the Mess: 10/10.</p>",
+  "nutrition": {
+    "calories": "35"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2195931736,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/47152acda91da219a696b79c.png"
+}
