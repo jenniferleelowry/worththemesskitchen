@@ -19,19 +19,21 @@
     306
   ],
   "images": {
-    "hero": "/images/wordpress/818456b3a963.png",
-    "heroAlt": "Miso Honey Crock Pot Chicken recipe photo from Worth the Mess Kitchen"
+    "hero": "/images/staging/miso-honey-chicken-closeup.png",
+    "heroAlt": "Miso honey shredded chicken over rice with scallions and sesame",
+    "banner": "/images/staging/miso-honey-chicken-banner.png",
+    "bannerAlt": "Miso honey shredded chicken over rice with scallions and sesame"
   },
   "seo": {
     "title": "Miso Honey Crock Pot Chicken | Worth the Mess Kitchen",
     "description": "A sticky-saucy crock pot chicken with white miso, honey, ginger, and garlic for rice bowls, lettuce cups, or sandwiches.",
-    "socialImage": "/images/wordpress/818456b3a963.png"
+    "socialImage": "/images/staging/miso-honey-chicken-closeup.png"
   },
   "discovery": {
     "id": 402,
     "title": "Miso Honey Crock Pot Chicken",
     "url": "https://worththemesskitchen.com/miso-honey-crock-pot-chicken/",
-    "image": "/images/wordpress/f1a91f41eeb3.png",
+    "image": "/images/staging/miso-honey-chicken-closeup.png",
     "yum": 5,
     "effort": 2,
     "score": "9.0",
