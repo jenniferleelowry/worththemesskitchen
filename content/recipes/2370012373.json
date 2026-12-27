@@ -278,55 +278,55 @@
       "instructions": [
         {
           "uid": 1,
-          "text": "<p><strong>Combine the dry ingredients.</strong> Whisk together flour, ginger, cinnamon, cloves, nutmeg and salt.</p>",
+          "text": "<p>Combine the dry ingredients. Whisk together flour, ginger, cinnamon, cloves, nutmeg and salt.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 2,
-          "text": "<p><strong>Mix butter and sugar.</strong> Beat until smooth, avoiding whipping in too much air. Mix in the molasses and egg until incorporated.</p>",
+          "text": "<p>Mix butter and sugar. Beat until smooth, avoiding whipping in too much air. Mix in the molasses and egg until incorporated.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 3,
-          "text": "<p><strong>Make the dough.</strong> Gradually add the dry ingredients until a stiff, workable dough forms.</p>",
+          "text": "<p>Make the dough. Gradually add the dry ingredients until a stiff, workable dough forms.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 4,
-          "text": "<p><strong>Chill.</strong> Divide into two flattened disks, wrap and refrigerate for at least one hour.</p>",
+          "text": "<p>Chill. Divide into two flattened disks, wrap and refrigerate for at least one hour.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 5,
-          "text": "<p><strong>Roll and cut.</strong> Roll the chilled dough directly on parchment paper to approximately 1/4 inch thick. Use the paper patterns in the accompanying cutting guide to cut the walls and roof panels. Remove scraps without moving the pieces. Cut doors and windows if desired.</p>",
+          "text": "<p>Roll and cut. Roll the chilled dough directly on parchment paper to approximately 1/4 inch thick. Use the paper patterns in the accompanying cutting guide to cut the walls and roof panels. Remove scraps without moving the pieces. Cut doors and windows if desired.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 6,
-          "text": "<p><strong>Chill the cut pieces.</strong> Refrigerate for 15–20 minutes. Preheat the oven to 350°F.</p>",
+          "text": "<p>Chill the cut pieces. Refrigerate for 15–20 minutes. Preheat the oven to 350°F.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 7,
-          "text": "<p><strong>Bake.</strong> Bake 15–20 minutes per batch, or until the pieces are firm with slightly darkened edges. Larger panels may need more time.</p>",
+          "text": "<p>Bake. Bake 15–20 minutes per batch, or until the pieces are firm with slightly darkened edges. Larger panels may need more time.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 8,
-          "text": "<p><strong>Trim while warm.</strong> Set the paper patterns over the baked pieces and carefully trim uneven edges with a straight-edged knife.</p>",
+          "text": "<p>Trim while warm. Set the paper patterns over the baked pieces and carefully trim uneven edges with a straight-edged knife.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 9,
-          "text": "<p><strong>Cool completely.</strong> Cool the gingerbread flat, preferably overnight before assembling.</p>",
+          "text": "<p>Cool completely. Cool the gingerbread flat, preferably overnight before assembling.</p>",
           "image": 0,
           "image_url": ""
         }
@@ -405,7 +405,7 @@
       ]
     }
   ],
-  "notes": "<ul><li>This dough is for sturdy construction panels rather than soft gingerbread cookies.</li><li>No baking powder or baking soda is intentionally included.</li><li>If the dough seems too dry to roll, add water a teaspoon at a time. Keep extra flour to a minimum.</li><li>In a dry high-altitude kitchen, watch the edges and start checking at the shorter baking time.</li><li>Bake similarly sized pieces together so small pieces do not overbake.</li><li>The listed total time covers mixing, chilling and one baking batch only; allow additional time for batches, cooling, assembly and decorating.</li><li>Estimated yield depends on the template sizes, rolling thickness and trimming.</li><li>The proposed formula and timing have not been independently kitchen-tested.</li></ul>\n<p>Effort: 4/5. Worth the Mess: 10/10.</p>",
+  "notes": "<p>This dough is for sturdy construction panels rather than soft gingerbread cookies.No baking powder or baking soda is intentionally included.If the dough seems too dry to roll, add water a teaspoon at a time. Keep extra flour to a minimum.In a dry high-altitude kitchen, watch the edges and start checking at the shorter baking time.Bake similarly sized pieces together so small pieces do not overbake.The listed total time covers mixing, chilling and one baking batch only; allow additional time for batches, cooling, assembly and decorating.Estimated yield depends on the template sizes, rolling thickness and trimming.The proposed formula and timing have not been independently kitchen-tested. Effort: 4/5. Worth the Mess: 10/10.</p>",
   "nutrition": {
     "calories": ""
   },
