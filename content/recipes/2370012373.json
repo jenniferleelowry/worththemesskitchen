@@ -4,15 +4,15 @@
   "pin_image_id": "",
   "pin_image_url": "",
   "pin_image_repin_id": "",
-  "name": "Homemade Gingerbread House Dough & Royal Icing",
-  "summary": "<p>A firm, deeply spiced gingerbread dough designed to retain its shape when baked, paired with stiff royal icing to build a festive six-piece gingerbread cottage. No baking powder or baking soda is needed.</p>",
+  "name": "Lemon Poppyseed Bread",
+  "summary": "<p>A tender, moist lemon poppyseed quick bread made with yellow cake mix, instant lemon pudding, fresh lemon zest and juice. Makes two loaves.</p>",
   "author_display": "disabled",
   "author_name": "Worth the Mess Kitchen",
   "author_link": "",
   "author_bio": "",
   "cost": "",
-  "servings": "1",
-  "servings_unit": "medium-to-large gingerbread house",
+  "servings": "16",
+  "servings_unit": "slices (2 loaves, 8 slices each)",
   "servings_advanced_enabled": "",
   "servings_advanced": {
     "shape": "round",
@@ -22,82 +22,82 @@
     "length": 0,
     "height": 0
   },
-  "prep_time": "20",
+  "prep_time": "10",
   "prep_time_zero": "",
-  "cook_time": "20",
+  "cook_time": "45",
   "cook_time_zero": "",
-  "total_time": "120",
+  "total_time": "55",
   "custom_time": "0",
   "custom_time_zero": "",
   "custom_time_label": "",
   "tags": {
     "course": [
       {
-        "name": "Dessert / Holiday Baking Project"
+        "name": "Breakfast"
+      },
+      {
+        "name": "Brunch"
+      },
+      {
+        "name": "Dessert"
       }
     ],
     "cuisine": [
       {
-        "name": "Christmas baking"
+        "name": "American"
       }
     ],
     "keyword": [
       {
-        "name": "gingerbread house dough"
+        "name": "lemon poppyseed bread"
       },
       {
-        "name": "structural gingerbread"
+        "name": "lemon poppy seed loaf"
       },
       {
-        "name": "construction gingerbread"
+        "name": "cake mix quick bread"
       },
       {
-        "name": "royal icing"
+        "name": "vanilla pudding bread"
       },
       {
-        "name": "homemade gingerbread house"
+        "name": "unglazed lemon loaf"
       }
     ]
   },
   "equipment": [
     {
-      "name": "mixing bowls"
+      "name": "large mixing bowl"
     },
     {
       "name": "electric mixer"
     },
     {
-      "name": "rolling pin"
+      "name": "measuring cups"
     },
     {
-      "name": "parchment paper"
+      "name": "citrus zester"
     },
     {
-      "name": "baking sheets"
+      "name": "juicer"
     },
     {
-      "name": "sharp knife"
+      "name": "two 8 1/2 x 4 1/2-inch loaf pans"
     },
     {
-      "name": "ruler"
-    },
-    {
-      "name": "paper templates"
-    },
-    {
-      "name": "piping bag"
+      "name": "wire rack"
     }
   ],
   "ingredients": [
     {
-      "name": "Structural Gingerbread Dough",
+      "name": "Lemon Poppyseed Bread",
       "uid": 0,
       "ingredients": [
         {
           "uid": 1,
-          "amount": "5",
-          "unit": "cups",
-          "name": "(600 g) all-purpose flour",
+          "amount": "1",
+          "unit": "",
+          "name": "box (15.25 ounces) yellow cake mix",
           "notes": "",
           "converted": {
             "2": {
@@ -109,8 +109,8 @@
         {
           "uid": 2,
           "amount": "1",
-          "unit": "tablespoon",
-          "name": "ground ginger",
+          "unit": "",
+          "name": "box (3.4 ounces) instant lemon (or vanilla) pudding mix",
           "notes": "",
           "converted": {
             "2": {
@@ -121,9 +121,9 @@
         },
         {
           "uid": 3,
-          "amount": "1",
-          "unit": "tablespoon",
-          "name": "ground cinnamon",
+          "amount": "4",
+          "unit": "",
+          "name": "large eggs",
           "notes": "",
           "converted": {
             "2": {
@@ -134,9 +134,9 @@
         },
         {
           "uid": 4,
-          "amount": "1",
-          "unit": "teaspoon",
-          "name": "ground cloves",
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "water",
           "notes": "",
           "converted": {
             "2": {
@@ -147,9 +147,9 @@
         },
         {
           "uid": 5,
-          "amount": "1/2",
-          "unit": "teaspoon",
-          "name": "ground nutmeg",
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "freshly squeezed lemon juice",
           "notes": "",
           "converted": {
             "2": {
@@ -161,8 +161,8 @@
         {
           "uid": 6,
           "amount": "1/2",
-          "unit": "teaspoon",
-          "name": "salt",
+          "unit": "cup",
+          "name": "neutral vegetable oil",
           "notes": "",
           "converted": {
             "2": {
@@ -173,10 +173,10 @@
         },
         {
           "uid": 7,
-          "amount": "3/4",
+          "amount": "1/4",
           "unit": "cup",
-          "name": "unsalted butter",
-          "notes": "softened",
+          "name": "poppy seeds",
+          "notes": "",
           "converted": {
             "2": {
               "amount": "",
@@ -186,9 +186,9 @@
         },
         {
           "uid": 8,
-          "amount": "1",
-          "unit": "cup",
-          "name": "packed dark brown sugar",
+          "amount": "",
+          "unit": "",
+          "name": "Zest of 2 lemons",
           "notes": "",
           "converted": {
             "2": {
@@ -199,9 +199,9 @@
         },
         {
           "uid": 9,
-          "amount": "3/4",
-          "unit": "cup",
-          "name": "unsulfured molasses (not blackstrap)",
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
           "notes": "",
           "converted": {
             "2": {
@@ -213,54 +213,9 @@
         {
           "uid": 10,
           "amount": "1",
-          "unit": "",
-          "name": "large egg",
-          "notes": "",
-          "converted": {
-            "2": {
-              "amount": "",
-              "unit": ""
-            }
-          }
-        }
-      ]
-    },
-    {
-      "name": "Royal Icing",
-      "uid": 1,
-      "ingredients": [
-        {
-          "uid": 11,
-          "amount": "4",
-          "unit": "cups",
-          "name": "powdered sugar",
-          "notes": "",
-          "converted": {
-            "2": {
-              "amount": "",
-              "unit": ""
-            }
-          }
-        },
-        {
-          "uid": 12,
-          "amount": "3",
-          "unit": "tablespoons",
-          "name": "meringue powder",
-          "notes": "",
-          "converted": {
-            "2": {
-              "amount": "",
-              "unit": ""
-            }
-          }
-        },
-        {
-          "uid": 13,
-          "amount": "5",
-          "unit": "",
-          "name": "–6 tablespoons warm water",
-          "notes": "",
+          "unit": "teaspoon",
+          "name": "almond extract (optional",
+          "notes": "for the flavor of the original coconut poppyseed bread)",
           "converted": {
             "2": {
               "amount": "",
@@ -273,145 +228,109 @@
   ],
   "instructions": [
     {
-      "name": "Mix and Shape the Gingerbread",
+      "name": "",
       "uid": 0,
       "instructions": [
         {
           "uid": 1,
-          "text": "<p>Combine the dry ingredients. Whisk together flour, ginger, cinnamon, cloves, nutmeg and salt.</p>",
+          "text": "<p><strong>Prepare the pans.</strong> Preheat the oven to 350°F. Grease two 8 1/2 x 4 1/2-inch loaf pans. If desired, line each with a parchment sling.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 2,
-          "text": "<p>Mix butter and sugar. Beat until smooth, avoiding whipping in too much air. Mix in the molasses and egg until incorporated.</p>",
+          "text": "<p><strong>Mix the batter.</strong> Combine the yellow cake mix, dry instant vanilla pudding mix, eggs, water, lemon juice, oil, poppy seeds, lemon zest, vanilla and optional almond extract in a large mixing bowl. Beat on low until combined, then beat on medium for about 2 minutes.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 3,
-          "text": "<p>Make the dough. Gradually add the dry ingredients until a stiff, workable dough forms.</p>",
+          "text": "<p><strong>Fill the pans.</strong> Divide the batter evenly between the two prepared pans.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 4,
-          "text": "<p>Chill. Divide into two flattened disks, wrap and refrigerate for at least one hour.</p>",
+          "text": "<p><strong>Bake.</strong> Bake for 40–50 minutes, checking at 40 minutes. The loaves are done when the tops spring back lightly and a toothpick inserted in the center comes out clean or with a few moist crumbs.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 5,
-          "text": "<p>Roll and cut. Roll the chilled dough directly on parchment paper to approximately 1/4 inch thick. Use the paper patterns in the accompanying cutting guide to cut the walls and roof panels. Remove scraps without moving the pieces. Cut doors and windows if desired.</p>",
+          "text": "<p><strong>Cool.</strong> Let the loaves cool in their pans for 10–15 minutes, then turn out onto a wire rack.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 6,
-          "text": "<p>Chill the cut pieces. Refrigerate for 15–20 minutes. Preheat the oven to 350°F.</p>",
+          "text": "<p><strong>Slice and serve.</strong> Let the loaves cool further on the rack before slicing with a serrated knife. Serve plain, without any topping.</p>",
           "image": 0,
           "image_url": ""
-        },
+        }
+      ]
+    },
+    {
+      "name": "High-Altitude Adjustment (Suggested, Not Tested)",
+      "uid": 0,
+      "instructions": [
         {
           "uid": 7,
-          "text": "<p>Bake. Bake 15–20 minutes per batch, or until the pieces are firm with slightly darkened edges. Larger panels may need more time.</p>",
+          "text": "<p>For baking at higher elevations, keep all the ingredients above and make these changes:</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 8,
-          "text": "<p>Trim while warm. Set the paper patterns over the baked pieces and carefully trim uneven edges with a straight-edged knife.</p>",
+          "text": "<p>Add 2 tablespoons all-purpose flour to the dry cake and pudding mixes.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 9,
-          "text": "<p>Cool completely. Cool the gingerbread flat, preferably overnight before assembling.</p>",
+          "text": "<p>Increase the water from 3/4 cup to 3/4 cup plus 2 tablespoons; retain the 1/4 cup lemon juice.</p>",
           "image": 0,
           "image_url": ""
-        }
-      ]
-    },
-    {
-      "name": "Make the Royal Icing",
-      "uid": 1,
-      "instructions": [
+        },
         {
           "uid": 10,
-          "text": "<p>Combine powdered sugar, meringue powder and 5 tablespoons of water in a clean bowl.</p>",
+          "text": "<p>Increase the oven temperature to 365°F.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 11,
-          "text": "<p>Beat for 5–7 minutes until stiff peaks form. Add the remaining water sparingly if required. Keep the icing thick enough to hold its shape without running.</p>",
+          "text": "<p>Begin checking for doneness around 35 minutes and continue until a toothpick inserted into the center comes out clean or with a few moist crumbs.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 12,
-          "text": "<p>Transfer to a piping bag, keeping unused icing covered.</p>",
+          "text": "<p>These adjustments are based on the earlier coconut poppyseed bread adaptation. Exact baking time depends on elevation, pan material and cake mix; the lemon version has not been test-baked.</p>",
           "image": 0,
           "image_url": ""
         }
       ]
     },
     {
-      "name": "Assemble and Decorate",
-      "uid": 2,
+      "name": "Make Ahead & Storage",
+      "uid": 1,
       "instructions": [
         {
           "uid": 13,
-          "text": "<p>Decorate walls while laying flat, if desired, and allow decorations to set.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 14,
-          "text": "<p>Pipe icing along the wall edges and join the four walls on a sturdy board or platter. Use cans or mugs to support the pieces while drying.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 15,
-          "text": "<p>Allow the wall assembly to set for approximately 30–60 minutes or until firmly stable.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 16,
-          "text": "<p>Pipe icing along the roof supports and ridge, attach both roof panels and support them until firm.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 17,
-          "text": "<p>Decorate with additional icing, candies or other festive edible decorations.</p>",
-          "image": 0,
-          "image_url": ""
-        }
-      ]
-    },
-    {
-      "name": "Make Ahead",
-      "uid": 3,
-      "instructions": [
-        {
-          "uid": 18,
-          "text": "<p>Bake panels the day before assembly. Store completely cooled pieces flat in a dry, airtight container. Prepare icing just before construction and keep it covered between uses. Allow assembled houses to dry thoroughly before moving.</p>",
+          "text": "<p>Allow loaves to cool completely before wrapping. Store tightly covered at room temperature for up to 2–3 days. For longer storage, freeze the loaves, tightly wrapped, for up to 3 months. Thaw at room temperature.</p>",
           "image": 0,
           "image_url": ""
         }
       ]
     }
   ],
-  "notes": "<p>This dough is for sturdy construction panels rather than soft gingerbread cookies.No baking powder or baking soda is intentionally included.If the dough seems too dry to roll, add water a teaspoon at a time. Keep extra flour to a minimum.In a dry high-altitude kitchen, watch the edges and start checking at the shorter baking time.Bake similarly sized pieces together so small pieces do not overbake.The listed total time covers mixing, chilling and one baking batch only; allow additional time for batches, cooling, assembly and decorating.Estimated yield depends on the template sizes, rolling thickness and trimming.The proposed formula and timing have not been independently kitchen-tested. Effort: 4/5. Worth the Mess: 10/10.</p>",
+  "notes": "<p>Use instant pudding mix, not cook-and-serve pudding. Add the dry mix directly to the batter. The original recipe used coconut cream pudding, 1 cup water and almond extract. This version uses yellow instant vanilla pudding instead of coconut cream pudding. In this lemon adaptation, 1/4 cup of the water is replaced with fresh lemon juice and lemon zest is added; the almond extract is optional so it does not compete with the citrus. The total time excludes cooling. Nutrition and yield are estimates. Effort: 2/5. Worth the Mess: 9/10.</p>",
   "nutrition": {
-    "calories": ""
+    "calories": "225"
   },
   "custom_fields": {},
   "ingredient_links_type": "global",
   "wordpressId": 2370012373,
   "schemaVersion": 1,
-  "image_url": "/images/staging/76b32b4f5e2bce4eb710e1c2.png"
+  "image_url": "/images/staging/9391e921c844fa30bf95f0d1.jpg"
 }
