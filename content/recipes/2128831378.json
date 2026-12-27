@@ -398,37 +398,37 @@
       "instructions": [
         {
           "uid": 1,
-          "text": "<p><strong>Thaw the pastry.</strong> Thaw the puff pastry according to its package instructions, preferably in the refrigerator. Keep it cold until ready to use. Preheat the oven to 400°F and line a baking sheet with parchment paper.</p>",
+          "text": "<p>Thaw the pastry. Thaw the puff pastry according to its package instructions, preferably in the refrigerator. Keep it cold until ready to use. Preheat the oven to 400°F and line a baking sheet with parchment paper.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 2,
-          "text": "<p><strong>Prepare the Dixon sauce.</strong> Warm the chicken stock in a saucepan. In a separate pan, gently heat the oil, add the garlic and whisk in flour, then chile powder. Cook briefly while stirring, avoiding browning or scorching. Gradually whisk in the warm stock, season with oregano, white pepper and salt and gently simmer for about 10 minutes until smooth and pourable. Thin with additional stock if necessary.</p>",
+          "text": "<p>Prepare the Dixon sauce. Warm the chicken stock in a saucepan. In a separate pan, gently heat the oil, add the garlic and whisk in flour, then chile powder. Cook briefly while stirring, avoiding browning or scorching. Gradually whisk in the warm stock, season with oregano, white pepper and salt and gently simmer for about 10 minutes until smooth and pourable. Thin with additional stock if necessary.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 3,
-          "text": "<p><strong>Make the pork filling.</strong> Brown the ground pork in a skillet over medium heat, breaking it into small pieces. Add the onion and cook until softened, then stir in the garlic, green chiles, red chile powder, cumin, oregano, salt and pepper. Stir in the 1/4 cup of prepared Dixon sauce or tomato paste; if using tomato paste, cook it for 1–2 minutes while stirring. Pour in the stock and simmer until the pork is fully cooked and the mixture is moist but no longer wet. Spread on a plate and cool completely.</p>",
+          "text": "<p>Make the pork filling. Brown the ground pork in a skillet over medium heat, breaking it into small pieces. Add the onion and cook until softened, then stir in the garlic, green chiles, red chile powder, cumin, oregano, salt and pepper. Stir in the 1/4 cup of prepared Dixon sauce or tomato paste; if using tomato paste, cook it for 1–2 minutes while stirring. Pour in the stock and simmer until the pork is fully cooked and the mixture is moist but no longer wet. Spread on a plate and cool completely.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 4,
-          "text": "<p><strong>Assemble the empanadas.</strong> Unfold the pastry sheets on a lightly floured surface. Roll each gently into a roughly 12-inch square. Cut six approximately 4-inch circles from each sheet, using scraps if necessary; stack and gently reroll scraps rather than kneading. Place about 1 1/2 to 2 tablespoons of cooled filling in the center of each round. Lightly moisten the edges with water, fold into half-moons, then press and crimp the seams with a fork. Avoid overfilling and keep the pastry cold.</p>",
+          "text": "<p>Assemble the empanadas. Unfold the pastry sheets on a lightly floured surface. Roll each gently into a roughly 12-inch square. Cut six approximately 4-inch circles from each sheet, using scraps if necessary; stack and gently reroll scraps rather than kneading. Place about 1 1/2 to 2 tablespoons of cooled filling in the center of each round. Lightly moisten the edges with water, fold into half-moons, then press and crimp the seams with a fork. Avoid overfilling and keep the pastry cold.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 5,
-          "text": "<p><strong>Bake.</strong> Transfer to the lined baking sheet with space between the pastries. If the pastry has softened, refrigerate for 10–15 minutes. Brush the tops lightly with beaten egg, avoiding the cut edges, and cut a small steam vent. Bake for 20–25 minutes, or until puffed and deeply golden. Follow package oven guidance if it differs.</p>",
+          "text": "<p>Bake. Transfer to the lined baking sheet with space between the pastries. If the pastry has softened, refrigerate for 10–15 minutes. Brush the tops lightly with beaten egg, avoiding the cut edges, and cut a small steam vent. Bake for 20–25 minutes, or until puffed and deeply golden. Follow package oven guidance if it differs.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 6,
-          "text": "<p><strong>Serve.</strong> Arrange the warm empanadas with the Dixon sauce on the side or spoon a little sauce onto each plate. Optional accompaniments include chipotle cabbage slaw, tomatillo salsa or lime crema.</p>",
+          "text": "<p>Serve. Arrange the warm empanadas with the Dixon sauce on the side or spoon a little sauce onto each plate. Optional accompaniments include chipotle cabbage slaw, tomatillo salsa or lime crema.</p>",
           "image": 0,
           "image_url": ""
         }
@@ -447,7 +447,7 @@
       ]
     }
   ],
-  "notes": "<ul><li>Plain mild or medium New Mexican red chile powder can replace Dixon. Avoid chili seasoning blends with added cumin and other spices.</li><li>Fully cool the pork before assembling, keep puff pastry cold and avoid stretching the dough.</li><li>Extra filling can be served in tacos or frozen separately.</li><li>The sauce is intended to be a smooth chile gravy rather than a tomato salsa.</li><li>This is a home-developed, untested adaptation; timing and filling yield may vary.</li><li>Total time excludes thawing the frozen pastry. Allow additional cooling or chilling time as needed.</li></ul>\n<p>Effort: 2/5. Worth the Mess: 10/10.</p>",
+  "notes": "<p>Plain mild or medium New Mexican red chile powder can replace Dixon. Avoid chili seasoning blends with added cumin and other spices.Fully cool the pork before assembling, keep puff pastry cold and avoid stretching the dough.Extra filling can be served in tacos or frozen separately.The sauce is intended to be a smooth chile gravy rather than a tomato salsa.This is a home-developed, untested adaptation; timing and filling yield may vary.Total time excludes thawing the frozen pastry. Allow additional cooling or chilling time as needed. Effort: 2/5. Worth the Mess: 10/10.</p>",
   "nutrition": {
     "calories": ""
   },
