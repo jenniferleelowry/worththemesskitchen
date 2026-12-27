@@ -9,5 +9,7 @@ dist/
 private/
 backups/
 *cookie*
+!content/articles/valentines-day-advent-calendar-fortune-cookies.html
+!content/articles/valentines-day-advent-calendar-fortune-cookies.json
 *.sql
 *.sqlite*
