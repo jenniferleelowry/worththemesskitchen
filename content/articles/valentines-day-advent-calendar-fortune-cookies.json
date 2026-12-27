@@ -22,19 +22,19 @@
     89
   ],
   "images": {
-    "hero": null,
-    "heroAlt": ""
+    "hero": "/images/staging/valentine-fortune-treats.png",
+    "heroAlt": "Pink and golden strawberry fortune cookies on a white plate"
   },
   "seo": {
     "title": "Valentine's Day Fortune Cookies | Worth the Mess Kitchen",
     "description": "Homemade Valentine's Day fortune cookies with sweet messages, crisp edges, and a playful advent-style presentation.",
-    "socialImage": "/images/wordpress/4879d153e44e.jpg"
+    "socialImage": "/images/staging/valentine-fortune-treats.png"
   },
   "discovery": {
     "id": 96,
     "title": "Valentines day advent calendar ‘fortune’ cookies",
     "url": "https://worththemesskitchen.com/valentines-day-advent-calendar-fortune-cookies/",
-    "image": "",
+    "image": "/images/staging/valentine-fortune-treats.png",
     "yum": 5,
     "effort": 2,
     "score": "9.0",
