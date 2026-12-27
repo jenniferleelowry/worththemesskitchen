@@ -23,7 +23,9 @@
   ],
   "images": {
     "hero": "/images/wordpress/94fc94fc95f7.png",
-    "heroAlt": "Sweet Potato Bisque recipe photo from Worth the Mess Kitchen"
+    "heroAlt": "Sweet Potato Bisque recipe photo from Worth the Mess Kitchen",
+    "banner": "/images/staging/sweet-potato-bisque-banner.jpg",
+    "bannerAlt": "Sweet potato bisque with cream and chopped chives"
   },
   "seo": {
     "title": "Sweet Potato Bisque - Worth the Mess Kitchen",
