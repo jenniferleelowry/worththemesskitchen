@@ -1,0 +1,351 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Cranberry Orange Walnut Bread",
+  "summary": "<p>A festive quick bread with tart cranberries, fresh orange zest and crunchy walnuts, adapted for high-altitude baking. Makes one loaf (10 slices).</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "10",
+  "servings_unit": "slices",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "15",
+  "prep_time_zero": "",
+  "cook_time": "45",
+  "cook_time_zero": "",
+  "total_time": "60",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Breakfast"
+      },
+      {
+        "name": "Snack"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "American"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "cranberry nut bread"
+      },
+      {
+        "name": "cranberry orange bread"
+      },
+      {
+        "name": "holiday quick bread"
+      },
+      {
+        "name": "high altitude baking"
+      },
+      {
+        "name": "walnut bread"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "9 x 5-inch loaf pan"
+    },
+    {
+      "name": "mixing bowls"
+    },
+    {
+      "name": "whisk"
+    },
+    {
+      "name": "spatula"
+    },
+    {
+      "name": "wire rack"
+    },
+    {
+      "name": "citrus zester"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "Dry Ingredients",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "2 1/4",
+          "unit": "cups",
+          "name": "all-purpose flour",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "plus 2 tablespoons granulated sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "3/4",
+          "unit": "teaspoon",
+          "name": "baking powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "baking soda",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wet Ingredients",
+      "uid": 1,
+      "ingredients": [
+        {
+          "uid": 6,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "unsalted butter",
+          "notes": "melted and slightly cooled",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "",
+          "name": "large egg",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "plus 2 tablespoons orange juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "finely grated orange zest",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fruit and Nuts",
+      "uid": 2,
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "1 1/2",
+          "unit": "cups",
+          "name": "fresh or frozen cranberries",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 12,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "chopped walnuts or pecans",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 13,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "coarse sugar",
+          "notes": "optional, for topping",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Prepare the pan.</strong> Preheat the oven to 365°F. Grease a 9 x 5-inch loaf pan and line it with parchment paper if desired.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Combine the dry ingredients.</strong> Whisk together the flour, granulated sugar, baking powder, baking soda and salt in a large bowl.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Mix the wet ingredients.</strong> In a separate bowl, whisk the melted butter, egg, orange juice, orange zest and vanilla until combined.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Make the batter.</strong> Pour the wet ingredients into the dry ingredients and gently fold until nearly combined. Avoid beating the batter; a few streaks of flour are fine at this stage.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Fold in the fruit and nuts.</strong> Add the cranberries and chopped walnuts, folding just until evenly distributed and no dry flour remains. If using frozen cranberries, add them directly from the freezer.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Fill the loaf pan.</strong> Transfer the batter to the prepared pan and gently smooth the top. Sprinkle with coarse sugar if desired for a lightly crunchy crust.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 7,
+          "text": "<p><strong>Bake the bread.</strong> Bake for 40–50 minutes, checking at 40 minutes. The loaf is ready when a toothpick inserted into the center comes out clean or with a few moist crumbs rather than wet batter. Tent loosely with foil if the top browns too quickly.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 8,
+          "text": "<p><strong>Cool and slice.</strong> Let the bread cool in the pan for 10–15 minutes before transferring to a wire rack. Cool before slicing for a neater crumb.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Make Ahead",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 9,
+          "text": "<p>Bake the loaf a day ahead, cool completely and wrap tightly. Store at room temperature for up to 3 days, or freeze well wrapped for up to 3 months. Thaw at room temperature before serving.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<ul><li>Calories are estimated per slice for 10 equal slices, using walnuts and excluding the optional coarse sugar. Cooling time is additional to the listed total time.</li><li>These quantities are the high-altitude version intended for approximately 8,000 feet, such as Buena Vista, Colorado. They are not a separately validated sea-level formula.</li><li>Pecans can replace walnuts in equal quantities.</li><li>Frozen cranberries may slightly extend the baking time.</li><li>No glaze is required. The optional coarse sugar adds texture without a drizzle.</li></ul>",
+  "nutrition": {
+    "calories": "280"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2874816318,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/d031aec1fb53deac3cbad722.jpg"
+}
