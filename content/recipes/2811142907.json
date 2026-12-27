@@ -1,0 +1,336 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Lemon Poppyseed Bread",
+  "summary": "<p>A tender, moist lemon poppyseed quick bread made with yellow cake mix, instant vanilla pudding, fresh lemon zest and juice. Makes two loaves.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "16",
+  "servings_unit": "slices (2 loaves, 8 slices each)",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "10",
+  "prep_time_zero": "",
+  "cook_time": "45",
+  "cook_time_zero": "",
+  "total_time": "55",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Breakfast"
+      },
+      {
+        "name": "Brunch"
+      },
+      {
+        "name": "Dessert"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "American"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "lemon poppyseed bread"
+      },
+      {
+        "name": "lemon poppy seed loaf"
+      },
+      {
+        "name": "cake mix quick bread"
+      },
+      {
+        "name": "vanilla pudding bread"
+      },
+      {
+        "name": "unglazed lemon loaf"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "large mixing bowl"
+    },
+    {
+      "name": "electric mixer"
+    },
+    {
+      "name": "measuring cups"
+    },
+    {
+      "name": "citrus zester"
+    },
+    {
+      "name": "juicer"
+    },
+    {
+      "name": "two 8 1/2 x 4 1/2-inch loaf pans"
+    },
+    {
+      "name": "wire rack"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "Lemon Poppyseed Bread",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "",
+          "name": "box (15.25 ounces) yellow cake mix",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "",
+          "name": "box (3.4 ounces) instant lemon or vanilla pudding mix",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "4",
+          "unit": "",
+          "name": "large eggs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "freshly squeezed lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "neutral vegetable oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "poppy seeds",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "",
+          "unit": "",
+          "name": "Zest of 2 lemons",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 10,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "almond extract (optional",
+          "notes": "for the flavor of the original coconut poppyseed bread)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Prepare the pans.</strong> Preheat the oven to 350°F. Grease two 8 1/2 x 4 1/2-inch loaf pans. If desired, line each with a parchment sling.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Mix the batter.</strong> Combine the yellow cake mix, dry instant vanilla or lemon pudding mix, eggs, water, lemon juice, oil, poppy seeds, lemon zest, vanilla and optional almond extract in a large mixing bowl. Beat on low until combined, then beat on medium for about 2 minutes.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Fill the pans.</strong> Divide the batter evenly between the two prepared pans.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Bake.</strong> Bake for 40–50 minutes, checking at 40 minutes. The loaves are done when the tops spring back lightly and a toothpick inserted in the center comes out clean or with a few moist crumbs.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Cool.</strong> Let the loaves cool in their pans for 10–15 minutes, then turn out onto a wire rack.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Slice and serve.</strong> Let the loaves cool further on the rack before slicing with a serrated knife. Serve plain, without any topping.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "High-Altitude Adjustment (Suggested, Not Tested)",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 7,
+          "text": "<p>For baking at higher elevations, keep all the ingredients above and make these changes:</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 8,
+          "text": "<p>Add 2 tablespoons all-purpose flour to the dry cake and pudding mixes.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 9,
+          "text": "<p>Increase the water from 3/4 cup to 3/4 cup plus 2 tablespoons; retain the 1/4 cup lemon juice.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 10,
+          "text": "<p>Increase the oven temperature to 365°F.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 11,
+          "text": "<p>Begin checking for doneness around 35 minutes and continue until a toothpick inserted into the center comes out clean or with a few moist crumbs.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 12,
+          "text": "<p>These adjustments are based on the earlier coconut poppyseed bread adaptation. Exact baking time depends on elevation, pan material and cake mix; the lemon version has not been test-baked.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Make Ahead & Storage",
+      "uid": 1,
+      "instructions": [
+        {
+          "uid": 13,
+          "text": "<p>Allow loaves to cool completely before wrapping. Store tightly covered at room temperature for up to 2–3 days. For longer storage, freeze the loaves, tightly wrapped, for up to 3 months. Thaw at room temperature.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<p>Use instant pudding mix, not cook-and-serve pudding. Add the dry mix directly to the batter. The original recipe used coconut cream pudding, 1 cup water and almond extract. This version uses yellow instant vanilla pudding instead of coconut cream pudding. In this lemon adaptation, 1/4 cup of the water is replaced with fresh lemon juice and lemon zest is added; the almond extract is optional so it does not compete with the citrus. The total time excludes cooling. Nutrition and yield are estimates. Effort: 2/5. Worth the Mess: 9/10.</p>",
+  "nutrition": {
+    "calories": "225"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2811142907,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/9391e921c844fa30bf95f0d1.jpg"
+}
