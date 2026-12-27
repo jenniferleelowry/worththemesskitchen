@@ -21,19 +21,19 @@
     299
   ],
   "images": {
-    "hero": "/images/wordpress/1680ac1b0157.png",
-    "heroAlt": "Late-Summer Blackberry Cobbler recipe photo from Worth the Mess Kitchen"
+    "hero": "/images/staging/blackberry-cobbler-with-ice-cream.jpg",
+    "heroAlt": "Blackberry cobbler with a scoop of vanilla ice cream"
   },
   "seo": {
     "title": "Late-Summer Blackberry Cobbler | Worth the Mess Kitchen",
     "description": "A small-batch blackberry cobbler with jammy berries, lemon, crisp sugar edges, and a biscuit-style topping.",
-    "socialImage": "/images/wordpress/1680ac1b0157.png"
+    "socialImage": "/images/staging/blackberry-cobbler-with-ice-cream.jpg"
   },
   "discovery": {
     "id": 375,
     "title": "Late-Summer Blackberry Cobbler",
     "url": "https://worththemesskitchen.com/late-summer-blackberry-cobbler/",
-    "image": "/images/wordpress/59bfdb464027.png",
+    "image": "/images/staging/blackberry-cobbler-with-ice-cream.jpg",
     "yum": 5,
     "effort": 2,
     "score": "9.0",
