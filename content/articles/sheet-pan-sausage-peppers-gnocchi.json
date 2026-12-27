@@ -23,19 +23,19 @@
     438
   ],
   "images": {
-    "hero": null,
-    "heroAlt": ""
+    "hero": "/images/staging/sausage-peppers-gnocchi-closeup.png",
+    "heroAlt": "Roasted gnocchi, sausage, peppers and red onion with Parmesan"
   },
   "seo": {
     "title": "Sheet-Pan Sausage, Peppers & Gnocchi | Worth the Mess Kitchen",
     "description": "Make sheet pan sausage, peppers, and gnocchi with crisp edges, sweet peppers, and a low-effort weeknight dinner method.",
-    "socialImage": ""
+    "socialImage": "/images/staging/sausage-peppers-gnocchi-closeup.png"
   },
   "discovery": {
     "id": 440,
     "title": "Sheet-Pan Sausage, Peppers & Gnocchi",
     "url": "https://worththemesskitchen.com/sheet-pan-sausage-peppers-gnocchi/",
-    "image": "",
+    "image": "/images/staging/sausage-peppers-gnocchi-closeup.png",
     "yum": 5,
     "effort": 2,
     "score": "9.0",
