@@ -4,15 +4,15 @@
   "pin_image_id": "",
   "pin_image_url": "",
   "pin_image_repin_id": "",
-  "name": "Lemon Poppyseed Bread",
-  "summary": "<p>A tender, moist lemon poppyseed quick bread made with yellow cake mix, instant lemon pudding, fresh lemon zest and juice. Makes two loaves.</p>",
+  "name": "Cranberry Orange Walnut Bread",
+  "summary": "<p>A festive quick bread with tart cranberries, fresh orange zest and crunchy walnuts, adapted for high-altitude baking. Makes one loaf (10 slices).</p>",
   "author_display": "disabled",
   "author_name": "Worth the Mess Kitchen",
   "author_link": "",
   "author_bio": "",
   "cost": "",
-  "servings": "16",
-  "servings_unit": "slices (2 loaves, 8 slices each)",
+  "servings": "10",
+  "servings_unit": "slices",
   "servings_advanced_enabled": "",
   "servings_advanced": {
     "shape": "round",
@@ -22,11 +22,11 @@
     "length": 0,
     "height": 0
   },
-  "prep_time": "10",
+  "prep_time": "15",
   "prep_time_zero": "",
   "cook_time": "45",
   "cook_time_zero": "",
-  "total_time": "55",
+  "total_time": "60",
   "custom_time": "0",
   "custom_time_zero": "",
   "custom_time_label": "",
@@ -36,10 +36,7 @@
         "name": "Breakfast"
       },
       {
-        "name": "Brunch"
-      },
-      {
-        "name": "Dessert"
+        "name": "Snack"
       }
     ],
     "cuisine": [
@@ -49,55 +46,52 @@
     ],
     "keyword": [
       {
-        "name": "lemon poppyseed bread"
+        "name": "cranberry nut bread"
       },
       {
-        "name": "lemon poppy seed loaf"
+        "name": "cranberry orange bread"
       },
       {
-        "name": "cake mix quick bread"
+        "name": "holiday quick bread"
       },
       {
-        "name": "vanilla pudding bread"
+        "name": "high altitude baking"
       },
       {
-        "name": "unglazed lemon loaf"
+        "name": "walnut bread"
       }
     ]
   },
   "equipment": [
     {
-      "name": "large mixing bowl"
+      "name": "9 x 5-inch loaf pan"
     },
     {
-      "name": "electric mixer"
+      "name": "mixing bowls"
     },
     {
-      "name": "measuring cups"
+      "name": "whisk"
     },
     {
-      "name": "citrus zester"
-    },
-    {
-      "name": "juicer"
-    },
-    {
-      "name": "two 8 1/2 x 4 1/2-inch loaf pans"
+      "name": "spatula"
     },
     {
       "name": "wire rack"
+    },
+    {
+      "name": "citrus zester"
     }
   ],
   "ingredients": [
     {
-      "name": "Lemon Poppyseed Bread",
+      "name": "Dry Ingredients",
       "uid": 0,
       "ingredients": [
         {
           "uid": 1,
-          "amount": "1",
-          "unit": "",
-          "name": "box (15.25 ounces) yellow cake mix",
+          "amount": "2 1/4",
+          "unit": "cups",
+          "name": "all-purpose flour",
           "notes": "",
           "converted": {
             "2": {
@@ -108,9 +102,9 @@
         },
         {
           "uid": 2,
-          "amount": "1",
-          "unit": "",
-          "name": "box (3.4 ounces) instant lemon (or vanilla) pudding mix",
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "plus 2 tablespoons granulated sugar",
           "notes": "",
           "converted": {
             "2": {
@@ -121,9 +115,9 @@
         },
         {
           "uid": 3,
-          "amount": "4",
-          "unit": "",
-          "name": "large eggs",
+          "amount": "3/4",
+          "unit": "teaspoon",
+          "name": "baking powder",
           "notes": "",
           "converted": {
             "2": {
@@ -134,9 +128,9 @@
         },
         {
           "uid": 4,
-          "amount": "3/4",
-          "unit": "cup",
-          "name": "water",
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "baking soda",
           "notes": "",
           "converted": {
             "2": {
@@ -147,9 +141,9 @@
         },
         {
           "uid": 5,
-          "amount": "1/4",
-          "unit": "cup",
-          "name": "freshly squeezed lemon juice",
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "salt",
           "notes": "",
           "converted": {
             "2": {
@@ -157,13 +151,19 @@
               "unit": ""
             }
           }
-        },
+        }
+      ]
+    },
+    {
+      "name": "Wet Ingredients",
+      "uid": 1,
+      "ingredients": [
         {
           "uid": 6,
-          "amount": "1/2",
+          "amount": "1/4",
           "unit": "cup",
-          "name": "neutral vegetable oil",
-          "notes": "",
+          "name": "unsalted butter",
+          "notes": "melted and slightly cooled",
           "converted": {
             "2": {
               "amount": "",
@@ -173,9 +173,9 @@
         },
         {
           "uid": 7,
-          "amount": "1/4",
-          "unit": "cup",
-          "name": "poppy seeds",
+          "amount": "1",
+          "unit": "",
+          "name": "large egg",
           "notes": "",
           "converted": {
             "2": {
@@ -186,9 +186,9 @@
         },
         {
           "uid": 8,
-          "amount": "",
-          "unit": "",
-          "name": "Zest of 2 lemons",
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "plus 2 tablespoons orange juice",
           "notes": "",
           "converted": {
             "2": {
@@ -200,8 +200,8 @@
         {
           "uid": 9,
           "amount": "1",
-          "unit": "teaspoon",
-          "name": "vanilla extract",
+          "unit": "tablespoon",
+          "name": "finely grated orange zest",
           "notes": "",
           "converted": {
             "2": {
@@ -214,8 +214,53 @@
           "uid": 10,
           "amount": "1",
           "unit": "teaspoon",
-          "name": "almond extract (optional",
-          "notes": "for the flavor of the original coconut poppyseed bread)",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fruit and Nuts",
+      "uid": 2,
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "1 1/2",
+          "unit": "cups",
+          "name": "fresh or frozen cranberries",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 12,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "chopped walnuts or pecans",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 13,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "coarse sugar",
+          "notes": "optional, for topping",
           "converted": {
             "2": {
               "amount": "",
@@ -233,104 +278,74 @@
       "instructions": [
         {
           "uid": 1,
-          "text": "<p><strong>Prepare the pans.</strong> Preheat the oven to 350°F. Grease two 8 1/2 x 4 1/2-inch loaf pans. If desired, line each with a parchment sling.</p>",
+          "text": "<p><strong>Prepare the pan.</strong> Preheat the oven to 365°F. Grease a 9 x 5-inch loaf pan and line it with parchment paper if desired.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 2,
-          "text": "<p><strong>Mix the batter.</strong> Combine the yellow cake mix, dry instant vanilla pudding mix, eggs, water, lemon juice, oil, poppy seeds, lemon zest, vanilla and optional almond extract in a large mixing bowl. Beat on low until combined, then beat on medium for about 2 minutes.</p>",
+          "text": "<p><strong>Combine the dry ingredients.</strong> Whisk together the flour, granulated sugar, baking powder, baking soda and salt in a large bowl.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 3,
-          "text": "<p><strong>Fill the pans.</strong> Divide the batter evenly between the two prepared pans.</p>",
+          "text": "<p><strong>Mix the wet ingredients.</strong> In a separate bowl, whisk the melted butter, egg, orange juice, orange zest and vanilla until combined.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 4,
-          "text": "<p><strong>Bake.</strong> Bake for 40–50 minutes, checking at 40 minutes. The loaves are done when the tops spring back lightly and a toothpick inserted in the center comes out clean or with a few moist crumbs.</p>",
+          "text": "<p><strong>Make the batter.</strong> Pour the wet ingredients into the dry ingredients and gently fold until nearly combined. Avoid beating the batter; a few streaks of flour are fine at this stage.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 5,
-          "text": "<p><strong>Cool.</strong> Let the loaves cool in their pans for 10–15 minutes, then turn out onto a wire rack.</p>",
+          "text": "<p><strong>Fold in the fruit and nuts.</strong> Add the cranberries and chopped walnuts, folding just until evenly distributed and no dry flour remains. If using frozen cranberries, add them directly from the freezer.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 6,
-          "text": "<p><strong>Slice and serve.</strong> Let the loaves cool further on the rack before slicing with a serrated knife. Serve plain, without any topping.</p>",
+          "text": "<p><strong>Fill the loaf pan.</strong> Transfer the batter to the prepared pan and gently smooth the top. Sprinkle with coarse sugar if desired for a lightly crunchy crust.</p>",
           "image": 0,
           "image_url": ""
-        }
-      ]
-    },
-    {
-      "name": "High-Altitude Adjustment (Suggested, Not Tested)",
-      "uid": 0,
-      "instructions": [
+        },
         {
           "uid": 7,
-          "text": "<p>For baking at higher elevations, keep all the ingredients above and make these changes:</p>",
+          "text": "<p><strong>Bake the bread.</strong> Bake for 40–50 minutes, checking at 40 minutes. The loaf is ready when a toothpick inserted into the center comes out clean or with a few moist crumbs rather than wet batter. Tent loosely with foil if the top browns too quickly.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 8,
-          "text": "<p>Add 2 tablespoons all-purpose flour to the dry cake and pudding mixes.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 9,
-          "text": "<p>Increase the water from 3/4 cup to 3/4 cup plus 2 tablespoons; retain the 1/4 cup lemon juice.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 10,
-          "text": "<p>Increase the oven temperature to 365°F.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 11,
-          "text": "<p>Begin checking for doneness around 35 minutes and continue until a toothpick inserted into the center comes out clean or with a few moist crumbs.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 12,
-          "text": "<p>These adjustments are based on the earlier coconut poppyseed bread adaptation. Exact baking time depends on elevation, pan material and cake mix; the lemon version has not been test-baked.</p>",
+          "text": "<p><strong>Cool and slice.</strong> Let the bread cool in the pan for 10–15 minutes before transferring to a wire rack. Cool before slicing for a neater crumb.</p>",
           "image": 0,
           "image_url": ""
         }
       ]
     },
     {
-      "name": "Make Ahead & Storage",
-      "uid": 1,
+      "name": "Make Ahead",
+      "uid": 0,
       "instructions": [
         {
-          "uid": 13,
-          "text": "<p>Allow loaves to cool completely before wrapping. Store tightly covered at room temperature for up to 2–3 days. For longer storage, freeze the loaves, tightly wrapped, for up to 3 months. Thaw at room temperature.</p>",
+          "uid": 9,
+          "text": "<p>Bake the loaf a day ahead, cool completely and wrap tightly. Store at room temperature for up to 3 days, or freeze well wrapped for up to 3 months. Thaw at room temperature before serving.</p>",
           "image": 0,
           "image_url": ""
         }
       ]
     }
   ],
-  "notes": "<p>Use instant pudding mix, not cook-and-serve pudding. Add the dry mix directly to the batter. The original recipe used coconut cream pudding, 1 cup water and almond extract. This version uses yellow instant vanilla pudding instead of coconut cream pudding. In this lemon adaptation, 1/4 cup of the water is replaced with fresh lemon juice and lemon zest is added; the almond extract is optional so it does not compete with the citrus. The total time excludes cooling. Nutrition and yield are estimates. Effort: 2/5. Worth the Mess: 9/10.</p>",
+  "notes": "<ul><li>Calories are estimated per slice for 10 equal slices, using walnuts and excluding the optional coarse sugar. Cooling time is additional to the listed total time.</li><li>These quantities are the high-altitude version intended for approximately 8,000 feet, such as Buena Vista, Colorado. They are not a separately validated sea-level formula.</li><li>Pecans can replace walnuts in equal quantities.</li><li>Frozen cranberries may slightly extend the baking time.</li><li>No glaze is required. The optional coarse sugar adds texture without a drizzle.</li></ul>",
   "nutrition": {
-    "calories": "225"
+    "calories": "280"
   },
   "custom_fields": {},
   "ingredient_links_type": "global",
   "wordpressId": 2370012373,
   "schemaVersion": 1,
-  "image_url": "/images/staging/9391e921c844fa30bf95f0d1.jpg"
+  "image_url": "/images/staging/d031aec1fb53deac3cbad722.jpg"
 }

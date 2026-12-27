@@ -2,30 +2,35 @@
   "schemaVersion": 1,
   "wordpressId": 2370012373,
   "slug": "homemade-gingerbread-house-dough-royal-icing",
-  "title": "Lemon Poppyseed Bread",
+  "title": "Cranberry Orange Walnut Bread",
   "date": "2026-12-23T13:44:03",
-  "modified": "2026-12-27T13:06:09",
+  "modified": "2026-12-27T13:22:27",
   "originalUrl": "https://www.worththemesskitchen.com/homemade-gingerbread-house-dough-royal-icing/",
-  "categories": [],
+  "categories": [
+    359,
+    100
+  ],
   "tags": [
     1512,
     1511,
     1520,
-    1085
+    1085,
+    1189,
+    1510
   ],
   "recipeIds": [
     2370012373
   ],
   "images": {
-    "hero": "/images/staging/9391e921c844fa30bf95f0d1.jpg",
-    "heroAlt": "Lemon Poppyseed Bread"
+    "hero": "/images/staging/d031aec1fb53deac3cbad722.jpg",
+    "heroAlt": "Cranberry Orange Walnut Bread"
   },
   "seo": {
-    "title": "Lemon Poppyseed Bread - Worth the Mess Kitchen",
-    "description": "A tender, moist lemon poppyseed quick bread made with yellow cake mix, instant lemon pudding, fresh lemon zest and juice.",
-    "socialImage": "/images/staging/9391e921c844fa30bf95f0d1.jpg",
-    "focusKeyphrase": ""
+    "title": "Cranberry Orange Walnut Bread - Worth the Mess Kitchen",
+    "description": "A festive quick bread with tart cranberries, fresh orange zest and crunchy walnuts, adapted for high-altitude baking.",
+    "socialImage": "/images/staging/d031aec1fb53deac3cbad722.jpg",
+    "focusKeyphrase": "cranberry orange walnut bread"
   },
   "author": "Jennifer",
-  "excerpt": "<p>A tender, moist lemon poppyseed quick bread made with yellow cake mix, instant lemon pudding, fresh lemon zest and juice. Makes two loaves.</p>"
+  "excerpt": "<p>A festive quick bread with tart cranberries, fresh orange zest and crunchy walnuts, adapted for high-altitude baking. Makes one loaf (10 slices).</p>"
 }
