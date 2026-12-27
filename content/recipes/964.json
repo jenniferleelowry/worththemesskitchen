@@ -1,6 +1,6 @@
 {
   "name": "Five Stages of Grief Brownie Sundae",
-  "summary": "<p>Denial. Anger. Bargaining. Depression. Dessert.</p>\n<p>The Five Stages of Grief Brownie Sundae starts with a warm, fudgy brownie and proceeds logically through vanilla ice cream, salted hot fudge, whipped cream, and toasted peanuts.</p>\n<p>Therapeutic claims have not been evaluated by anyone, but the evidence looks promising.</p>",
+  "summary": "<p>A warm, fudgy brownie topped with vanilla ice cream, salted hot fudge, whipped cream, and toasted peanuts. This comforting brownie sundae is a small kindness to make for yourself or share with someone who is grieving.</p>",
   "type": "food",
   "servings": "8",
   "servings_unit": "servings",
@@ -76,18 +76,6 @@
         "filter": "raw"
       },
       {
-        "term_id": 1184,
-        "name": "election night dessert",
-        "slug": "election-night-dessert",
-        "term_group": 0,
-        "term_taxonomy_id": 1184,
-        "taxonomy": "wprm_keyword",
-        "description": "",
-        "parent": 0,
-        "count": 2,
-        "filter": "raw"
-      },
-      {
         "term_id": 1262,
         "name": "hot fudge brownie",
         "slug": "hot-fudge-brownie",
@@ -110,6 +98,14 @@
         "parent": 0,
         "count": 1,
         "filter": "raw"
+      },
+      {
+        "name": "grief brownie",
+        "slug": "grief-brownie"
+      },
+      {
+        "name": "grief brownie sundae",
+        "slug": "grief-brownie-sundae"
       }
     ]
   },

@@ -8,18 +8,19 @@
   "originalUrl": "https://worththemesskitchen.com/five-stages-of-grief-brownie-sundae/",
   "categories": [
     98,
-    100,
-    1213
+    100
   ],
   "tags": [
     1269,
     1266,
     1268,
-    1229,
     1187,
-    1148,
     1270,
-    1267
+    1267,
+    1488,
+    1543,
+    1544,
+    1545
   ],
   "recipeIds": [
     964
@@ -29,9 +30,10 @@
     "heroAlt": "Five Stages of Grief Brownie Sundae recipe photo from Worth the Mess Kitchen"
   },
   "seo": {
-    "title": "Five Stages of Grief Brownie Sundae - Worth the Mess Kitchen",
-    "description": "Build a brownie sundae with a warm, fudgy brownie and indulgent toppings. A playful election-night dessert for winners, losers, and chocolate lovers.",
-    "socialImage": "/images/wordpress/20ce19f1039c.png"
+    "title": "Five Stages of Grief Brownie Sundae | Comfort Dessert",
+    "description": "A comforting grief brownie sundae with warm fudgy brownies, vanilla ice cream and salted hot fudge. Make one for yourself or share with someone you love.",
+    "socialImage": "/images/wordpress/20ce19f1039c.png",
+    "focusKeyphrase": "grief brownie sundae"
   },
   "discovery": {
     "id": 966,
@@ -43,12 +45,11 @@
     "score": "10.0",
     "time": "",
     "tags": [
-      "election-night",
       "comfort-food",
       "make-ahead",
       "vegetarian"
     ]
   },
-  "excerpt": "<p>Denial. Anger. Bargaining. Depression. Dessert.</p>\n<p>The Five Stages of Grief Brownie Sundae starts with a warm, fudgy brownie and proceeds logically through vanilla ice cream, salted hot fudge, whipped cream, and toasted peanuts.</p>\n<p>Therapeutic </p>\n",
+  "excerpt": "<p>A warm, fudgy brownie sundae with vanilla ice cream and salted hot fudge—a small comfort to make for yourself or share with someone who is grieving.</p>",
   "author": "Jennifer"
 }
