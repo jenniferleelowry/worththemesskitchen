@@ -22,19 +22,19 @@
     416
   ],
   "images": {
-    "hero": "/images/wordpress/b34413e9c562.png",
-    "heroAlt": "15-Minute Beef & Broccoli recipe photo from Worth the Mess Kitchen"
+    "hero": "/images/staging/beef-broccoli-rice.png",
+    "heroAlt": "Beef and broccoli over rice with sesame and scallions"
   },
   "seo": {
     "title": "15-Minute Beef & Broccoli | Worth the Mess Kitchen",
     "description": "Make 15-minute beef and broccoli with tender beef, crisp broccoli, rice, and a fast sweet-savory sauce for a better-than-takeout dinner.",
-    "socialImage": "/images/wordpress/b34413e9c562.png"
+    "socialImage": "/images/staging/beef-broccoli-rice.png"
   },
   "discovery": {
     "id": 418,
     "title": "15-Minute Beef & Broccoli",
     "url": "https://worththemesskitchen.com/15-minute-beef-broccoli/",
-    "image": "/images/wordpress/d601c13d90da.png",
+    "image": "/images/staging/beef-broccoli-rice.png",
     "yum": 5,
     "effort": 2,
     "score": "9.0",
