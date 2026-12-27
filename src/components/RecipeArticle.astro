@@ -7,7 +7,7 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
 ---
 <Base title={post.seo.title||post.title} description={post.seo.description} socialImage={post.images.hero} schema={printView?null:schema} bodyClass={printView?"recipe-page print-page":"recipe-page"}>
 {printView&&<div class="print-toolbar"><button onclick="window.print()">Print this recipe</button><a href={base('/'+post.slug+'/')}>Back to recipe</a></div>}<article class="recipe-article">
-{post.images.hero&&<img class="hero" src={base(post.images.hero)} alt={post.images.heroAlt||post.title}/>}
+{(post.images.banner||post.images.hero)&&<img class="hero" src={base(post.images.banner||post.images.hero)} alt={post.images.bannerAlt||post.images.heroAlt||post.title}/>}
 <div class="article-panel"><div class="article-actions"><a href="#recipe">↓ Jump to Recipe</a><a href={base(`/print/${post.slug}/`)}>Print Recipe</a></div>
 <div class="story" set:html={parts.before}/>
 <div id="recipe">{cards.map((r,index)=><section class="recipe-card">

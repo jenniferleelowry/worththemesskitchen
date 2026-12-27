@@ -28,7 +28,9 @@
   ],
   "images": {
     "hero": "/images/wordpress/20ce19f1039c.png",
-    "heroAlt": "Five Stages of Grief Brownie Sundae recipe photo from Worth the Mess Kitchen"
+    "heroAlt": "Five Stages of Grief Brownie Sundae recipe photo from Worth the Mess Kitchen",
+    "banner": "/images/staging/grief-brownie-sundae-banner.jpg",
+    "bannerAlt": "Brownie sundae with chocolate sauce, whipped cream and nuts"
   },
   "seo": {
     "title": "Five Stages of Grief Brownie Sundae | Comfort Dessert",
