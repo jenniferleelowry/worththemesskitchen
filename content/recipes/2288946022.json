@@ -1,0 +1,228 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "The Cardamom Sour",
+  "summary": "<p>A winter twist on the classic whiskey sour, with bourbon, fresh lemon juice, homemade cardamom and brown sugar simple syrup, and a silky foam finished with star anise and aromatic bitters. Inspired by the Tennessee Pass Cookhouse in Colorado.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "1",
+  "servings_unit": "cocktail",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "5",
+  "prep_time_zero": "",
+  "cook_time": "0",
+  "cook_time_zero": "",
+  "total_time": "5",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Cocktails & Drinks"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "American"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "cardamom sour"
+      },
+      {
+        "name": "cardamom whiskey sour"
+      },
+      {
+        "name": "bourbon cocktail"
+      },
+      {
+        "name": "winter cocktail"
+      },
+      {
+        "name": "spiced simple syrup"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "cocktail shaker"
+    },
+    {
+      "name": "jigger"
+    },
+    {
+      "name": "fine-mesh strainer"
+    },
+    {
+      "name": "rocks glass or short-stemmed snifter"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "2",
+          "unit": "ounces",
+          "name": "bourbon whiskey",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "3/4",
+          "unit": "ounce",
+          "name": "freshly squeezed lemon juice",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "3/4",
+          "unit": "ounce",
+          "name": "Cardamom & Spiced Brown Sugar Simple Syrup",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "1/2",
+          "unit": "ounce",
+          "name": "pasteurized egg white (optional",
+          "notes": "for foam)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "",
+          "unit": "",
+          "name": "Ice",
+          "notes": "for shaking",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Garnish",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "",
+          "name": "whole star anise",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "3",
+          "unit": "",
+          "name": "drops Angostura aromatic bitters",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Combine the ingredients.</strong> Add the bourbon, lemon juice, cardamom simple syrup and optional pasteurized egg white to a cocktail shaker.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Dry shake.</strong> If using egg white, shake vigorously without ice for about 15 seconds to develop a silky foam. If omitting the egg white, skip this step.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Shake with ice.</strong> Add ice to the shaker and shake for 15–20 seconds until thoroughly chilled.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Strain.</strong> Double-strain into a chilled rocks glass or a short-stemmed snifter.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Garnish.</strong> Rest a single whole star anise on the foam and add three small drops of aromatic bitters. Serve immediately.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<p>The homemade syrup can be made in advance using the linked recipe. Prep time assumes the syrup is already prepared. Fresh lemon juice is essential to balance the sweetness of the syrup. The brown sugar and spices complement the whiskey without overpowering it. Pasteurized egg white is optional but creates the silky foam shown in the photographs. Estimated nutrition is approximate and will vary with the bourbon and syrup. Effort: 2/5. Worth the Mess: 10/10.</p>",
+  "nutrition": {
+    "calories": "200"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2288946022,
+  "schemaVersion": 1,
+  "image_url": ""
+}
