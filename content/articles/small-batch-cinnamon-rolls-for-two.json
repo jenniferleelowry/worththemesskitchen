@@ -22,19 +22,19 @@
     380
   ],
   "images": {
-    "hero": "/images/wordpress/ad3f0c5fca6b.png",
-    "heroAlt": "Small-Batch Cinnamon Rolls for Two recipe photo from Worth the Mess Kitchen"
+    "hero": "/images/staging/cream-cheese-cinnamon-rolls.png",
+    "heroAlt": "Cinnamon rolls with cream cheese glaze"
   },
   "seo": {
     "title": "Small-Batch Cinnamon Rolls for Two | Worth the Mess Kitchen",
     "description": "Four soft cinnamon rolls baked in a loaf pan with brown sugar cinnamon filling and cream cheese glaze.",
-    "socialImage": "/images/wordpress/ad3f0c5fca6b.png"
+    "socialImage": "/images/staging/cream-cheese-cinnamon-rolls.png"
   },
   "discovery": {
     "id": 382,
     "title": "Small-Batch Cinnamon Rolls for Two",
     "url": "https://worththemesskitchen.com/small-batch-cinnamon-rolls-for-two/",
-    "image": "/images/wordpress/4e23e3c18131.png",
+    "image": "/images/staging/cream-cheese-cinnamon-rolls.png",
     "yum": 5,
     "effort": 2,
     "score": "9.0",
