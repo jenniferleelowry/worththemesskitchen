@@ -1,0 +1,8 @@
+---
+import Archive from '../../../components/Archive.astro';
+import {articles,byCategory} from '../../../lib/content';
+const dessert=articles().find(post=>post.slug==='cinnamon-apple-compote-baked-alaska');
+const cocktails=byCategory('cocktails').sort((a,b)=>b.date.localeCompare(a.date));
+const posts=[...(dessert?[dessert]:[]),...cocktails.filter(post=>post.slug!==dessert?.slug)];
+---
+<Archive title="New Year’s Recipes" description="Ring in the new year with our cinnamon apple baked Alaska and festive cocktails for sharing." posts={posts} path="/category/holidays/new-years/" showAll fallbackRecipeImage/>

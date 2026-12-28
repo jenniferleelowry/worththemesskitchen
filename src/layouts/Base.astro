@@ -4,14 +4,14 @@ const {bodyClass='',schema=null,socialImage=null,title='Worth the Mess Kitchen',
 const isPublic=import.meta.env.PUBLIC_INDEX_SITE==='true';const canonical=new URL(Astro.url.pathname.endsWith('/404/')?base('/404.html'):Astro.url.pathname,Astro.site);
 const logos=read('content/site-images.json').filter(i=>i.alt==='Worth the Mess Kitchen');const logo=bodyClass.includes('recipe-page')||bodyClass.includes('hub-page')?logos[0]:logos.at(-1);
 const legacyPosts=Object.fromEntries(articles().map(p=>[p.wordpressId,base('/'+p.slug+'/')]));
-const nav=[['Recipes','recipes'],['Dinner Ideas','dinner-recipes'],['Sides','category/recipes/sides'],['Small Batch','small-batch-recipes'],['Desserts','category/recipes/desserts'],['Breakfast','category/recipes/breakfast-brunch'],['Baking','category/recipes/baking'],['Cocktails','cocktails'],['Small Bites','small-bites-big-impressions']];
+const nav=[['Recipes','recipes'],['Dinner Ideas','dinner-recipes'],['Sides','category/recipes/sides'],['Small Batch','small-batch-recipes'],['Desserts','category/recipes/desserts'],['Breakfast','category/recipes/breakfast-brunch'],['Baking','category/recipes/baking'],['Cocktails','cocktails'],['Small Bites','small-bites-big-impressions'],['Seasonal','category/holidays']];
 ---
 <!doctype html><html lang="en"><head><meta charset="utf-8"/>{isPublic && <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-C7F5224TYS"></script>}{isPublic && <script is:inline>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-C7F5224TYS');</script>}<style is:global set:html={`@font-face{font-family:"Cormorant SC";font-style:normal;font-weight:700;font-display:swap;src:url("${base('/fonts/cormorant-sc-bold.ttf')}") format("truetype")}`}/><meta name="viewport" content="width=device-width"/><meta name="robots" content={isPublic&&!bodyClass.includes('print-page')?'index,follow':'noindex,nofollow'}/><link rel="canonical" href={canonical}/><meta property="og:type" content="website"/><meta property="og:title" content={text(title)}/><meta property="og:description" content={text(description)}/><meta property="og:url" content={canonical}/>{socialImage&&<meta property="og:image" content={new URL(base(socialImage),Astro.site)}/>}<meta name="twitter:card" content="summary_large_image"/>{schema&&<script type="application/ld+json" set:html={JSON.stringify(schema).replaceAll('<','\\u003c')}/>}<title>{title}</title><meta name="description" content={description}/></head><body class={bodyClass}><a class="skip" href="#main">Skip to content</a>
 <header class:list={["site-header",{"compact-header":bodyClass.includes("recipe-page")||bodyClass.includes("hub-page")}]}><button class="menu-toggle" type="button" aria-label="Open menu" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button><a class="brand" href={base('/')} aria-label="Worth the Mess Kitchen">{logo?<img src={base(logo.src)} alt="Worth the Mess Kitchen"/>:<span>Worth the Mess Kitchen</span>}</a><span class="tagline">GOOD FOOD<br/>MESSY KITCHENS<br/>HAPPIER PEOPLE</span><nav id="main-nav" aria-label="Main">{nav.map(([label,slug])=><a href={base('/'+slug+'/')}>{label}</a>)}</nav><a class="cook-link" href={base('/recipes/')}>LET’S COOK ♥</a><form class="header-search" role="search" action={`${base('/recipes/')}#recipe-search`} method="get"><label class="sr-only" for="header-recipe-search">Search recipes</label><input id="header-recipe-search" name="q" type="search" placeholder="Search recipes or ingredients"/><button type="submit">Search</button></form></header>
 <dialog id="site-menu" class="site-menu" aria-labelledby="site-menu-title">
   <div class="site-menu-top"><strong id="site-menu-title">Explore Worth the Mess</strong><button type="button" class="site-menu-close" aria-label="Close menu">×</button></div>
   <nav class="site-menu-main" aria-label="Explore topics">
-    {nav.map(([label,slug])=>slug==='dinner-recipes'?<div class="site-menu-row"><a href={base('/'+slug+'/')}>{label}</a><button type="button" class="site-menu-next" aria-label="Explore dinner themes" aria-controls="dinner-menu" aria-expanded="false">›</button></div>:<div class="site-menu-row"><a href={base('/'+slug+'/')}>{label}</a></div>)}
+    {nav.map(([label,slug])=>slug==='dinner-recipes'||slug==='category/holidays'?<div class="site-menu-row"><a href={base('/'+slug+'/')}>{label}</a><button type="button" class:list={['site-menu-next',slug==='category/holidays'?'site-menu-seasonal-next':'site-menu-dinner-next']} aria-label={slug==='category/holidays'?'Explore seasonal topics':'Explore dinner themes'} aria-controls={slug==='category/holidays'?'seasonal-menu':'dinner-menu'} aria-expanded="false">›</button></div>:<div class="site-menu-row"><a href={base('/'+slug+'/')}>{label}</a></div>)}
   </nav>
   <nav id="dinner-menu" class="site-menu-dinner" aria-label="Dinner themes" hidden>
     <button type="button" class="site-menu-back">← <span>Back to menu</span></button>
@@ -22,6 +22,14 @@ const nav=[['Recipes','recipes'],['Dinner Ideas','dinner-recipes'],['Sides','cat
     <a href={`${base('/dinner-recipes/')}#southwest`}>Southwest</a>
     <a href={`${base('/dinner-recipes/')}#pasta`}>Pasta</a>
   </nav>
+  <nav id="seasonal-menu" class="site-menu-dinner" aria-label="Seasonal topics" hidden>
+    <button type="button" class="site-menu-back">← <span>Back to menu</span></button>
+    <h2>Seasonal</h2>
+    <a href={base('/category/holidays/')}>All Seasonal Recipes</a>
+    <a href={base('/category/holidays/halloween/')}>Halloween</a>
+    <a href={base('/category/holidays/christmas/')}>Christmas</a>
+    <a href={base('/category/holidays/new-years/')}>New Year’s</a>
+  </nav>
 </dialog>
 {!isPublic&&<aside class="preview">New website preview · WordPress remains live</aside>}<main id="main"><slot/></main><section class="subscribe"><p>Want recipes that are truly worth the mess? <a href="#newsletter-popup" data-newsletter-open>Subscribe</a> for new favorites.</p></section>{!bodyClass.includes('print-page')&&<Newsletter/>}<footer><span>© {new Date().getFullYear()} Worth the Mess Kitchen</span><nav class="footer-links" aria-label="Footer"><a href={base('/recipes/')}>Recipe Index</a><a href={base('/about/')}>About</a><a href={base('/contact/')}>Contact</a><a href={base('/privacy-policy/')}>Privacy Policy</a></nav></footer>
 <script define:vars={{legacyPosts,recipeIndex:base('/recipes/')}}>const params=new URLSearchParams(location.search);if(params.has('p')&&legacyPosts[params.get('p')])location.replace(legacyPosts[params.get('p')]);else if(params.has('s'))location.replace(recipeIndex+'?q='+encodeURIComponent(params.get('s')||''));</script>
@@ -30,15 +38,14 @@ const nav=[['Recipes','recipes'],['Dinner Ideas','dinner-recipes'],['Sides','cat
   const dialog=document.querySelector<HTMLDialogElement>('#site-menu');
   const closeButton=dialog?.querySelector<HTMLButtonElement>('.site-menu-close');
   const mainMenu=dialog?.querySelector<HTMLElement>('.site-menu-main');
-  const dinnerMenu=dialog?.querySelector<HTMLElement>('.site-menu-dinner');
-  const next=dialog?.querySelector<HTMLButtonElement>('.site-menu-next');
-  const back=dialog?.querySelector<HTMLButtonElement>('.site-menu-back');
-  const reset=()=>{if(mainMenu)mainMenu.hidden=false;if(dinnerMenu)dinnerMenu.hidden=true;next?.setAttribute('aria-expanded','false');};
+  const submenus=[...dialog?.querySelectorAll<HTMLElement>('#dinner-menu, #seasonal-menu')||[]];
+  const nextButtons=[...dialog?.querySelectorAll<HTMLButtonElement>('.site-menu-next')||[]];
+  const reset=()=>{if(mainMenu)mainMenu.hidden=false;submenus.forEach(menu=>menu.hidden=true);nextButtons.forEach(button=>button.setAttribute('aria-expanded','false'));};
   openButton?.addEventListener('click',()=>{reset();dialog?.showModal();openButton.setAttribute('aria-expanded','true');closeButton?.focus();});
   closeButton?.addEventListener('click',()=>dialog?.close());
   dialog?.addEventListener('close',()=>{openButton?.setAttribute('aria-expanded','false');reset();openButton?.focus();});
   dialog?.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
   dialog?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>dialog.close()));
-  next?.addEventListener('click',()=>{if(mainMenu)mainMenu.hidden=true;if(dinnerMenu)dinnerMenu.hidden=false;next.setAttribute('aria-expanded','true');back?.focus();});
-  back?.addEventListener('click',()=>{reset();next?.focus();});
+  nextButtons.forEach(button=>button.addEventListener('click',()=>{const submenu=dialog?.querySelector<HTMLElement>('#'+button.getAttribute('aria-controls'));if(mainMenu)mainMenu.hidden=true;if(submenu)submenu.hidden=false;button.setAttribute('aria-expanded','true');submenu?.querySelector<HTMLButtonElement>('.site-menu-back')?.focus();}));
+  submenus.forEach(menu=>menu.querySelector<HTMLButtonElement>('.site-menu-back')?.addEventListener('click',()=>{const button=nextButtons.find(b=>b.getAttribute('aria-controls')===menu.id);reset();button?.focus();}));
 </script></body></html>
