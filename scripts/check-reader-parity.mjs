@@ -6,7 +6,7 @@ const pie=html('dutch-apple-pie-with-homemade-salted-caramel');
 assert.ok(pie.includes('5 hours 55 minutes'));
 assert.ok(pie.includes('510 kcal'));
 assert.ok(pie.includes('id="recipe-1148-equipment"'));
-assert.ok(pie.indexOf('Recipe reference details')>pie.indexOf('id="recipe-1148-notes"'),'Reference details must follow recipe');
+assert.ok(!pie.includes('Recipe reference details'), 'Editorial SEO notes must not appear in the recipe');
 assert.ok(pie.includes('post-navigation')&&pie.includes('data-slide="5"'));
 const schema=JSON.parse(pie.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
 assert.equal(schema[0]['@type'],'Recipe');assert.equal(schema[0].totalTime,'PT355M');assert.ok(schema[0].recipeIngredient.length>10);
