@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import RecipeGrid from './RecipeGrid.astro';
+import {articles,base} from '../lib/content';
+const {cluster}=Astro.props;
+const order=new Map(cluster.members.map((item,index)=>[item.slug,index]));
+const posts=articles().filter(post=>order.has(post.slug)).sort((a,b)=>order.get(a.slug)-order.get(b.slug));
+---
+<Base title={cluster.pillar.seoTitle||cluster.pillar.title} description={cluster.pillar.metaDescription} socialImage={cluster.pillar.image||undefined}>
+  <article class="info-page cluster-pillar">
+    {cluster.pillar.image&&<img class="info-hero" src={base(cluster.pillar.image)} alt={cluster.pillar.imageAlt||cluster.pillar.title}/>}
+    <p class="eyebrow">WORTH THE MESS KITCHEN</p>
+    <h1>{cluster.pillar.title}</h1>
+    {cluster.pillar.sections.map(section=><section><h2>{section.heading}</h2>{section.body.split(/\n\s*\n/).filter(Boolean).map(paragraph=><p>{paragraph}</p>)}</section>)}
+  </article>
+  <section class="cluster-collection"><h2>Explore the recipes</h2><RecipeGrid posts={posts}/></section>
+</Base>
+<style>.cluster-pillar section{margin-block:2.3rem}.cluster-collection{max-width:1200px;margin:3rem auto;padding:0 1.5rem}</style>

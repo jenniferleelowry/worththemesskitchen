@@ -1,3 +1,4 @@
+import {readdirSync,existsSync} from 'node:fs';
 import {articles,categories,categoryIds,categoryPath,tags,base} from '../lib/content';
 
 export function GET({site}) {
@@ -9,6 +10,7 @@ export function GET({site}) {
   });
   const populatedTags = tags().filter(tag => posts.some(post => post.tags.includes(tag.id)));
   const paths = [
+    ...((existsSync('content/clusters') ? readdirSync('content/clusters') : []).filter(name => name.endsWith('.json')).map(name => '/' + name.slice(0,-5) + '/')),
     '/', '/recipes/', '/dinner-recipes/', '/small-batch-recipes/', '/cocktails/',
     '/small-bites-big-impressions/', '/about/', '/contact/', '/privacy-policy/',
     ...posts.map(post => '/' + post.slug + '/'),
