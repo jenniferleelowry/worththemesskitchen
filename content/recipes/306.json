@@ -326,50 +326,50 @@
       "instructions": [
         {
           "uid": 1,
-          "name": "",
-          "text": "<p>Place chicken thighs in the slow cooker.</p>",
+          "name": "Add the chicken",
+          "text": "<p><strong>Add the chicken.</strong> Place chicken thighs in the slow cooker.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
-          "name": "",
-          "text": "<p>Whisk broth, miso, honey, soy sauce, rice vinegar, ginger, garlic, and sesame oil.</p>",
+          "name": "Whisk the sauce",
+          "text": "<p><strong>Whisk the sauce.</strong> Whisk broth, miso, honey, soy sauce, rice vinegar, ginger, garlic, and sesame oil.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
-          "name": "",
-          "text": "<p>Pour sauce over chicken and cook on low 4 to 5 hours, until tender.</p>",
+          "name": "Slow cook",
+          "text": "<p><strong>Slow cook.</strong> Pour sauce over chicken and cook on low 4 to 5 hours, until tender.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
-          "name": "",
-          "text": "<p>Transfer chicken to a board and shred.</p>",
+          "name": "Shred the chicken",
+          "text": "<p><strong>Shred the chicken.</strong> Transfer chicken to a board and shred.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
-          "name": "",
-          "text": "<p>Whisk cornstarch and water, stir into the slow cooker sauce, and cook on high 10 minutes.</p>",
+          "name": "Thicken the sauce",
+          "text": "<p><strong>Thicken the sauce.</strong> Whisk cornstarch and water, stir into the slow cooker sauce, and cook on high 10 minutes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
-          "name": "",
-          "text": "<p>Return chicken to the sauce and toss to coat.</p>",
+          "name": "Coat the chicken",
+          "text": "<p><strong>Coat the chicken.</strong> Return chicken to the sauce and toss to coat.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
-          "name": "",
-          "text": "<p>Serve over rice with scallions and sesame seeds.</p>",
+          "name": "Serve the bowls",
+          "text": "<p><strong>Serve the bowls.</strong> Serve over rice with scallions and sesame seeds.</p>",
           "image": 0,
           "ingredients": []
         }

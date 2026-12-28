@@ -335,64 +335,64 @@
       "instructions": [
         {
           "uid": 1,
-          "name": "",
-          "text": "<p>Mix flour, sugar, yeast, salt, milk, butter, and vanilla into a soft dough.</p>",
+          "name": "Mix the dough",
+          "text": "<p><strong>Mix the dough.</strong> Mix flour, sugar, yeast, salt, milk, butter, and vanilla into a soft dough.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
-          "name": "",
-          "text": "<p>Knead until smooth, 5 to 7 minutes.</p>",
+          "name": "Knead the dough",
+          "text": "<p><strong>Knead the dough.</strong> Knead until smooth, 5 to 7 minutes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
-          "name": "",
-          "text": "<p>Cover and rise until puffy, 45 to 60 minutes.</p>",
+          "name": "Let the dough rise",
+          "text": "<p><strong>Let the dough rise.</strong> Cover and rise until puffy, 45 to 60 minutes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
-          "name": "",
-          "text": "<p>Roll dough into a small rectangle and spread with butter.</p>",
+          "name": "Roll and butter the dough",
+          "text": "<p><strong>Roll and butter the dough.</strong> Roll dough into a small rectangle and spread with butter.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
-          "name": "",
-          "text": "<p>Sprinkle with brown sugar and cinnamon.</p>",
+          "name": "Add the filling",
+          "text": "<p><strong>Add the filling.</strong> Sprinkle with brown sugar and cinnamon.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
-          "name": "",
-          "text": "<p>Roll up, slice into 4 rolls, and place in a greased loaf pan.</p>",
+          "name": "Shape the rolls",
+          "text": "<p><strong>Shape the rolls.</strong> Roll up, slice into 4 rolls, and place in a greased loaf pan.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
-          "name": "",
-          "text": "<p>Rise 25 to 35 minutes while oven heats to 350 F.</p>",
+          "name": "Let the rolls rise",
+          "text": "<p><strong>Let the rolls rise.</strong> Rise 25 to 35 minutes while oven heats to 350 F.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
-          "name": "",
-          "text": "<p>Bake 18 to 22 minutes, until golden.</p>",
+          "name": "Bake the rolls",
+          "text": "<p><strong>Bake the rolls.</strong> Bake 18 to 22 minutes, until golden.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
-          "name": "",
-          "text": "<p>Beat glaze ingredients and spread over warm rolls.</p>",
+          "name": "Glaze the rolls",
+          "text": "<p><strong>Glaze the rolls.</strong> Beat glaze ingredients and spread over warm rolls.</p>",
           "image": 0,
           "ingredients": []
         }

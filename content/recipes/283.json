@@ -356,64 +356,64 @@
       "instructions": [
         {
           "uid": 1,
-          "name": "",
-          "text": "<p>Heat oven to 350 F. Grease a 6-inch round cake pan or an 8x4-inch loaf pan and line the bottom with parchment.</p>",
+          "name": "Prepare the pan",
+          "text": "<p><strong>Prepare the pan.</strong> Heat oven to 350 F. Grease a 6-inch round cake pan or an 8x4-inch loaf pan and line the bottom with parchment.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
-          "name": "",
-          "text": "<p>In a bowl, whisk banana, pineapple, egg, oil, brown sugar, and vanilla until combined.</p>",
+          "name": "Mix the wet ingredients",
+          "text": "<p><strong>Mix the wet ingredients.</strong> In a bowl, whisk banana, pineapple, egg, oil, brown sugar, and vanilla until combined.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
-          "name": "",
-          "text": "<p>Add flour, baking soda, cinnamon, and salt. Stir just until no dry patches remain.</p>",
+          "name": "Add the dry ingredients",
+          "text": "<p><strong>Add the dry ingredients.</strong> Add flour, baking soda, cinnamon, and salt. Stir just until no dry patches remain.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
-          "name": "",
-          "text": "<p>Fold in toasted pecans.</p>",
+          "name": "Fold in the pecans",
+          "text": "<p><strong>Fold in the pecans.</strong> Fold in toasted pecans.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
-          "name": "",
-          "text": "<p>Scrape batter into the prepared pan and smooth the top.</p>",
+          "name": "Fill the pan",
+          "text": "<p><strong>Fill the pan.</strong> Scrape batter into the prepared pan and smooth the top.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
-          "name": "",
-          "text": "<p>Bake 24 to 30 minutes, until the center springs back and a toothpick comes out with moist crumbs.</p>",
+          "name": "Bake the cake",
+          "text": "<p><strong>Bake the cake.</strong> Bake 24 to 30 minutes, until the center springs back and a toothpick comes out with moist crumbs.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
-          "name": "",
-          "text": "<p>Cool completely before frosting.</p>",
+          "name": "Cool the cake",
+          "text": "<p><strong>Cool the cake.</strong> Cool completely before frosting.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
-          "name": "",
-          "text": "<p>Beat cream cheese and butter until smooth. Beat in powdered sugar, vanilla, and salt.</p>",
+          "name": "Make the frosting",
+          "text": "<p><strong>Make the frosting.</strong> Beat cream cheese and butter until smooth. Beat in powdered sugar, vanilla, and salt.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
-          "name": "",
-          "text": "<p>Frost the cooled cake and finish with toasted pecans.</p>",
+          "name": "Frost and finish",
+          "text": "<p><strong>Frost and finish.</strong> Frost the cooled cake and finish with toasted pecans.</p>",
           "image": 0,
           "ingredients": []
         }

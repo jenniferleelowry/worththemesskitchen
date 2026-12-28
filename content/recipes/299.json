@@ -329,57 +329,57 @@
       "instructions": [
         {
           "uid": 1,
-          "name": "",
-          "text": "<p>Heat oven to 375 F. Butter a 1-quart baking dish.</p>",
+          "name": "Prepare the dish",
+          "text": "<p><strong>Prepare the dish.</strong> Heat oven to 375 F. Butter a 1-quart baking dish.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
-          "name": "",
-          "text": "<p>Toss blackberries, sugar, cornstarch, lemon zest, lemon juice, and vanilla in the dish.</p>",
+          "name": "Mix the berry filling",
+          "text": "<p><strong>Mix the berry filling.</strong> Toss blackberries, sugar, cornstarch, lemon zest, lemon juice, and vanilla in the dish.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
-          "name": "",
-          "text": "<p>Whisk flour, cornmeal, sugar, baking powder, and salt.</p>",
+          "name": "Combine the topping ingredients",
+          "text": "<p><strong>Combine the topping ingredients.</strong> Whisk flour, cornmeal, sugar, baking powder, and salt.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
-          "name": "",
-          "text": "<p>Cut in butter until the mixture looks shaggy.</p>",
+          "name": "Cut in the butter",
+          "text": "<p><strong>Cut in the butter.</strong> Cut in butter until the mixture looks shaggy.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
-          "name": "",
-          "text": "<p>Stir in buttermilk just until a soft dough forms.</p>",
+          "name": "Add the buttermilk",
+          "text": "<p><strong>Add the buttermilk.</strong> Stir in buttermilk just until a soft dough forms.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
-          "name": "",
-          "text": "<p>Dollop topping over berries and sprinkle with coarse sugar.</p>",
+          "name": "Top the berries",
+          "text": "<p><strong>Top the berries.</strong> Dollop topping over berries and sprinkle with coarse sugar.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
-          "name": "",
-          "text": "<p>Bake 30 to 35 minutes, until bubbling and golden.</p>",
+          "name": "Bake the cobbler",
+          "text": "<p><strong>Bake the cobbler.</strong> Bake 30 to 35 minutes, until bubbling and golden.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
-          "name": "",
-          "text": "<p>Cool 15 minutes before serving.</p>",
+          "name": "Cool before serving",
+          "text": "<p><strong>Cool before serving.</strong> Cool 15 minutes before serving.</p>",
           "image": 0,
           "ingredients": []
         }

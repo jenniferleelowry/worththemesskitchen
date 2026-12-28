@@ -281,43 +281,50 @@
           "uid": 1,
           "text": "<p><strong>Prepare the pasta.</strong> Preheat the oven to 375°F. Cook the cavatappi for two minutes less than the package instructions. Drain.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "name": "Prepare the pasta"
         },
         {
           "uid": 2,
           "text": "<p><strong>Make the béchamel.</strong> Melt the butter in a saucepan over medium heat. Whisk in the flour and cook for two minutes. Gradually add the milk and cream, whisking until smooth. Gently simmer until thickened.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "name": "Make the béchamel"
         },
         {
           "uid": 3,
           "text": "<p><strong>Make the cheese sauce.</strong> Reduce the heat to low. Add the Dijon mustard, garlic powder, white cheddar and Monterey Jack, stirring until melted and creamy.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "name": "Make the cheese sauce"
         },
         {
           "uid": 4,
           "text": "<p><strong>Add the green chiles.</strong> Fold the roasted green chiles into the cheese sauce and season to taste.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "name": "Add the green chiles"
         },
         {
           "uid": 5,
           "text": "<p><strong>Incorporate the Dixon sauce.</strong> Toss the cavatappi with the cheese sauce. Add the Dixon sauce and gently fold through, leaving subtle ribbons of red chile flavor.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "name": "Incorporate the Dixon sauce"
         },
         {
           "uid": 6,
           "text": "<p><strong>Assemble.</strong> Transfer to a lightly greased 12-inch cast-iron skillet and scatter the remaining grated cheese evenly over the pasta. If the skillet is too shallow, use a 9-by-13-inch baking dish or divide between two smaller skillets.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "name": "Assemble"
         },
         {
           "uid": 7,
           "text": "<p><strong>Bake and serve.</strong> Bake uncovered for 18–22 minutes, until bubbling and golden. Broil for another 1–2 minutes if needed, watching closely. Rest for five minutes before serving.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "name": "Bake and serve"
         }
       ]
     },
@@ -327,9 +334,10 @@
       "instructions": [
         {
           "uid": 8,
-          "text": "<p>Prepare the Dixon sauce in advance. Assemble the mac and cheese up to one day ahead, refrigerate covered, and allow extra baking time if starting cold.</p>",
+          "text": "<p><strong>Make ahead.</strong> Prepare the Dixon sauce in advance. Assemble the mac and cheese up to one day ahead, refrigerate covered, and allow extra baking time if starting cold.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "name": "Make ahead"
         }
       ]
     }
