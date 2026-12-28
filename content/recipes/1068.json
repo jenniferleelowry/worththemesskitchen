@@ -2,16 +2,30 @@
   "name": "Sweet Potato Bisque",
   "summary": "",
   "type": "food",
-  "servings": "0",
-  "servings_unit": "",
-  "prep_time": "0",
-  "cook_time": "0",
-  "total_time": "0",
+  "servings": "4 to 6",
+  "servings_unit": "bowl",
+  "prep_time": "15",
+  "cook_time": "25",
+  "total_time": "40",
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
-    "course": [],
-    "cuisine": [],
+    "course": [
+      {
+        "name": "soup"
+      },
+      {
+        "name": "starter"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "American-European"
+      },
+      {
+        "name": "Holiday fusion"
+      }
+    ],
     "keyword": []
   },
   "equipment": [],
@@ -304,7 +318,8 @@
           "text": "<p>Heat the canola oil in a large saucepan over medium-high heat.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 2,
@@ -312,7 +327,8 @@
           "text": "<p>Add the onion, garlic, thyme, cinnamon, allspice, cloves, ginger, salt, pepper, and sugar. Cook for about 5 minutes, stirring often, until the onion is soft and lightly browned.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 3,
@@ -320,7 +336,8 @@
           "text": "<p>Add the sweet potatoes, chicken stock, and milk. Bring to a gentle simmer and cook for 15 to 20 minutes, until the sweet potatoes are very tender.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 4,
@@ -328,7 +345,8 @@
           "text": "<p>Remove from the heat and purée the soup until completely smooth using an immersion blender, or carefully blend in batches in a countertop blender.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 5,
@@ -336,7 +354,8 @@
           "text": "<p>Stir in the heavy cream after cooking. Add the sherry, if using.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 6,
@@ -344,7 +363,8 @@
           "text": "<p>Taste and adjust seasoning as needed. Rewarm gently if necessary, but do not boil after adding the cream.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         },
         {
           "uid": 7,
@@ -352,7 +372,8 @@
           "text": "<p>Serve hot, garnished with whipped cream and chopped chives, if desired.</p>",
           "image": 0,
           "ingredients": [],
-          "equipment": []
+          "equipment": [],
+          "image_url": ""
         }
       ],
       "name": "",
