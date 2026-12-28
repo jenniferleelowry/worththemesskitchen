@@ -1,0 +1,12 @@
+---
+import {base,categories,categoryPath,excerpt,read,searchText,text} from '../lib/content';
+const {posts}=Astro.props;
+const imageFor=(p)=>p.images?.hero||(p.slug==='sheet-pan-sausage-peppers-gnocchi'?'/images/recipes/sheet-pan-sausage-peppers-gnocchi.png':'')||(p.recipeIds[0]?read(`content/recipes/${p.recipeIds[0]}.json`).image_url:'');
+---
+<div class="archive-grid">{posts.map(p=><article class="archive-card tile" data-search={searchText(p)} data-recipe-slug={p.slug}>
+  {imageFor(p)&&<a href={base('/'+p.slug+'/')}><img src={imageFor(p).startsWith('/')?base(imageFor(p)):imageFor(p)} alt={p.images?.heroAlt||text(p.title)} loading="lazy"/></a>}
+  <div class="archive-card-body"><nav aria-label="Recipe categories">{categories().filter(c=>p.categories.includes(c.id)).map(c=><a href={base(categoryPath(c.id))} set:html={c.name}/>)}</nav>
+    <h3><a href={base('/'+p.slug+'/')}>{text(p.title)}</a></h3>{p.author&&<p class="byline">By {p.author}</p>}<time datetime={p.date}>{new Date(p.date).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}</time><p>{excerpt(p)}</p><a href={base('/'+p.slug+'/')}>Read more<span class="sr-only">: {text(p.title)}</span></a>
+  </div>
+</article>)}</div>
+<style>.archive-card-body h3{font:700 1.8rem/1.3 "Cormorant SC",Georgia,serif}</style>

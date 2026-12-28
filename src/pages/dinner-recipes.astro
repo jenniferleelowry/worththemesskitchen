@@ -1,6 +1,34 @@
 ---
-import Archive from '../components/Archive.astro';
-import {byCategory} from '../lib/content';
-const posts=byCategory('dinner').sort((a,b)=>b.date.localeCompare(a.date)).map(p=>p.slug==='sheet-pan-sausage-peppers-gnocchi'&&!p.images.hero?{...p,images:{...p.images,hero:'/images/recipes/sheet-pan-sausage-peppers-gnocchi.png'}}:p);
+import Base from '../layouts/Base.astro';
+import DinnerCards from '../components/DinnerCards.astro';
+import {base,byCategory,read} from '../lib/content';
+const posts=byCategory('dinner').sort((a,b)=>b.date.localeCompare(a.date));
+const recipeTime=(p)=>{const value=p.recipeIds?.[0]?Number(read(`content/recipes/${p.recipeIds[0]}.json`).total_time):0;return value>0?value:((p.slug.match(/^(\d+)-minute-/)||[])[1]||0)*1;};
+const quick=posts.filter(p=>recipeTime(p)>0&&recipeTime(p)<=35);
+const southwestern=new Set([...read('content/clusters/southwestern-recipes.json').members.map(m=>m.slug),'south-congress-migas-for-one']);
+const southwest=posts.filter(p=>southwestern.has(p.slug));
+const pasta=posts.filter(p=>/pasta|fusilli|gnocchi|ravioli|orzo|mac-and-cheese|fondutelli/i.test(p.slug));
+const groups=[{id:'quick-easy',title:'Quick & Easy',description:'Dinner ideas ready in about 35 minutes or less.',posts:quick},{id:'southwest',title:'Southwest',description:'Chile-forward favorites and Southwestern-inspired meals.',posts:southwest,link:'/southwestern-recipes/',linkLabel:'Explore Southwestern recipes'},{id:'pasta',title:'Pasta',description:'Cozy noodles, creamy sauces, and satisfying pasta dinners.',posts:pasta},{id:'all-dinners',title:'All Dinner Recipes',description:'Browse the complete dinner collection.',posts}];
 ---
-<Archive title="Dinner Recipes" description="Practical dinners for real evenings, from quick skillet meals to cozy sheet-pan favorites." posts={posts} path="/dinner-recipes/" searchLabel="Search dinner recipes" showSearch showAll fallbackRecipeImage extraLink="/category/recipes/dinner/615-dinner/" extraLinkLabel="Browse 6:15 Dinner"/>
+<Base title="Dinner Recipes | Worth the Mess Kitchen" description="Practical dinners for real evenings, from quick skillet meals to cozy sheet-pan favorites.">
+  <div class="dinner-page">
+    <header class="archive-heading"><h1>Dinner Recipes</h1><p>Practical dinners for real evenings, from quick skillet meals to cozy sheet-pan favorites.</p><a href={base('/category/recipes/dinner/615-dinner/')}>Browse 6:15 Dinner</a></header>
+    <div data-dinner-search>
+      <div class="recipe-search"><label>Search dinner recipes<input data-recipe-search data-dinner-query type="search" placeholder="Try an ingredient or recipe name…"/></label><p data-dinner-count role="status"></p></div>
+      <nav class="dinner-jump" aria-label="Dinner collections"><span>Explore:</span>{groups.map(g=><a href={'#'+g.id}>{g.title}</a>)}</nav>
+      {groups.filter(g=>g.posts.length).map(group=><section id={group.id} class="dinner-group" data-dinner-group><header><h2>{group.title}</h2><p>{group.description}</p>{group.link&&<a href={base(group.link)}>{group.linkLabel} →</a>}</header><DinnerCards posts={group.posts}/></section>)}
+    </div>
+  </div>
+</Base>
+<style>
+.dinner-page{max-width:1200px;margin:auto;padding:0 24px 60px}.dinner-jump{display:flex;flex-wrap:wrap;gap:.6rem 1.1rem;align-items:center;padding:1rem 0;border-block:1px solid #e2ddd6}.dinner-jump span{font-weight:700}.dinner-group{margin:3.5rem 0}.dinner-group>header{margin-bottom:1.6rem}.dinner-group>header h2{font:700 2.3rem/1.2 "Cormorant SC",Georgia,serif;margin:0 0 .5rem}.dinner-group>header p{margin:.3rem 0}.dinner-group>header a{display:inline-block;margin-top:.5rem}.dinner-group[hidden]{display:none}@media(max-width:760px){.dinner-page{padding:0 16px 40px}.dinner-group{margin:2.5rem 0}.dinner-group>header h2{font-size:2rem}}
+</style>
+<script>
+  const scope=document.querySelector<HTMLElement>('[data-dinner-search]');
+  const input=scope?.querySelector<HTMLInputElement>('[data-dinner-query]');
+  const status=scope?.querySelector<HTMLElement>('[data-dinner-count]');
+  const cards=[...scope?.querySelectorAll<HTMLElement>('[data-recipe-slug]')||[]];
+  const groups=[...scope?.querySelectorAll<HTMLElement>('[data-dinner-group]')||[]];
+  const filter=()=>{const query=(input?.value||'').toLowerCase().trim();const terms=query.split(/\s+/).filter(Boolean);const matches=new Set<string>();for(const card of cards){const show=terms.every(term=>(card.dataset.search||'').includes(term));card.hidden=!show;if(show&&card.dataset.recipeSlug)matches.add(card.dataset.recipeSlug);}for(const group of groups)group.hidden=!group.querySelector('[data-recipe-slug]:not([hidden])');if(status)status.textContent=query?(matches.size?`${matches.size} ${matches.size===1?'recipe':'recipes'} found`:'No recipes match. Try another ingredient or recipe name.'):`${matches.size} dinner recipes`;};
+  if(input){input.value=new URLSearchParams(location.search).get('q')||'';input.addEventListener('input',filter);filter();}
+</script>
