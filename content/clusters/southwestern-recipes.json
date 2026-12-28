@@ -78,6 +78,26 @@
       "slug": "green-chile-chicken-enchilada-casserole",
       "kind": "recipe",
       "featured": true
+    },
+    {
+      "slug": "alex-orange-splash-margarita",
+      "kind": "recipe",
+      "featured": false
+    },
+    {
+      "slug": "cinnamon-ice-cream-no-churn",
+      "kind": "recipe",
+      "featured": false
+    },
+    {
+      "slug": "julio-s-inspired-rice-bean-avocado-breakfast-tacos",
+      "kind": "recipe",
+      "featured": false
+    },
+    {
+      "slug": "guero-s-inspired-mini-tacos-al-pastor",
+      "kind": "recipe",
+      "featured": false
     }
   ]
 }
