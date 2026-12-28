@@ -1,0 +1,363 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Christmas Crack (Saltine Toffee Bark)",
+  "summary": "<p>Make Christmas Crack (Saltine Toffee Bark) with a practical Worth the Mess Kitchen method, clear steps, and real-life cooking notes.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "36",
+  "servings_unit": "1 piece (approximately 25 g)",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "10",
+  "prep_time_zero": "",
+  "cook_time": "10",
+  "cook_time_zero": "",
+  "total_time": "80",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Dessert"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "American"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "Christmas crack"
+      },
+      {
+        "name": "Christmas crack recipe"
+      },
+      {
+        "name": "Saltine toffee"
+      },
+      {
+        "name": "Saltine cracker candy"
+      },
+      {
+        "name": "Christmas toffee bark"
+      },
+      {
+        "name": "Chocolate toffee bark"
+      },
+      {
+        "name": "Saltine cracker toffee"
+      },
+      {
+        "name": "Christmas candy"
+      },
+      {
+        "name": "Easy holiday desserts"
+      },
+      {
+        "name": "Homemade Christmas candy"
+      },
+      {
+        "name": "Holiday treats"
+      },
+      {
+        "name": "Edible Christmas gifts"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "10 x 15-inch rimmed baking sheet"
+    },
+    {
+      "name": "saucepan"
+    },
+    {
+      "name": "spatula"
+    },
+    {
+      "name": "aluminum foil"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "40",
+          "unit": "",
+          "name": "saltine crackers",
+          "notes": "approximately",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "cup",
+          "name": "(226 g) unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "cup",
+          "name": "(200 g) packed light brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "2",
+          "unit": "cups",
+          "name": "(340 g) semisweet chocolate chips",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "chopped toasted pecans (optional)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "festive sprinkles (optional)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "",
+          "unit": "",
+          "name": "Flaky sea salt",
+          "notes": "to taste (optional)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p>Preheat the oven to 400°F. Line a 10 x 15-inch rimmed baking sheet with aluminum foil and lightly grease it.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p>Arrange the saltines in a single layer, breaking crackers as needed to fill gaps.</p>",
+          "image": 0,
+          "image_url": "/images/staging/f28d0cb33797fa3e109a5814.jpg"
+        },
+        {
+          "uid": 3,
+          "text": "<p>Melt the butter and brown sugar together in a medium saucepan over medium heat, stirring until combined. Bring to a full boil and cook for 3 minutes, stirring gently. The mixture should be thick and bubbling.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p>Carefully pour the hot toffee over the crackers and spread evenly with a heat-resistant spatula.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p>Bake for 5 minutes, until the toffee is bubbling across the surface. Remove from the oven and place on a heatproof surface.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p>Immediately scatter the chocolate chips over the hot toffee. Let stand for 3–5 minutes, then spread the softened chocolate into an even layer. If necessary, return the pan to the switched-off warm oven briefly to soften the chips.</p>",
+          "image": 0,
+          "image_url": "/images/staging/55b87fb4b6c10af83c8b7843.jpg"
+        },
+        {
+          "uid": 7,
+          "text": "<p>Sprinkle with pecans, festive sprinkles or a small pinch of flaky sea salt while the chocolate is still soft.</p>",
+          "image": 0,
+          "image_url": "/images/staging/95bd940aac3bcd7a63ec353d.jpg"
+        },
+        {
+          "uid": 8,
+          "text": "<p>Allow the pan to cool until no longer hot, then refrigerate until firm, approximately 45–60 minutes. Peel away the foil and break into irregular pieces.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Recipe Notes",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 9,
+          "text": "<p>Use a rimmed baking sheet to contain the bubbling toffee.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 10,
+          "text": "<p>Start timing the stovetop boil only when bubbles cover the surface.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 11,
+          "text": "<p>Hot toffee can cause serious burns; do not touch or taste it until cooled.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 12,
+          "text": "<p>At high altitude, watch the toffee closely and begin checking the oven after 3 minutes. Cooking times may vary; this recipe has not been tested at altitude.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 13,
+          "text": "<p>For a nut-free variation, omit pecans and check ingredient labels for cross-contact.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 14,
+          "text": "<p>Store airtight in a cool room for up to 5 days or refrigerate for up to 2 weeks. Freeze for up to 2 months, separating layers with parchment.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Nutrition",
+      "uid": 1,
+      "instructions": [
+        {
+          "uid": 15,
+          "text": "<p>Approximate per piece, excluding optional toppings: 140 calories. Actual values depend on cracker brand and portion size.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "SEO Metadata",
+      "uid": 2,
+      "instructions": [
+        {
+          "uid": 16,
+          "text": "<p>SEO title: Easy Christmas Crack Recipe (Saltine Toffee Bark)</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 17,
+          "text": "<p>Slug: christmas-crack-saltine-toffee</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 18,
+          "text": "<p>Meta description: Make easy Christmas crack with saltine crackers, buttery brown sugar toffee and melted chocolate. A sweet-and-salty holiday candy perfect for gifting.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 19,
+          "text": "<p>Focus keyword: Christmas crack recipe</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 20,
+          "text": "<p>Secondary keywords: saltine toffee, Christmas cracker candy, chocolate toffee bark, easy Christmas candy</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 21,
+          "text": "<p>Website category: Desserts</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 22,
+          "text": "<p>Website tags: Christmas, Holiday Baking, Christmas Candy, Chocolate, Toffee, Saltine Crackers, Edible Gifts, Easy Desserts</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "",
+  "nutrition": {
+    "calories": "150"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2946719494,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/f27e2cf58967baadb98397f7.jpg"
+}
