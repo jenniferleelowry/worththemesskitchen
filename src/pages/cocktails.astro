@@ -5,4 +5,4 @@ const featured=['feeling-tipsy-money-well-studio','the-recount'];
 const rank=(slug)=>{const i=featured.indexOf(slug);return i<0?featured.length:i;};
 const posts=byCategory('cocktails').sort((a,b)=>rank(a.slug)-rank(b.slug)||b.date.localeCompare(a.date));
 ---
-<Archive title="Cocktail Recipes" description="Fresh, polished drinks with clear home-bar measurements and a little dinner-party charm." posts={posts} path="/cocktails/" showSearch showAll/>
+<Archive title="Cocktail Recipes" description="Fresh, polished drinks with clear home-bar measurements and a little dinner-party charm." posts={posts} path="/cocktails/" cardTile showAll/>
