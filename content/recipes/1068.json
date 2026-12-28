@@ -1,6 +1,6 @@
 {
   "name": "Sweet Potato Bisque",
-  "summary": "",
+  "summary": "<p>Smooth, savory-sweet, and warmly spiced, this easy <strong>one-pot sweet potato bisque</strong> comes together in <em>under 45 minutes</em> and makes the ultimate make-ahead Thanksgiving first course.</p>",
   "type": "food",
   "servings": "4 to 6",
   "servings_unit": "bowl",
@@ -26,7 +26,11 @@
         "name": "Holiday fusion"
       }
     ],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "sweet potato bisque, creamy sweet potato soup, spiced sweet potato bisque, Thanksgiving soup recipe, make-ahead holiday appetizer"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
