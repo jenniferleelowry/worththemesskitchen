@@ -5,14 +5,15 @@ import {base,byCategory,read} from '../lib/content';
 const posts=byCategory('dinner').sort((a,b)=>b.date.localeCompare(a.date));
 const recipeTime=(p)=>{const value=p.recipeIds?.[0]?Number(read(`content/recipes/${p.recipeIds[0]}.json`).total_time):0;return value>0?value:((p.slug.match(/^(\d+)-minute-/)||[])[1]||0)*1;};
 const quick=posts.filter(p=>recipeTime(p)>0&&recipeTime(p)<=35);
+const sixFifteen=byCategory('615-dinner').sort((a,b)=>b.date.localeCompare(a.date));
 const southwestern=new Set([...read('content/clusters/southwestern-recipes.json').members.map(m=>m.slug),'south-congress-migas-for-one']);
 const southwest=posts.filter(p=>southwestern.has(p.slug));
 const pasta=posts.filter(p=>/pasta|fusilli|gnocchi|ravioli|orzo|mac-and-cheese|fondutelli/i.test(p.slug));
-const groups=[{id:'quick-easy',title:'Quick & Easy',description:'Dinner ideas ready in about 35 minutes or less.',posts:quick},{id:'southwest',title:'Southwest',description:'Chile-forward favorites and Southwestern-inspired meals.',posts:southwest,link:'/southwestern-recipes/',linkLabel:'Explore Southwestern recipes'},{id:'pasta',title:'Pasta',description:'Cozy noodles, creamy sauces, and satisfying pasta dinners.',posts:pasta},{id:'all-dinners',title:'All Dinner Recipes',description:'Browse the complete dinner collection.',posts}];
+const groups=[{id:'quick-easy',title:'Quick & Easy',description:'Dinner ideas ready in about 35 minutes or less.',posts:quick},{id:'615-dinner',title:'6:15 Dinner',description:'Practical weeknight favorites for when dinner sneaks up on you.',posts:sixFifteen},{id:'southwest',title:'Southwest',description:'Chile-forward favorites and Southwestern-inspired meals.',posts:southwest,link:'/southwestern-recipes/',linkLabel:'Explore Southwestern recipes'},{id:'pasta',title:'Pasta',description:'Cozy noodles, creamy sauces, and satisfying pasta dinners.',posts:pasta},{id:'all-dinners',title:'All Dinner Recipes',description:'Browse the complete dinner collection.',posts}];
 ---
 <Base title="Dinner Recipes | Worth the Mess Kitchen" description="Practical dinners for real evenings, from quick skillet meals to cozy sheet-pan favorites.">
   <div class="dinner-page">
-    <header class="archive-heading"><h1>Dinner Recipes</h1><p>Practical dinners for real evenings, from quick skillet meals to cozy sheet-pan favorites.</p><a href={base('/category/recipes/dinner/615-dinner/')}>Browse 6:15 Dinner</a></header>
+    <header class="archive-heading"><h1>Dinner Recipes</h1><p>Practical dinners for real evenings, from quick skillet meals to cozy sheet-pan favorites.</p></header>
     <div>
       <nav class="dinner-jump" aria-label="Dinner collections"><span>Explore:</span>{groups.map(g=><a href={'#'+g.id}>{g.title}</a>)}</nav>
       {groups.filter(g=>g.posts.length).map(group=><section id={group.id} class="dinner-group" data-dinner-group><header><h2>{group.title}</h2><p>{group.description}</p>{group.link&&<a href={base(group.link)}>{group.linkLabel} →</a>}</header><DinnerCards posts={group.posts}/></section>)}

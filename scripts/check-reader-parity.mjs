@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const html=p=>fs.readFileSync(`dist/${p}/index.html`,'utf8');
-for(const [path,phrases] of Object.entries({'small-batch-recipes':['Small Batch Recipes','archive-card'],'dinner-recipes':['Dinner Recipes','Browse 6:15 Dinner','archive-card'],'cocktails':['Cocktail Recipes','archive-card'],'small-bites-big-impressions':['Small Bites, Big Impressions','archive-card']}))for(const phrase of phrases)assert.ok(html(path).includes(phrase),`${path}: missing ${phrase}`);
+for(const [path,phrases] of Object.entries({'small-batch-recipes':['Small Batch Recipes','archive-card'],'dinner-recipes':['Dinner Recipes','id="615-dinner"','archive-card'],'cocktails':['Cocktail Recipes','archive-card'],'small-bites-big-impressions':['Small Bites, Big Impressions','archive-card']}))for(const phrase of phrases)assert.ok(html(path).includes(phrase),`${path}: missing ${phrase}`);
 for(const path of ['small-batch-recipes','dinner-recipes','cocktails','small-bites-big-impressions']){const page=html(path);assert.equal((page.match(/type="search"/g)||[]).length,1,`${path}: expected only the general search field`);assert.ok(page.includes('header-recipe-search'),`${path}: general search is missing`);}
 
 const pie=html('dutch-apple-pie-with-homemade-salted-caramel');
