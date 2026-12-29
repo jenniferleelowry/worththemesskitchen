@@ -560,9 +560,12 @@
       "uid": 0
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 285 per soufflé, assuming four equal portions and the listed butter, sugar, eggs and milk, without an extra powdered-sugar garnish; servings vary.</p>\n",
+  "nutrition": {
+    "calories": "285"
+  },
   "image_url": "/images/wordpress/578d7eecd2a4.png",
   "wordpressId": 932,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

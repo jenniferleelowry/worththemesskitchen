@@ -601,9 +601,12 @@
       "uid": 0
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 520 per serving, assuming four portions, all the listed crab cakes and aioli, and all cooking oil absorbed; actual oil absorption, brands and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "520"
+  },
   "image_url": "/images/wordpress/f2036860fd7b.png",
   "wordpressId": 918,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

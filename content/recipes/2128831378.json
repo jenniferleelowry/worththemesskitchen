@@ -447,13 +447,14 @@
       ]
     }
   ],
-  "notes": "<p>Plain mild or medium New Mexican red chile powder can replace Dixon. Avoid chili seasoning blends with added cumin and other spices.Fully cool the pork before assembling, keep puff pastry cold and avoid stretching the dough.Extra filling can be served in tacos or frozen separately.The sauce is intended to be a smooth chile gravy rather than a tomato salsa.This is a home-developed, untested adaptation; timing and filling yield may vary.Total time excludes thawing the frozen pastry. Allow additional cooling or chilling time as needed. Effort: 2/5. Worth the Mess: 10/10.</p>",
+  "notes": "<p>Plain mild or medium New Mexican red chile powder can replace Dixon. Avoid chili seasoning blends with added cumin and other spices.Fully cool the pork before assembling, keep puff pastry cold and avoid stretching the dough.Extra filling can be served in tacos or frozen separately.The sauce is intended to be a smooth chile gravy rather than a tomato salsa.This is a home-developed, untested adaptation; timing and filling yield may vary.Total time excludes thawing the frozen pastry. Allow additional cooling or chilling time as needed. Effort: 2/5. Worth the Mess: 10/10.</p>\n<p><strong>Estimated calories:</strong> 310 per empanada, assuming 12 equal pastries, one 17-ounce package of puff pastry, the listed pork and sauce, and all the sauce served; pastry, pork fat and portions vary.</p>\n",
   "nutrition": {
-    "calories": ""
+    "calories": "310"
   },
   "custom_fields": {},
   "ingredient_links_type": "global",
   "wordpressId": 2128831378,
   "schemaVersion": 1,
-  "image_url": "/images/staging/63a6ba1bed62a0ba26e5d6fd.jpg"
+  "image_url": "/images/staging/63a6ba1bed62a0ba26e5d6fd.jpg",
+  "calories_estimated": true
 }

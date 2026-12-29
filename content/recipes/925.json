@@ -526,9 +526,12 @@
       "uid": 0
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 600 per serving, assuming four portions of the listed skin-on chicken and the champagne sauce, without additional sides; chicken size, skin and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "600"
+  },
   "image_url": "/images/wordpress/2b964884edad.png",
   "wordpressId": 925,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

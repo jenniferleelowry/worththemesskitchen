@@ -925,9 +925,12 @@
       "uid": 61
     }
   ],
-  "notes": "<p>The squash benefits from a longer sauté than the shallot. Cooking the squash for <strong>8 to 10 minutes</strong> before adding the stock gives the finished velouté a deeper squash flavor.<br />The shallot only needs <strong>1 to 2 minutes</strong> at the beginning. You want it softened and fragrant, not browned.<br />Straining the velouté after blending is optional for an everyday soup, but it makes a noticeable difference if you want the refined, silky texture that makes this feel like a true velouté rather than a rustic squash soup.</p>\n",
-  "nutrition": [],
+  "notes": "<p>The squash benefits from a longer sauté than the shallot. Cooking the squash for <strong>8 to 10 minutes</strong> before adding the stock gives the finished velouté a deeper squash flavor.<br />The shallot only needs <strong>1 to 2 minutes</strong> at the beginning. You want it softened and fragrant, not browned.<br />Straining the velouté after blending is optional for an everyday soup, but it makes a noticeable difference if you want the refined, silky texture that makes this feel like a true velouté rather than a rustic squash soup.</p>\n\n<p><strong>Estimated calories:</strong> 390 per first-course serving, assuming two portions, four tablespoons cream, two ounces pancetta and about one teaspoon scallion oil per serving; fat rendered and garnish amounts vary.</p>\n",
+  "nutrition": {
+    "calories": "390"
+  },
   "image_url": "/images/wordpress/014cb9737e1b.png",
   "wordpressId": 816,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

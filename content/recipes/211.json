@@ -16,7 +16,12 @@
         "slug": "breakfast"
       }
     ],
-    "cuisine": [],
+    "cuisine": [
+      {
+        "name": "American",
+        "slug": "american"
+      }
+    ],
     "keyword": [
       {
         "name": "morning glory muffins",

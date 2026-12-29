@@ -36,7 +36,12 @@
         "filter": "raw"
       }
     ],
-    "cuisine": [],
+    "cuisine": [
+      {
+        "name": "American",
+        "slug": "american"
+      }
+    ],
     "keyword": [
       {
         "name": "caramelized onion meatloaf",

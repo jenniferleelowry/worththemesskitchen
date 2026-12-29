@@ -36,7 +36,12 @@
         "filter": "raw"
       }
     ],
-    "cuisine": [],
+    "cuisine": [
+      {
+        "name": "British-inspired",
+        "slug": "british-inspired"
+      }
+    ],
     "keyword": [
       {
         "name": "shepherds pie",

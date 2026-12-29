@@ -48,7 +48,12 @@
         "filter": "raw"
       }
     ],
-    "cuisine": [],
+    "cuisine": [
+      {
+        "name": "Korean-inspired",
+        "slug": "korean-inspired"
+      }
+    ],
     "keyword": [
       {
         "name": "Korean inspired meatball bowls",

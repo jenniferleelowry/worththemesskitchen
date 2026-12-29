@@ -511,9 +511,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Series/category: Dinner for One, Not One Week.</p>\n<p>Austin angle: South Congress naming and Tex-Mex serving style.</p>\n<p>Primary promise: a 15-minute single-serving migas plate with crispy tortilla pieces, soft eggs, and classic Tex-Mex sides.</p>\n<p>Shortcut note: use pre-shredded cheese, store-bought salsa, and canned refried black beans.</p>\n<p>Serving note: warm the extra corn tortillas while the eggs finish cooking and heat the refried black beans in the microwave or a small saucepan.</p>\n<p>Suggested featured image filename: south-congress-migas-for-one-approved-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Series/category: Dinner for One, Not One Week.</p>\n<p>Austin angle: South Congress naming and Tex-Mex serving style.</p>\n<p>Primary promise: a 15-minute single-serving migas plate with crispy tortilla pieces, soft eggs, and classic Tex-Mex sides.</p>\n<p>Shortcut note: use pre-shredded cheese, store-bought salsa, and canned refried black beans.</p>\n<p>Serving note: warm the extra corn tortillas while the eggs finish cooking and heat the refried black beans in the microwave or a small saucepan.</p>\n<p>Suggested featured image filename: south-congress-migas-for-one-approved-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 420 per serving, assuming one plate with two small corn tortillas, two eggs and Monterey Jack, without additional serving sides; brands and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "420"
+  },
   "image_url": "/images/wordpress/438e2334e8b3.png",
   "wordpressId": 480,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

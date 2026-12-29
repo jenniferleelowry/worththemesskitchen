@@ -38,7 +38,20 @@
         "filter": "raw"
       }
     ],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "Dutch apple pie",
+        "slug": "dutch-apple-pie"
+      },
+      {
+        "name": "salted caramel apple pie",
+        "slug": "salted-caramel-apple-pie"
+      },
+      {
+        "name": "streusel apple pie",
+        "slug": "streusel-apple-pie"
+      }
+    ]
   },
   "equipment": [
     {

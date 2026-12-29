@@ -549,9 +549,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>- Veal stock is traditional because veal bones provide excellent gelatin, but rich homemade beef stock works well.<br />- Use unsalted or very low-sodium stock. Reduction concentrates salt dramatically.<br />- Keep the sauce at a gentle simmer rather than a hard boil.<br />- This recipe is intentionally traditional and time-intensive.</p>\n",
-  "nutrition": [],
+  "notes": "<p>- Veal stock is traditional because veal bones provide excellent gelatin, but rich homemade beef stock works well.<br />- Use unsalted or very low-sodium stock. Reduction concentrates salt dramatically.<br />- Keep the sauce at a gentle simmer rather than a hard boil.<br />- This recipe is intentionally traditional and time-intensive.</p>\n\n<p><strong>Estimated calories:</strong> 50 per tablespoon, assuming 16 tablespoons finished sauce, the listed butter and flour, and a typical prepared beef stock; stock richness, straining and reduction vary substantially.</p>\n",
+  "nutrition": {
+    "calories": "50"
+  },
   "image_url": "/images/wordpress/c9685082814b.png",
   "wordpressId": 644,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

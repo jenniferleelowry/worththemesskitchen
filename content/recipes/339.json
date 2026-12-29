@@ -410,9 +410,12 @@
       "uid": -1
     }
   ],
-  "notes": "<p>Lightly squeeze the grated zucchini as directed; moisture can vary between zucchini.</p>\n",
-  "nutrition": [],
+  "notes": "<p>Lightly squeeze the grated zucchini as directed; moisture can vary between zucchini.</p>\n\n<p><strong>Estimated calories:</strong> 285 per square, assuming nine pieces and the listed cake and crumb topping; ingredients and portion sizes vary.</p>\n",
+  "nutrition": {
+    "calories": "285"
+  },
   "image_url": "/images/wordpress/eecc0f46fe29.png",
   "wordpressId": 339,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }
