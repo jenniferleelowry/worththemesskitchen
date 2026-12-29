@@ -298,49 +298,49 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Add the bourbon, maple syrup, Angostura bitters, orange bitters, and grapefruit juice to a mixing glass with ice.</p>",
+          "text": "<p><strong>Mix the ingredients.</strong> Add the bourbon, maple syrup, Angostura bitters, orange bitters, and grapefruit juice to a mixing glass with ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Stir for about 20 seconds, until well chilled.</p>",
+          "text": "<p><strong>Stir until chilled.</strong> Stir for about 20 seconds, until well chilled.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Place one large ice cube in a rocks glass.</p>",
+          "text": "<p><strong>Prepare the glass.</strong> Place one large ice cube in a rocks glass.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Strain the cocktail over the ice.</p>",
+          "text": "<p><strong>Strain over ice.</strong> Strain the cocktail over the ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Twist the grapefruit peel over the drink to release its oils.</p>",
+          "text": "<p><strong>Express the grapefruit peel.</strong> Twist the grapefruit peel over the drink to release its oils.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Rub the grapefruit peel all the way around the rim of the glass, then either drop it into the cocktail or discard it.</p>",
+          "text": "<p><strong>Finish the rim.</strong> Rub the grapefruit peel all the way around the rim of the glass, then either drop it into the cocktail or discard it.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Garnish with a small grapefruit wedge if desired.</p>",
+          "text": "<p><strong>Garnish.</strong> Garnish with a small grapefruit wedge if desired.</p>",
           "image": 0,
           "ingredients": []
         }

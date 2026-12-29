@@ -185,7 +185,7 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>If using a seasoned rim, moisten the edge of a highball glass with a little lime juice and dip it in Tajín or salt.</p>",
+          "text": "<p><strong>Prepare the optional rim.</strong> If using a seasoned rim, moisten the edge of a highball glass with a little lime juice and dip it in Tajín or salt.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -193,7 +193,7 @@
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Fill the glass with ice.</p>",
+          "text": "<p><strong>Fill with ice.</strong> Fill the glass with ice.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -201,7 +201,7 @@
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Add the tequila and fresh lime juice.</p>",
+          "text": "<p><strong>Add tequila and lime.</strong> Add the tequila and fresh lime juice.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -209,7 +209,7 @@
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Top with tonic water to taste, stir gently and serve.</p>",
+          "text": "<p><strong>Top and serve.</strong> Top with tonic water to taste, stir gently and serve.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []

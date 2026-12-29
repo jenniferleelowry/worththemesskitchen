@@ -10,9 +10,27 @@
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
-    "course": [],
+    "course": [
+      {
+        "name": "Breakfast",
+        "slug": "breakfast"
+      }
+    ],
     "cuisine": [],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "morning glory muffins",
+        "slug": "morning-glory-muffins"
+      },
+      {
+        "name": "carrot oat muffins",
+        "slug": "carrot-oat-muffins"
+      },
+      {
+        "name": "walnut raisin muffins",
+        "slug": "walnut-raisin-muffins"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -286,7 +304,7 @@
         {
           "uid": 0,
           "name": "",
-          "text": "<p>Preheat oven to 350°F (175°C). Line or grease a 12-cup muffin tin.</p>",
+          "text": "<p><strong>Prepare the muffin tin.</strong> Preheat oven to 350°F (175°C). Line or grease a 12-cup muffin tin.</p>",
           "image": 0,
           "ingredients": []
         },
@@ -300,63 +318,63 @@
         {
           "uid": 2,
           "name": "",
-          "text": "<p>In a large bowl, whisk together the flours, rolled oats, salt, baking soda, cinnamon, and orange zest.</p>",
+          "text": "<p><strong>Mix the dry ingredients.</strong> In a large bowl, whisk together the flours, rolled oats, salt, baking soda, cinnamon, and orange zest.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Stir in the grated carrot, toasted walnuts, and raisins.</p>",
+          "text": "<p><strong>Add carrots, walnuts, and raisins.</strong> Stir in the grated carrot, toasted walnuts, and raisins.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Whisk egg whites, brown sugar, applesauce, and orange extract until smooth.</p>",
+          "text": "<p><strong>Mix the wet ingredients.</strong> Whisk egg whites, brown sugar, applesauce, and orange extract until smooth.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Add wet ingredients to dry ingredients and stir just until combined. Do not overmix.</p>",
+          "text": "<p><strong>Combine the batter.</strong> Add wet ingredients to dry ingredients and stir just until combined. Do not overmix.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Divide batter evenly among muffin cups.</p>",
+          "text": "<p><strong>Fill the muffin cups.</strong> Divide batter evenly among muffin cups.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Using the same mixing bowl (do not wash it), add topping oats and cinnamon and toss to coat so they absorb the remaining batter and spices left in the bowl.</p>",
+          "text": "<p><strong>Make the topping.</strong> Using the same mixing bowl (do not wash it), add topping oats and cinnamon and toss to coat so they absorb the remaining batter and spices left in the bowl.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p>Sprinkle the cinnamon-oat mixture evenly over each muffin.</p>",
+          "text": "<p><strong>Add the topping.</strong> Sprinkle the cinnamon-oat mixture evenly over each muffin.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
           "name": "",
-          "text": "<p>Bake for 20–22 minutes, until a toothpick inserted in the center comes out clean.</p>",
+          "text": "<p><strong>Bake the muffins.</strong> Bake for 20–22 minutes, until a toothpick inserted in the center comes out clean.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 10,
           "name": "",
-          "text": "<p>Let muffins cool in the pan for 10 minutes, then transfer to a wire rack.</p>",
+          "text": "<p><strong>Cool the muffins.</strong> Let muffins cool in the pan for 10 minutes, then transfer to a wire rack.</p>",
           "image": 0,
           "ingredients": []
         }

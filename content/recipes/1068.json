@@ -319,7 +319,7 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Heat the canola oil in a large saucepan over medium-high heat.</p>",
+          "text": "<p><strong>Heat the oil.</strong> Heat the canola oil in a large saucepan over medium-high heat.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": [],
@@ -328,7 +328,7 @@
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Add the onion, garlic, thyme, cinnamon, allspice, cloves, ginger, salt, pepper, and sugar. Cook for about 5 minutes, stirring often, until the onion is soft and lightly browned.</p>",
+          "text": "<p><strong>Cook the aromatics.</strong> Add the onion, garlic, thyme, cinnamon, allspice, cloves, ginger, salt, pepper, and sugar. Cook for about 5 minutes, stirring often, until the onion is soft and lightly browned.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": [],
@@ -337,7 +337,7 @@
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Add the sweet potatoes, chicken stock, and milk. Bring to a gentle simmer and cook for 15 to 20 minutes, until the sweet potatoes are very tender.</p>",
+          "text": "<p><strong>Simmer the sweet potatoes.</strong> Add the sweet potatoes, chicken stock, and milk. Bring to a gentle simmer and cook for 15 to 20 minutes, until the sweet potatoes are very tender.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": [],
@@ -346,7 +346,7 @@
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Remove from the heat and purée the soup until completely smooth using an immersion blender, or carefully blend in batches in a countertop blender.</p>",
+          "text": "<p><strong>Purée the soup.</strong> Remove from the heat and purée the soup until completely smooth using an immersion blender, or carefully blend in batches in a countertop blender.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": [],
@@ -355,7 +355,7 @@
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Stir in the heavy cream after cooking. Add the sherry, if using.</p>",
+          "text": "<p><strong>Add the cream.</strong> Stir in the heavy cream after cooking. Add the sherry, if using.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": [],
@@ -364,7 +364,7 @@
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Taste and adjust seasoning as needed. Rewarm gently if necessary, but do not boil after adding the cream.</p>",
+          "text": "<p><strong>Adjust the seasoning.</strong> Taste and adjust seasoning as needed. Rewarm gently if necessary, but do not boil after adding the cream.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": [],
@@ -373,7 +373,7 @@
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Serve hot, garnished with whipped cream and chopped chives, if desired.</p>",
+          "text": "<p><strong>Serve.</strong> Serve hot, garnished with whipped cream and chopped chives, if desired.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": [],

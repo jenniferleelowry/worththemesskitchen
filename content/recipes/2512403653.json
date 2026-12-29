@@ -138,31 +138,31 @@
       "instructions": [
         {
           "uid": 1,
-          "text": "<p>Add the garlic and salt to a mortar. Pound and grind with the pestle until the garlic is a very smooth paste, scraping down the sides as needed.</p>",
+          "text": "<p><strong>Grind the garlic.</strong> Add the garlic and salt to a mortar. Pound and grind with the pestle until the garlic is a very smooth paste, scraping down the sides as needed.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 2,
-          "text": "<p>Add the pasteurized egg yolk. Work with the pestle until thoroughly combined and creamy.</p>",
+          "text": "<p><strong>Add the egg yolk.</strong> Add the pasteurized egg yolk. Work with the pestle until thoroughly combined and creamy.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 3,
-          "text": "<p>Add the olive oil a few drops at a time while working the pestle continuously. Wait until each addition is incorporated before adding more. If oil pools on top, stop pouring and work it in before continuing.</p>",
+          "text": "<p><strong>Begin the emulsion.</strong> Add the olive oil a few drops at a time while working the pestle continuously. Wait until each addition is incorporated before adding more. If oil pools on top, stop pouring and work it in before continuing.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 4,
-          "text": "<p>Once the aioli is thickening and holding together, add the remaining oil in a very thin, slow stream, working constantly. Scrape down the sides as needed. If it becomes too thick, work in a teaspoon of cold water; add a little more only if needed.</p>",
+          "text": "<p><strong>Add the remaining oil.</strong> Once the aioli is thickening and holding together, add the remaining oil in a very thin, slow stream, working constantly. Scrape down the sides as needed. If it becomes too thick, work in a teaspoon of cold water; add a little more only if needed.</p>",
           "image": 0,
           "image_url": ""
         },
         {
           "uid": 5,
-          "text": "<p>Taste and adjust the salt. Serve with hot fries and steak, or cover and refrigerate promptly until serving.</p>",
+          "text": "<p><strong>Taste and serve.</strong> Taste and adjust the salt. Serve with hot fries and steak, or cover and refrigerate promptly until serving.</p>",
           "image": 0,
           "image_url": ""
         }

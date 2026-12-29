@@ -213,7 +213,7 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Place the honey and lemon juice in a heatproof mug.</p>",
+          "text": "<p><strong>Add honey and lemon.</strong> Place the honey and lemon juice in a heatproof mug.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -221,7 +221,7 @@
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Pour in the hot water and stir until the honey is dissolved.</p>",
+          "text": "<p><strong>Stir in hot water.</strong> Pour in the hot water and stir until the honey is dissolved.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -229,7 +229,7 @@
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Stir in the bourbon or whiskey.</p>",
+          "text": "<p><strong>Add whiskey.</strong> Stir in the bourbon or whiskey.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -237,7 +237,7 @@
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Finish with the cinnamon stick and lemon wheel. Add the optional cloves or ginger if desired.</p>",
+          "text": "<p><strong>Garnish and serve.</strong> Finish with the cinnamon stick and lemon wheel. Add the optional cloves or ginger if desired.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []

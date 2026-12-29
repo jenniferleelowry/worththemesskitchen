@@ -216,42 +216,42 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Stir coconut cream, lime juice, and vanilla in a small cup until smooth.</p>",
+          "text": "<p><strong>Mix the coconut cream.</strong> Stir coconut cream, lime juice, and vanilla in a small cup until smooth.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Divide ice cream between two tall glasses.</p>",
+          "text": "<p><strong>Scoop the ice cream.</strong> Divide ice cream between two tall glasses.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Pour Dr Pepper over the ice cream.</p>",
+          "text": "<p><strong>Add the soda.</strong> Pour Dr Pepper over the ice cream.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Drizzle coconut-lime mixture into each glass.</p>",
+          "text": "<p><strong>Drizzle the coconut mixture.</strong> Drizzle coconut-lime mixture into each glass.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Finish with lime and a tiny pinch of flaky salt if using.</p>",
+          "text": "<p><strong>Garnish.</strong> Finish with lime and a tiny pinch of flaky salt if using.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Serve immediately with spoons and straws.</p>",
+          "text": "<p><strong>Serve immediately.</strong> Serve immediately with spoons and straws.</p>",
           "image": 0,
           "ingredients": []
         }

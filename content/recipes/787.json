@@ -37,7 +37,20 @@
       }
     ],
     "cuisine": [],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "butternut squash mac and cheese",
+        "slug": "butternut-squash-mac-and-cheese"
+      },
+      {
+        "name": "sage breadcrumb mac and cheese",
+        "slug": "sage-breadcrumb-mac-and-cheese"
+      },
+      {
+        "name": "baked squash pasta",
+        "slug": "baked-squash-pasta"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -391,112 +404,112 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Preheat the oven to 400°F. Lightly butter a 9 x 13-inch baking dish or a similar 3-quart casserole dish.</p>",
+          "text": "<p><strong>Prepare the oven and dish.</strong> Preheat the oven to 400°F. Lightly butter a 9 x 13-inch baking dish or a similar 3-quart casserole dish.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Bring a large pot of well-salted water to a boil. Cook the pasta until just shy of al dente.</p>",
+          "text": "<p><strong>Cook the pasta.</strong> Bring a large pot of well-salted water to a boil. Cook the pasta until just shy of al dente.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Drain the pasta and set aside. Do not rinse it.</p>",
+          "text": "<p><strong>Drain the pasta.</strong> Drain the pasta and set aside. Do not rinse it.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Melt the butter with the olive oil in a large saucepan or Dutch oven over medium heat. Add the onion and cook for 5 to 6 minutes, until soft and translucent. Add the garlic and cook for 30 seconds.</p>",
+          "text": "<p><strong>Cook the onion.</strong> Melt the butter with the olive oil in a large saucepan or Dutch oven over medium heat. Add the onion and cook for 5 to 6 minutes, until soft and translucent. Add the garlic and cook for 30 seconds.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Add the butternut squash and broth. Bring to a simmer, cover, and cook for 12 to 15 minutes, until the squash is completely tender when pierced with a fork.</p>",
+          "text": "<p><strong>Simmer the squash.</strong> Add the butternut squash and broth. Bring to a simmer, cover, and cook for 12 to 15 minutes, until the squash is completely tender when pierced with a fork.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Carefully blend the squash mixture until smooth using an immersion blender, or transfer it to a countertop blender in batches.</p>",
+          "text": "<p><strong>Blend the squash.</strong> Carefully blend the squash mixture until smooth using an immersion blender, or transfer it to a countertop blender in batches.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Return the puree to low heat. Stir in the milk, cream, Dijon, nutmeg, salt, and pepper. Heat until steaming but not boiling.</p>",
+          "text": "<p><strong>Season the sauce.</strong> Return the puree to low heat. Stir in the milk, cream, Dijon, nutmeg, salt, and pepper. Heat until steaming but not boiling.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p>Add the cheddar, Gruyère, and Parmesan a handful at a time, stirring until each addition melts before adding the next. The sauce should be glossy, smooth, and thick enough to coat the back of a spoon.</p>",
+          "text": "<p><strong>Melt the cheeses.</strong> Add the cheddar, Gruyère, and Parmesan a handful at a time, stirring until each addition melts before adding the next. The sauce should be glossy, smooth, and thick enough to coat the back of a spoon.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
           "name": "",
-          "text": "<p>Fold the cooked pasta into the cheese sauce until every piece is well coated. Taste and adjust the salt and pepper if needed.</p>",
+          "text": "<p><strong>Combine pasta and sauce.</strong> Fold the cooked pasta into the cheese sauce until every piece is well coated. Taste and adjust the salt and pepper if needed.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 10,
           "name": "",
-          "text": "<p>Transfer the mac and cheese to the prepared baking dish and spread it into an even layer without packing it down.</p>",
+          "text": "<p><strong>Fill the baking dish.</strong> Transfer the mac and cheese to the prepared baking dish and spread it into an even layer without packing it down.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 11,
           "name": "",
-          "text": "<p>Melt the butter in a small skillet over medium heat. Add the chopped sage and cook for about 30 seconds, until fragrant.</p>",
+          "text": "<p><strong>Warm the sage.</strong> Melt the butter in a small skillet over medium heat. Add the chopped sage and cook for about 30 seconds, until fragrant.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 12,
           "name": "",
-          "text": "<p>Add the panko and a pinch of salt. Cook, stirring frequently, for 2 to 3 minutes, until the breadcrumbs are lightly golden. Remove from the heat and stir in the Parmesan.</p>",
+          "text": "<p><strong>Toast the breadcrumbs.</strong> Add the panko and a pinch of salt. Cook, stirring frequently, for 2 to 3 minutes, until the breadcrumbs are lightly golden. Remove from the heat and stir in the Parmesan.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 13,
           "name": "",
-          "text": "<p>Scatter the sage breadcrumbs evenly over the mac and cheese.</p>",
+          "text": "<p><strong>Add the topping.</strong> Scatter the sage breadcrumbs evenly over the mac and cheese.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 14,
           "name": "",
-          "text": "<p>Bake for 18 to 22 minutes, until the sauce is bubbling around the edges and the breadcrumb topping is deeply golden in spots.</p>",
+          "text": "<p><strong>Bake the mac and cheese.</strong> Bake for 18 to 22 minutes, until the sauce is bubbling around the edges and the breadcrumb topping is deeply golden in spots.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 15,
           "name": "",
-          "text": "<p>If you want a little more color, broil for 1 to 2 minutes at the end, watching closely so the breadcrumbs do not burn.</p>",
+          "text": "<p><strong>Broil if desired.</strong> If you want a little more color, broil for 1 to 2 minutes at the end, watching closely so the breadcrumbs do not burn.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 16,
           "name": "",
-          "text": "<p>Let the mac and cheese rest for 5 to 10 minutes before serving.</p>",
+          "text": "<p><strong>Rest and serve.</strong> Let the mac and cheese rest for 5 to 10 minutes before serving.</p>",
           "image": 0,
           "ingredients": []
         }

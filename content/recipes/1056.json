@@ -206,7 +206,7 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Fill a cocktail shaker with ice. Add the tequila, lime juice, triple sec and ½ ounce orange juice.</p>",
+          "text": "<p><strong>Fill the shaker.</strong> Fill a cocktail shaker with ice. Add the tequila, lime juice, triple sec and ½ ounce orange juice.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -214,7 +214,7 @@
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Shake until well chilled.</p>",
+          "text": "<p><strong>Shake until chilled.</strong> Shake until well chilled.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -222,7 +222,7 @@
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Strain over fresh ice in a rocks glass without a salt rim.</p>",
+          "text": "<p><strong>Strain over ice.</strong> Strain over fresh ice in a rocks glass without a salt rim.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -230,7 +230,7 @@
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Taste and add a little more orange juice if desired, up to 1 ounce total. Garnish with lime or orange if using.</p>",
+          "text": "<p><strong>Adjust and garnish.</strong> Taste and add a little more orange juice if desired, up to 1 ounce total. Garnish with lime or orange if using.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []

@@ -37,7 +37,20 @@
       }
     ],
     "cuisine": [],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "caramelized onion meatloaf",
+        "slug": "caramelized-onion-meatloaf"
+      },
+      {
+        "name": "Gruyère meatloaf",
+        "slug": "gruy-re-meatloaf"
+      },
+      {
+        "name": "beef meatloaf",
+        "slug": "beef-meatloaf"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -360,126 +373,126 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Heat the olive oil in a large skillet over medium-low heat. Add the sliced onions and salt.</p>",
+          "text": "<p><strong>Start the onions.</strong> Heat the olive oil in a large skillet over medium-low heat. Add the sliced onions and salt.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Cook slowly for 25 to 30 minutes, stirring every few minutes, until the onions are soft, deeply golden, and jammy. If they begin to brown too quickly, lower the heat.</p>",
+          "text": "<p><strong>Caramelize the onions.</strong> Cook slowly for 25 to 30 minutes, stirring every few minutes, until the onions are soft, deeply golden, and jammy. If they begin to brown too quickly, lower the heat.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Stir in the thyme during the last 2 minutes of cooking.</p>",
+          "text": "<p><strong>Add the thyme.</strong> Stir in the thyme during the last 2 minutes of cooking.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Remove from the heat and let cool slightly.</p>",
+          "text": "<p><strong>Cool the onions.</strong> Remove from the heat and let cool slightly.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Preheat the oven to 400°F.</p>",
+          "text": "<p><strong>Preheat the oven.</strong> Preheat the oven to 400°F.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Line a rimmed baking sheet with parchment paper or lightly grease a baking dish.</p>",
+          "text": "<p><strong>Prepare the pan.</strong> Line a rimmed baking sheet with parchment paper or lightly grease a baking dish.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>In a large bowl, whisk together the eggs, panko, milk, garlic, Worcestershire, ketchup, Dijon, salt, pepper, and parsley.</p>",
+          "text": "<p><strong>Mix the binders and seasonings.</strong> In a large bowl, whisk together the eggs, panko, milk, garlic, Worcestershire, ketchup, Dijon, salt, pepper, and parsley.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p>Add the ground beef, shredded Gruyère, and 1 cup of the cooled caramelized onions.</p>",
+          "text": "<p><strong>Add the beef and cheese.</strong> Add the ground beef, shredded Gruyère, and 1 cup of the cooled caramelized onions.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
           "name": "",
-          "text": "<p>Using your hands, gently mix just until everything is combined. Do not overwork the meat or the finished meatloaf can become dense.</p>",
+          "text": "<p><strong>Combine gently.</strong> Using your hands, gently mix just until everything is combined. Do not overwork the meat or the finished meatloaf can become dense.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 10,
           "name": "",
-          "text": "<p>Transfer the mixture to the prepared pan and shape it into a free-form loaf about 9 inches long and 5 inches wide.</p>",
+          "text": "<p><strong>Shape the loaf.</strong> Transfer the mixture to the prepared pan and shape it into a free-form loaf about 9 inches long and 5 inches wide.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 11,
           "name": "",
-          "text": "<p>A free-form loaf gives you more browned edges than baking it inside a loaf pan.</p>",
+          "text": "<p><strong>Make a free-form loaf.</strong> A free-form loaf gives you more browned edges than baking it inside a loaf pan.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 12,
           "name": "",
-          "text": "<p>In a small bowl, stir together the ketchup, Dijon, brown sugar, and Worcestershire.</p>",
+          "text": "<p><strong>Mix the glaze.</strong> In a small bowl, stir together the ketchup, Dijon, brown sugar, and Worcestershire.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 13,
           "name": "",
-          "text": "<p>Spread about two-thirds of the glaze over the top and sides of the meatloaf.</p>",
+          "text": "<p><strong>Glaze the loaf.</strong> Spread about two-thirds of the glaze over the top and sides of the meatloaf.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 14,
           "name": "",
-          "text": "<p>Bake for 35 minutes.</p>",
+          "text": "<p><strong>Begin baking.</strong> Bake for 35 minutes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 15,
           "name": "",
-          "text": "<p>Remove the meatloaf from the oven and brush with the remaining glaze.</p>",
+          "text": "<p><strong>Add the remaining glaze.</strong> Remove the meatloaf from the oven and brush with the remaining glaze.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 16,
           "name": "",
-          "text": "<p>Return to the oven and bake for another 15 to 20 minutes, or until the center reaches 160°F on an instant-read thermometer.</p>",
+          "text": "<p><strong>Bake until cooked.</strong> Return to the oven and bake for another 15 to 20 minutes, or until the center reaches 160°F on an instant-read thermometer.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 17,
           "name": "",
-          "text": "<p>Let the meatloaf rest for 10 minutes before slicing.</p>",
+          "text": "<p><strong>Rest before slicing.</strong> Let the meatloaf rest for 10 minutes before slicing.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 18,
           "name": "",
-          "text": "<p>If you have extra caramelized onions, spoon a small amount over the top just before serving.</p>",
+          "text": "<p><strong>Finish with onions.</strong> If you have extra caramelized onions, spoon a small amount over the top just before serving.</p>",
           "image": 0,
           "ingredients": []
         }

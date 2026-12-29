@@ -270,49 +270,49 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Chill a coupe or Nick &amp; Nora glass.</p>",
+          "text": "<p><strong>Chill the glass.</strong> Chill a coupe or Nick &amp; Nora glass.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Add the dill sprig to a cocktail shaker and lightly press it with a muddler or the back of a spoon. Do not pulverize it.</p>",
+          "text": "<p><strong>Muddle the dill.</strong> Add the dill sprig to a cocktail shaker and lightly press it with a muddler or the back of a spoon. Do not pulverize it.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Add the gin, fresh lime juice, simple syrup, celery bitters, and a generous scoop of ice.</p>",
+          "text": "<p><strong>Add the cocktail ingredients.</strong> Add the gin, fresh lime juice, simple syrup, celery bitters, and a generous scoop of ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Shake very well until the shaker feels thoroughly cold, about 12 to 15 seconds.</p>",
+          "text": "<p><strong>Shake until cold.</strong> Shake very well until the shaker feels thoroughly cold, about 12 to 15 seconds.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Double-strain into the chilled glass through a fine mesh strainer.</p>",
+          "text": "<p><strong>Double-strain.</strong> Double-strain into the chilled glass through a fine mesh strainer.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Garnish with a delicate sprig of dill and, if you like, a small lime wedge.</p>",
+          "text": "<p><strong>Garnish.</strong> Garnish with a delicate sprig of dill and, if you like, a small lime wedge.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Taste and adjust future rounds with up to 3/4 ounce simple syrup if you prefer a sweeter, cordial-style gimlet.</p>",
+          "text": "<p><strong>Adjust future servings.</strong> Taste and adjust future rounds with up to 3/4 ounce simple syrup if you prefer a sweeter, cordial-style gimlet.</p>",
           "image": 0,
           "ingredients": []
         }

@@ -231,35 +231,35 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Add the gin, elderflower liqueur, and lemon juice to a cocktail shaker filled with ice.</p>",
+          "text": "<p><strong>Fill the shaker.</strong> Add the gin, elderflower liqueur, and lemon juice to a cocktail shaker filled with ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Shake for about 10 seconds, until well chilled.</p>",
+          "text": "<p><strong>Shake until chilled.</strong> Shake for about 10 seconds, until well chilled.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Strain into a coupe or flute.</p>",
+          "text": "<p><strong>Strain the drink.</strong> Strain into a coupe or flute.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Top with sparkling wine.</p>",
+          "text": "<p><strong>Add sparkling wine.</strong> Top with sparkling wine.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Garnish with a lemon twist and serve immediately.</p>",
+          "text": "<p><strong>Garnish and serve.</strong> Garnish with a lemon twist and serve immediately.</p>",
           "image": 0,
           "ingredients": []
         }

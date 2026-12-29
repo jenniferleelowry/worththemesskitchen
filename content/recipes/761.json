@@ -49,7 +49,20 @@
       }
     ],
     "cuisine": [],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "Korean inspired meatball bowls",
+        "slug": "korean-inspired-meatball-bowls"
+      },
+      {
+        "name": "gochujang mayo",
+        "slug": "gochujang-mayo"
+      },
+      {
+        "name": "Korean BBQ meatballs",
+        "slug": "korean-bbq-meatballs"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -555,126 +568,126 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Preheat the oven to 425°F.</p>",
+          "text": "<p><strong>Preheat the oven.</strong> Preheat the oven to 425°F.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Line a rimmed baking sheet with parchment paper.</p>",
+          "text": "<p><strong>Prepare the baking sheet.</strong> Line a rimmed baking sheet with parchment paper.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>In a large bowl, combine the ground meat, egg, panko, soy sauce, sesame oil, garlic, ginger, scallions, salt, and pepper.</p>",
+          "text": "<p><strong>Combine the meatball mixture.</strong> In a large bowl, combine the ground meat, egg, panko, soy sauce, sesame oil, garlic, ginger, scallions, salt, and pepper.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Mix gently just until combined.</p>",
+          "text": "<p><strong>Mix gently.</strong> Mix gently just until combined.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Shape into about 18 meatballs and arrange them on the prepared baking sheet.</p>",
+          "text": "<p><strong>Shape the meatballs.</strong> Shape into about 18 meatballs and arrange them on the prepared baking sheet.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Bake for 14 to 16 minutes, until browned and cooked through.</p>",
+          "text": "<p><strong>Bake the meatballs.</strong> Bake for 14 to 16 minutes, until browned and cooked through.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Ground beef should reach 160°F internally. Ground turkey or chicken should reach 165°F.</p>",
+          "text": "<p><strong>Check the temperature.</strong> Ground beef should reach 160°F internally. Ground turkey or chicken should reach 165°F.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p>While the meatballs cook, combine the soy sauce, brown sugar, gochujang, rice vinegar, sesame oil, ginger, and garlic in a small saucepan.</p>",
+          "text": "<p><strong>Combine the glaze ingredients.</strong> While the meatballs cook, combine the soy sauce, brown sugar, gochujang, rice vinegar, sesame oil, ginger, and garlic in a small saucepan.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
           "name": "",
-          "text": "<p>In a small bowl, stir together the cornstarch and water until smooth.</p>",
+          "text": "<p><strong>Mix the cornstarch slurry.</strong> In a small bowl, stir together the cornstarch and water until smooth.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 10,
           "name": "",
-          "text": "<p>Bring the sauce to a gentle simmer over medium heat, then whisk in the cornstarch mixture.</p>",
+          "text": "<p><strong>Simmer and thicken the sauce.</strong> Bring the sauce to a gentle simmer over medium heat, then whisk in the cornstarch mixture.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 11,
           "name": "",
-          "text": "<p>Cook for 1 to 2 minutes, until glossy and slightly thickened.</p>",
+          "text": "<p><strong>Finish the glaze.</strong> Cook for 1 to 2 minutes, until glossy and slightly thickened.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 12,
           "name": "",
-          "text": "<p>Transfer the cooked meatballs to the saucepan or a large bowl.</p>",
+          "text": "<p><strong>Transfer the meatballs.</strong> Transfer the cooked meatballs to the saucepan or a large bowl.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 13,
           "name": "",
-          "text": "<p>Pour the warm glaze over the meatballs and toss gently until evenly coated.</p>",
+          "text": "<p><strong>Coat the meatballs.</strong> Pour the warm glaze over the meatballs and toss gently until evenly coated.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 14,
           "name": "",
-          "text": "<p>In a small bowl, stir together the mayonnaise, gochujang, rice vinegar, sesame oil, and honey.</p>",
+          "text": "<p><strong>Mix the gochujang mayo.</strong> In a small bowl, stir together the mayonnaise, gochujang, rice vinegar, sesame oil, and honey.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 15,
           "name": "",
-          "text": "<p>Taste and add more gochujang if you want it spicier.</p>",
+          "text": "<p><strong>Adjust the heat.</strong> Taste and add more gochujang if you want it spicier.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 16,
           "name": "",
-          "text": "<p>Divide the hot rice among four bowls.</p>",
+          "text": "<p><strong>Portion the rice.</strong> Divide the hot rice among four bowls.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 17,
           "name": "",
-          "text": "<p>Top with glazed meatballs, cucumber, carrots, and cabbage.</p>",
+          "text": "<p><strong>Add the meatballs and vegetables.</strong> Top with glazed meatballs, cucumber, carrots, and cabbage.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 18,
           "name": "",
-          "text": "<p>Drizzle with gochujang mayo and finish with scallions, sesame seeds, cilantro if using, and a little chili crisp if you want extra heat.</p>",
+          "text": "<p><strong>Garnish and serve.</strong> Drizzle with gochujang mayo and finish with scallions, sesame seeds, cilantro if using, and a little chili crisp if you want extra heat.</p>",
           "image": 0,
           "ingredients": []
         }

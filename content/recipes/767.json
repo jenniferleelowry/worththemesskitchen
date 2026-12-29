@@ -37,7 +37,20 @@
       }
     ],
     "cuisine": [],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "apple fritter snack cake",
+        "slug": "apple-fritter-snack-cake"
+      },
+      {
+        "name": "brown butter apple cake",
+        "slug": "brown-butter-apple-cake"
+      },
+      {
+        "name": "cinnamon apple cake",
+        "slug": "cinnamon-apple-cake"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -472,175 +485,175 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Place the 10 tablespoons of butter in a light-colored saucepan over medium heat.</p>",
+          "text": "<p><strong>Melt the butter.</strong> Place the 10 tablespoons of butter in a light-colored saucepan over medium heat.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Cook, swirling occasionally, until the butter foams and the milk solids turn golden brown and smell nutty, about 5 to 7 minutes.</p>",
+          "text": "<p><strong>Brown the butter.</strong> Cook, swirling occasionally, until the butter foams and the milk solids turn golden brown and smell nutty, about 5 to 7 minutes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Immediately pour the browned butter into a heatproof bowl, scraping in all of the browned bits. Let cool for 10 to 15 minutes.</p>",
+          "text": "<p><strong>Cool the brown butter.</strong> Immediately pour the browned butter into a heatproof bowl, scraping in all of the browned bits. Let cool for 10 to 15 minutes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>In a skillet over medium heat, melt 1 tablespoon butter.</p>",
+          "text": "<p><strong>Melt butter for the apples.</strong> In a skillet over medium heat, melt 1 tablespoon butter.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Add the diced apples, brown sugar, cinnamon, lemon juice, and a pinch of salt.</p>",
+          "text": "<p><strong>Season the apples.</strong> Add the diced apples, brown sugar, cinnamon, lemon juice, and a pinch of salt.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Cook for 5 to 7 minutes, stirring occasionally, until the apples are just tender and glossy but still hold their shape.</p>",
+          "text": "<p><strong>Cook the apples.</strong> Cook for 5 to 7 minutes, stirring occasionally, until the apples are just tender and glossy but still hold their shape.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Set aside to cool slightly.</p>",
+          "text": "<p><strong>Cool the apples.</strong> Set aside to cool slightly.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p>Preheat the oven to 350°F.</p>",
+          "text": "<p><strong>Preheat the oven.</strong> Preheat the oven to 350°F.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
           "name": "",
-          "text": "<p>Grease an 8-inch square baking pan and line it with parchment paper, leaving a little overhang on two sides.</p>",
+          "text": "<p><strong>Prepare the pan.</strong> Grease an 8-inch square baking pan and line it with parchment paper, leaving a little overhang on two sides.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 10,
           "name": "",
-          "text": "<p>In a medium bowl, whisk together the flour, baking powder, baking soda, salt, cinnamon, and nutmeg.</p>",
+          "text": "<p><strong>Mix the dry ingredients.</strong> In a medium bowl, whisk together the flour, baking powder, baking soda, salt, cinnamon, and nutmeg.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 11,
           "name": "",
-          "text": "<p>In a large bowl, whisk together the cooled brown butter, granulated sugar, brown sugar, eggs, and vanilla until smooth.</p>",
+          "text": "<p><strong>Mix the wet ingredients.</strong> In a large bowl, whisk together the cooled brown butter, granulated sugar, brown sugar, eggs, and vanilla until smooth.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 12,
           "name": "",
-          "text": "<p>Whisk in the sour cream and milk.</p>",
+          "text": "<p><strong>Add sour cream and milk.</strong> Whisk in the sour cream and milk.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 13,
           "name": "",
-          "text": "<p>Add the dry ingredients and fold just until combined. Do not overmix.</p>",
+          "text": "<p><strong>Combine the batter.</strong> Add the dry ingredients and fold just until combined. Do not overmix.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 14,
           "name": "",
-          "text": "<p>In a small bowl, stir together the brown sugar, cinnamon, flour, and melted butter until it forms a thick, spoonable paste.</p>",
+          "text": "<p><strong>Make the cinnamon swirl.</strong> In a small bowl, stir together the brown sugar, cinnamon, flour, and melted butter until it forms a thick, spoonable paste.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 15,
           "name": "",
-          "text": "<p>Spread half of the cake batter into the prepared pan.</p>",
+          "text": "<p><strong>Spread the first batter layer.</strong> Spread half of the cake batter into the prepared pan.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 16,
           "name": "",
-          "text": "<p>Scatter half of the cooked apples over the batter.</p>",
+          "text": "<p><strong>Add the first apple layer.</strong> Scatter half of the cooked apples over the batter.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 17,
           "name": "",
-          "text": "<p>Drop small spoonfuls of half of the cinnamon swirl over the apples.</p>",
+          "text": "<p><strong>Add the first swirl layer.</strong> Drop small spoonfuls of half of the cinnamon swirl over the apples.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 18,
           "name": "",
-          "text": "<p>Spread the remaining batter on top, then add the rest of the apples and the remaining cinnamon swirl.</p>",
+          "text": "<p><strong>Add the remaining layers.</strong> Spread the remaining batter on top, then add the rest of the apples and the remaining cinnamon swirl.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 19,
           "name": "",
-          "text": "<p>Use the tip of a knife to gently swirl the top once or twice. Do not overmix the layers.</p>",
+          "text": "<p><strong>Swirl the top.</strong> Use the tip of a knife to gently swirl the top once or twice. Do not overmix the layers.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 20,
           "name": "",
-          "text": "<p>Bake for 36 to 42 minutes, or until the center is set and a toothpick inserted into the cake comes out with a few moist crumbs but no wet batter.</p>",
+          "text": "<p><strong>Bake the cake.</strong> Bake for 36 to 42 minutes, or until the center is set and a toothpick inserted into the cake comes out with a few moist crumbs but no wet batter.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 21,
           "name": "",
-          "text": "<p>Let the cake cool in the pan for about 20 minutes.</p>",
+          "text": "<p><strong>Cool the cake.</strong> Let the cake cool in the pan for about 20 minutes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 22,
           "name": "",
-          "text": "<p>Whisk together the powdered sugar, milk, vanilla, and salt until smooth.</p>",
+          "text": "<p><strong>Mix the glaze.</strong> Whisk together the powdered sugar, milk, vanilla, and salt until smooth.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 23,
           "name": "",
-          "text": "<p>The glaze should be pourable but not watery.</p>",
+          "text": "<p><strong>Check the glaze consistency.</strong> The glaze should be pourable but not watery.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 24,
           "name": "",
-          "text": "<p>Drizzle it over the cake while the cake is still slightly warm so some of it melts into the cinnamon-apple top.</p>",
+          "text": "<p><strong>Glaze the cake.</strong> Drizzle it over the cake while the cake is still slightly warm so some of it melts into the cinnamon-apple top.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 25,
           "name": "",
-          "text": "<p>Let the glaze set for 10 to 15 minutes before slicing.</p>",
+          "text": "<p><strong>Set and slice.</strong> Let the glaze set for 10 to 15 minutes before slicing.</p>",
           "image": 0,
           "ingredients": []
         }

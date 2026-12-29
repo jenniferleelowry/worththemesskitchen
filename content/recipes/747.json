@@ -37,7 +37,20 @@
       }
     ],
     "cuisine": [],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "shepherds pie",
+        "slug": "shepherds-pie"
+      },
+      {
+        "name": "mashed potato pie",
+        "slug": "mashed-potato-pie"
+      },
+      {
+        "name": "shepherds pie with carrots",
+        "slug": "shepherds-pie-with-carrots"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -368,140 +381,140 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Place the potatoes in a large pot and cover with cold, well-salted water. Bring to a boil, then reduce to a steady simmer and cook for 15 to 18 minutes, or until the potatoes are very tender.</p>",
+          "text": "<p><strong>Cook the potatoes.</strong> Place the potatoes in a large pot and cover with cold, well-salted water. Bring to a boil, then reduce to a steady simmer and cook for 15 to 18 minutes, or until the potatoes are very tender.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Drain well and return the potatoes to the hot pot for a minute to let excess moisture evaporate.</p>",
+          "text": "<p><strong>Drain the potatoes.</strong> Drain well and return the potatoes to the hot pot for a minute to let excess moisture evaporate.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Add the butter, warm milk, sour cream, salt, pepper, and 1/4 cup of the Parmesan. Mash until creamy but still slightly rustic. Set aside.</p>",
+          "text": "<p><strong>Mash the potatoes.</strong> Add the butter, warm milk, sour cream, salt, pepper, and 1/4 cup of the Parmesan. Mash until creamy but still slightly rustic. Set aside.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Preheat the oven to 400°F.</p>",
+          "text": "<p><strong>Preheat the oven.</strong> Preheat the oven to 400°F.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Heat the olive oil in a large skillet over medium-high heat. Add the ground lamb or ground beef and cook, breaking it into small pieces, until deeply browned, about 6 to 8 minutes.</p>",
+          "text": "<p><strong>Brown the meat.</strong> Heat the olive oil in a large skillet over medium-high heat. Add the ground lamb or ground beef and cook, breaking it into small pieces, until deeply browned, about 6 to 8 minutes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>If the meat gives off a large amount of fat, spoon off the excess, leaving about 1 tablespoon in the pan.</p>",
+          "text": "<p><strong>Drain excess fat.</strong> If the meat gives off a large amount of fat, spoon off the excess, leaving about 1 tablespoon in the pan.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Add the onion and carrots to the skillet. Reduce the heat to medium and cook for 7 to 9 minutes, stirring occasionally, until the vegetables begin to soften.</p>",
+          "text": "<p><strong>Cook the vegetables.</strong> Add the onion and carrots to the skillet. Reduce the heat to medium and cook for 7 to 9 minutes, stirring occasionally, until the vegetables begin to soften.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p>Add the garlic and cook for 30 seconds.</p>",
+          "text": "<p><strong>Add the garlic.</strong> Add the garlic and cook for 30 seconds.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
           "name": "",
-          "text": "<p>Stir in the tomato paste, Worcestershire, thyme, rosemary, salt, and pepper. Cook for 1 to 2 minutes, until the tomato paste darkens slightly.</p>",
+          "text": "<p><strong>Season the filling.</strong> Stir in the tomato paste, Worcestershire, thyme, rosemary, salt, and pepper. Cook for 1 to 2 minutes, until the tomato paste darkens slightly.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 10,
           "name": "",
-          "text": "<p>Sprinkle the flour over the mixture and stir for 1 minute.</p>",
+          "text": "<p><strong>Add the flour.</strong> Sprinkle the flour over the mixture and stir for 1 minute.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 11,
           "name": "",
-          "text": "<p>Pour in the red wine and scrape up any browned bits from the bottom of the skillet.</p>",
+          "text": "<p><strong>Deglaze the pan.</strong> Pour in the red wine and scrape up any browned bits from the bottom of the skillet.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 12,
           "name": "",
-          "text": "<p>Simmer for 2 to 3 minutes, then add the beef broth and Dijon mustard.</p>",
+          "text": "<p><strong>Add broth and mustard.</strong> Simmer for 2 to 3 minutes, then add the beef broth and Dijon mustard.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 13,
           "name": "",
-          "text": "<p>Reduce the heat to medium-low and simmer for 6 to 8 minutes, until the mixture becomes thick and glossy. The filling should be saucy but not watery.</p>",
+          "text": "<p><strong>Simmer the filling.</strong> Reduce the heat to medium-low and simmer for 6 to 8 minutes, until the mixture becomes thick and glossy. The filling should be saucy but not watery.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 14,
           "name": "",
-          "text": "<p>Taste and adjust the salt and pepper if needed.</p>",
+          "text": "<p><strong>Adjust the seasoning.</strong> Taste and adjust the salt and pepper if needed.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 15,
           "name": "",
-          "text": "<p>Transfer the filling to a 2 1/2- to 3-quart baking dish.</p>",
+          "text": "<p><strong>Fill the baking dish.</strong> Transfer the filling to a 2 1/2- to 3-quart baking dish.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 16,
           "name": "",
-          "text": "<p>Spoon the mashed potatoes over the filling and gently spread them all the way to the edges. Use the back of a spoon or a fork to create peaks and ridges across the surface.</p>",
+          "text": "<p><strong>Add the potato topping.</strong> Spoon the mashed potatoes over the filling and gently spread them all the way to the edges. Use the back of a spoon or a fork to create peaks and ridges across the surface.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 17,
           "name": "",
-          "text": "<p>Sprinkle the remaining 1/4 cup Parmesan over the potatoes.</p>",
+          "text": "<p><strong>Add the Parmesan.</strong> Sprinkle the remaining 1/4 cup Parmesan over the potatoes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 18,
           "name": "",
-          "text": "<p>Bake for 25 to 30 minutes, until the filling is bubbling around the edges.</p>",
+          "text": "<p><strong>Bake the pie.</strong> Bake for 25 to 30 minutes, until the filling is bubbling around the edges.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 19,
           "name": "",
-          "text": "<p>For a more deeply golden top, switch the oven to broil for the final 2 to 4 minutes. Watch closely so the potatoes brown without burning.</p>",
+          "text": "<p><strong>Broil if desired.</strong> For a more deeply golden top, switch the oven to broil for the final 2 to 4 minutes. Watch closely so the potatoes brown without burning.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 20,
           "name": "",
-          "text": "<p>Let the shepherd’s pie rest for 10 minutes before serving.</p>",
+          "text": "<p><strong>Rest and serve.</strong> Let the shepherd’s pie rest for 10 minutes before serving.</p>",
           "image": 0,
           "ingredients": []
         }

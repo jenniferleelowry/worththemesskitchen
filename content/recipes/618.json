@@ -257,84 +257,84 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Fill a mixing glass with ice.</p>",
+          "text": "<p><strong>Fill the mixing glass.</strong> Fill a mixing glass with ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Add the vodka, chilled unsweetened tea, and giardiniera brine.</p>",
+          "text": "<p><strong>Add the vodka and mixers.</strong> Add the vodka, chilled unsweetened tea, and giardiniera brine.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Stir for about 15 to 20 seconds, until very cold.</p>",
+          "text": "<p><strong>Stir until cold.</strong> Stir for about 15 to 20 seconds, until very cold.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Fill a rocks glass with fresh ice.</p>",
+          "text": "<p><strong>Prepare the serving glass.</strong> Fill a rocks glass with fresh ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Strain the cocktail over the ice.</p>",
+          "text": "<p><strong>Strain the drink.</strong> Strain the cocktail over the ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Garnish with green olives and a few pieces of giardiniera on a cocktail pick.</p>",
+          "text": "<p><strong>Garnish and serve.</strong> Garnish with green olives and a few pieces of giardiniera on a cocktail pick.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Fill a mixing glass with ice.</p>",
+          "text": "<p><strong>Fill the mixing glass.</strong> Fill a mixing glass with ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p>Add the gin, chilled unsweetened tea, and giardiniera brine.</p>",
+          "text": "<p><strong>Add the gin and mixers.</strong> Add the gin, chilled unsweetened tea, and giardiniera brine.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
           "name": "",
-          "text": "<p>Stir for about 15 to 20 seconds, until very cold.</p>",
+          "text": "<p><strong>Stir until cold.</strong> Stir for about 15 to 20 seconds, until very cold.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 10,
           "name": "",
-          "text": "<p>Fill a rocks glass with fresh ice.</p>",
+          "text": "<p><strong>Prepare the serving glass.</strong> Fill a rocks glass with fresh ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 11,
           "name": "",
-          "text": "<p>Strain the cocktail over the ice.</p>",
+          "text": "<p><strong>Strain the drink.</strong> Strain the cocktail over the ice.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 12,
           "name": "",
-          "text": "<p>Garnish with green olives and giardiniera vegetables.</p>",
+          "text": "<p><strong>Garnish and serve.</strong> Garnish with green olives and giardiniera vegetables.</p>",
           "image": 0,
           "ingredients": []
         }

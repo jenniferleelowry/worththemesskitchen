@@ -313,35 +313,35 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Combine chickpeas, cannellini beans, cucumber, tomatoes, corn, red onion, cilantro, and cheese.</p>",
+          "text": "<p><strong>Combine the salad.</strong> Combine chickpeas, cannellini beans, cucumber, tomatoes, corn, red onion, cilantro, and cheese.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Whisk salsa macha, lime juice, olive oil, honey, and salt.</p>",
+          "text": "<p><strong>Whisk the dressing.</strong> Whisk salsa macha, lime juice, olive oil, honey, and salt.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Pour dressing over salad and toss until everything is glossy.</p>",
+          "text": "<p><strong>Dress the salad.</strong> Pour dressing over salad and toss until everything is glossy.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Rest 15 minutes before serving so the beans absorb the dressing.</p>",
+          "text": "<p><strong>Let the salad rest.</strong> Rest 15 minutes before serving so the beans absorb the dressing.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Taste and adjust lime, salt, or salsa macha.</p>",
+          "text": "<p><strong>Taste and adjust.</strong> Taste and adjust lime, salt, or salsa macha.</p>",
           "image": 0,
           "ingredients": []
         }

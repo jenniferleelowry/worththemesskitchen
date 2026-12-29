@@ -38,7 +38,20 @@
         "filter": "raw"
       }
     ],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "crispy chickpea plate",
+        "slug": "crispy-chickpea-plate"
+      },
+      {
+        "name": "tzatziki plate",
+        "slug": "tzatziki-plate"
+      },
+      {
+        "name": "Mediterranean girl dinner",
+        "slug": "mediterranean-girl-dinner"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -257,49 +270,49 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Pat the chickpeas very dry with a clean towel or paper towel. This helps them brown instead of steam.</p>",
+          "text": "<p><strong>Dry the chickpeas.</strong> Pat the chickpeas very dry with a clean towel or paper towel. This helps them brown instead of steam.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Heat the olive oil in a small skillet over medium-high heat.</p>",
+          "text": "<p><strong>Heat the oil.</strong> Heat the olive oil in a small skillet over medium-high heat.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Add the chickpeas, smoked paprika, cumin and salt. Cook for 5 to 6 minutes, shaking or stirring occasionally, until the chickpeas are browned and slightly crisp on the outside.</p>",
+          "text": "<p><strong>Crisp the chickpeas.</strong> Add the chickpeas, smoked paprika, cumin and salt. Cook for 5 to 6 minutes, shaking or stirring occasionally, until the chickpeas are browned and slightly crisp on the outside.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Spoon the tzatziki onto a dinner plate.</p>",
+          "text": "<p><strong>Add the tzatziki.</strong> Spoon the tzatziki onto a dinner plate.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Arrange the avocado, tomatoes, cucumber, pita and pickled red onions around the tzatziki.</p>",
+          "text": "<p><strong>Arrange the vegetables.</strong> Arrange the avocado, tomatoes, cucumber, pita and pickled red onions around the tzatziki.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Add the warm chickpeas to the center of the plate.</p>",
+          "text": "<p><strong>Add the chickpeas.</strong> Add the warm chickpeas to the center of the plate.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Finish with lemon, black pepper and fresh herbs, if using.</p>",
+          "text": "<p><strong>Finish and serve.</strong> Finish with lemon, black pepper and fresh herbs, if using.</p>",
           "image": 0,
           "ingredients": []
         }

@@ -38,7 +38,20 @@
         "filter": "raw"
       }
     ],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "scallion oil",
+        "slug": "scallion-oil"
+      },
+      {
+        "name": "green onion oil",
+        "slug": "green-onion-oil"
+      },
+      {
+        "name": "herb oil",
+        "slug": "herb-oil"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -97,63 +110,63 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Bring a small saucepan of water to a boil.</p>",
+          "text": "<p><strong>Boil the water.</strong> Bring a small saucepan of water to a boil.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Prepare a bowl of ice water.</p>",
+          "text": "<p><strong>Prepare an ice bath.</strong> Prepare a bowl of ice water.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Add the scallion greens to the boiling water and blanch for **20 to 30 seconds**.</p>",
+          "text": "<p><strong>Blanch the scallions.</strong> Add the scallion greens to the boiling water and blanch for **20 to 30 seconds**.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Immediately transfer the scallions to the ice water to stop the cooking and preserve their bright green color.</p>",
+          "text": "<p><strong>Cool the scallions.</strong> Immediately transfer the scallions to the ice water to stop the cooking and preserve their bright green color.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Drain well, then squeeze the scallions **very dry**. Excess water can dull the oil and shorten its shelf life.</p>",
+          "text": "<p><strong>Drain and dry.</strong> Drain well, then squeeze the scallions **very dry**. Excess water can dull the oil and shorten its shelf life.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Add the scallions, oil, and a small pinch of salt to a blender.</p>",
+          "text": "<p><strong>Combine in the blender.</strong> Add the scallions, oil, and a small pinch of salt to a blender.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Blend on high for about **2 minutes**, until the mixture is intensely green and very smooth.</p>",
+          "text": "<p><strong>Blend the oil.</strong> Blend on high for about **2 minutes**, until the mixture is intensely green and very smooth.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p>Strain through a fine-mesh sieve. For a clearer oil, line the sieve with cheesecloth or a coffee filter.</p>",
+          "text": "<p><strong>Strain the oil.</strong> Strain through a fine-mesh sieve. For a clearer oil, line the sieve with cheesecloth or a coffee filter.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 9,
           "name": "",
-          "text": "<p>Transfer to a small covered container.</p>",
+          "text": "<p><strong>Store the oil.</strong> Transfer to a small covered container.</p>",
           "image": 0,
           "ingredients": []
         }

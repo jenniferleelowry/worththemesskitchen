@@ -245,7 +245,7 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Chill a large coupe glass.</p>",
+          "text": "<p><strong>Chill the glass.</strong> Chill a large coupe glass.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -253,7 +253,7 @@
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Add the tequila, pineapple juice, lime juice, agave syrup, one jalapeño slice and salt to a shaker with ice.</p>",
+          "text": "<p><strong>Fill the shaker.</strong> Add the tequila, pineapple juice, lime juice, agave syrup, one jalapeño slice and salt to a shaker with ice.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -261,7 +261,7 @@
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Shake until cold, then double-strain into the coupe.</p>",
+          "text": "<p><strong>Shake and strain.</strong> Shake until cold, then double-strain into the coupe.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -269,7 +269,7 @@
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Pour the chilled sparkling rosé in gently. Do not shake after adding the sparkling wine.</p>",
+          "text": "<p><strong>Add the rosé.</strong> Pour the chilled sparkling rosé in gently. Do not shake after adding the sparkling wine.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -277,7 +277,7 @@
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Float the remaining thin jalapeño slice on top.</p>",
+          "text": "<p><strong>Garnish.</strong> Float the remaining thin jalapeño slice on top.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
