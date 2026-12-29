@@ -53,6 +53,45 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
     });
   }
 
+  function injectAggregateRating(average, count) {
+    if (count < 1) return;
+
+    const ratingSchema = {
+      "@type": "AggregateRating",
+      "ratingValue": String(average),
+      "ratingCount": String(count),
+      "bestRating": "5",
+      "worstRating": "1"
+    };
+
+    // Find existing Recipe JSON-LD script on the page and attach aggregateRating
+    const ldScripts = document.querySelectorAll('script[type="application/ld+json"]');
+    for (const script of ldScripts) {
+      try {
+        const data = JSON.parse(script.textContent || "");
+
+        // Case 1: Top-level Recipe object
+        if (data["@type"] === "Recipe") {
+          data.aggregateRating = ratingSchema;
+          script.textContent = JSON.stringify(data);
+          return;
+        }
+
+        // Case 2: Schema wrapped inside @graph array (common in SEO setups)
+        if (Array.isArray(data["@graph"])) {
+          const recipeNode = data["@graph"].find((item) => item["@type"] === "Recipe");
+          if (recipeNode) {
+            recipeNode.aggregateRating = ratingSchema;
+            script.textContent = JSON.stringify(data);
+            return;
+          }
+        }
+      } catch {
+        // Skip invalid JSON-LD blocks
+      }
+    }
+  }
+
   async function loadRatings() {
     if (!summaryEl) return;
     try {
@@ -64,6 +103,7 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
       if (count > 0) {
         const voteLabel = count === 1 ? "vote" : "votes";
         summaryEl.textContent = `${currentAverage} from ${count} ${voteLabel}`;
+        injectAggregateRating(currentAverage, count);
       } else {
         summaryEl.textContent = "Click a star to rate";
       }
@@ -76,11 +116,9 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
   starBtns.forEach((btn) => {
     const val = Number(btn.getAttribute("data-val"));
 
-    // Highlight stars up to hovered star
     btn.addEventListener("mouseenter", () => paintStars(val));
     btn.addEventListener("focus", () => paintStars(val));
 
-    // Submit rating on click
     btn.addEventListener("click", async () => {
       if (statusEl) statusEl.textContent = "Saving...";
 
@@ -104,13 +142,13 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
     });
   });
 
-  // Reset stars back to current average when mouse leaves
   document.getElementById("star-buttons")?.addEventListener("mouseleave", () => {
     paintStars(currentAverage);
   });
 
   loadRatings();
 </script>
+
 
 <style>
   .wprm-style-rater {
