@@ -436,9 +436,12 @@
       "uid": 0
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 280 per serving, assuming eight portions and full-fat dairy and mayonnaise, excluding bread or chips for serving; brands and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "280"
+  },
   "image_url": "/images/wordpress/7ed102658ca6.png",
   "wordpressId": 946,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

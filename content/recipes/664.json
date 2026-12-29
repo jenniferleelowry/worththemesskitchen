@@ -3,7 +3,7 @@
   "summary": "<p>Crisp crostini topped with lemony whipped ricotta, roasted wild mushrooms, peppery arugula, shaved Parmesan, and a tiny drizzle of truffle oil.</p>",
   "type": "food",
   "servings": "8",
-  "servings_unit": "crostini",
+  "servings_unit": "servings (2 crostini each)",
   "prep_time": "20",
   "cook_time": "20",
   "total_time": "40",
@@ -577,7 +577,7 @@
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Set aside.</p>",
+          "text": "<p>Set the toasted baguette slices aside.</p>",
           "image": 0,
           "ingredients": []
         },
@@ -698,9 +698,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>- Roast the mushrooms in a single layer so they brown instead of steam.<br />- A mix of mushroom varieties creates better flavor and texture, but all cremini mushrooms will still work well.<br />- Whole-milk ricotta gives the best texture.<br />- If your ricotta seems especially wet, drain it in a fine-mesh sieve for 20 to 30 minutes before whipping.<br />- Truffle oil can overwhelm the dish very quickly. Start with less than you think you need.<br />- The whipped ricotta can be made a day ahead and refrigerated.<br />- The mushrooms can be roasted several hours ahead and rewarmed briefly before serving.</p>\n",
-  "nutrition": [],
+  "notes": "<p>- Roast the mushrooms in a single layer so they brown instead of steam.<br />- A mix of mushroom varieties creates better flavor and texture, but all cremini mushrooms will still work well.<br />- Whole-milk ricotta gives the best texture.<br />- If your ricotta seems especially wet, drain it in a fine-mesh sieve for 20 to 30 minutes before whipping.<br />- Truffle oil can overwhelm the dish very quickly. Start with less than you think you need.<br />- The whipped ricotta can be made a day ahead and refrigerated.<br />- The mushrooms can be roasted several hours ahead and rewarmed briefly before serving.</p>\n\n<p><strong>Estimated calories:</strong> 245 per serving of two crostini, assuming 16 slices from a standard baguette, whole-milk ricotta and the listed oils and cheese; baguette sizes and toppings vary.</p>\n",
+  "nutrition": {
+    "calories": "245"
+  },
   "image_url": "/images/wordpress/cf726eea9057.png",
   "wordpressId": 664,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

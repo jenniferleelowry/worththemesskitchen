@@ -508,9 +508,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a one-pan creamy chicken dinner with bright lemon flavor and minimal cleanup.</p>\n<p>6:15 shortcut: use pre-cut chicken tenders and pre-washed baby spinach to cut prep time.</p>\n<p>Variation note: you can swap spinach for chopped kale or add frozen peas at the end.</p>\n<p>Suggested sides: bagged salad, steamed broccoli, or warm bread.</p>\n<p>Suggested featured image filename: 20-minute-creamy-lemon-chicken-orzo-approved-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a one-pan creamy chicken dinner with bright lemon flavor and minimal cleanup.</p>\n<p>6:15 shortcut: use pre-cut chicken tenders and pre-washed baby spinach to cut prep time.</p>\n<p>Variation note: you can swap spinach for chopped kale or add frozen peas at the end.</p>\n<p>Suggested sides: bagged salad, steamed broccoli, or warm bread.</p>\n<p>Suggested featured image filename: 20-minute-creamy-lemon-chicken-orzo-approved-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 390 per serving, assuming four portions, chicken breast, dry orzo and whole milk, without optional butter or extra cheese; products and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "390"
+  },
   "image_url": "/images/wordpress/3eb8e848df23.png",
   "wordpressId": 451,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

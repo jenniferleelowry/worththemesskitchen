@@ -406,9 +406,12 @@
       "uid": -1
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 900 per half of a 12-inch pizza, assuming two servings, a standard pizza dough, fig jam, the listed cheeses and meats, and about two tablespoons oil; dough size and toppings vary.</p>\n",
+  "nutrition": {
+    "calories": "900"
+  },
   "image_url": "/images/wordpress/6368c0e52166.png",
   "wordpressId": 725,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

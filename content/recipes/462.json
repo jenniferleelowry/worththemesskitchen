@@ -957,9 +957,12 @@
       "uid": 71
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 450 per serving, assuming six portions, all the listed pork and shrimp, and about three tablespoons total oil; pork fat, oil and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "450"
+  },
   "image_url": "/images/wordpress/fafdfc55a3c8.jpg",
   "wordpressId": 462,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

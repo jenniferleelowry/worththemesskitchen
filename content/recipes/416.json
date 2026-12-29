@@ -466,9 +466,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a fast weeknight dinner that is easier than ordering takeout.</p>\n<p>6:15 shortcut: buy pre-sliced stir-fry beef, pre-cut broccoli florets, and 90-second microwave rice.</p>\n<p>Lighter variation: serve over half rice and half cauliflower rice, or increase the broccoli for more volume.</p>\n<p>Kid-friendly note: pull out a portion before adding chili crisp, sriracha, or red pepper flakes.</p>\n<p>Suggested sides: mandarin oranges, cucumber salad, edamame, or extra steamed rice.</p>\n<p>Suggested featured image filename: 15-minute-beef-and-broccoli-approved-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a fast weeknight dinner that is easier than ordering takeout.</p>\n<p>6:15 shortcut: buy pre-sliced stir-fry beef, pre-cut broccoli florets, and 90-second microwave rice.</p>\n<p>Lighter variation: serve over half rice and half cauliflower rice, or increase the broccoli for more volume.</p>\n<p>Kid-friendly note: pull out a portion before adding chili crisp, sriracha, or red pepper flakes.</p>\n<p>Suggested sides: mandarin oranges, cucumber salad, edamame, or extra steamed rice.</p>\n<p>Suggested featured image filename: 15-minute-beef-and-broccoli-approved-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 425 per serving, assuming four portions, lean flank steak, two cups cooked white rice, and the listed oil and sauce, without optional garnishes; portions vary.</p>\n",
+  "nutrition": {
+    "calories": "425"
+  },
   "image_url": "/images/staging/beef-broccoli-rice.png",
   "wordpressId": 416,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

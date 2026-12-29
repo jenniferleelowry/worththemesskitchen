@@ -521,9 +521,12 @@
       "uid": 0
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 730 per serving, assuming eight portions, one half-cup scoop of vanilla ice cream, whipped cream and a tablespoon of peanuts per sundae; toppings and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "730"
+  },
   "image_url": "/images/wordpress/20ce19f1039c.png",
   "wordpressId": 964,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

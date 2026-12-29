@@ -489,9 +489,12 @@
       "uid": -1
     }
   ],
-  "notes": "<p>Keep the apple compote layer thin for clean slicing. Freeze thoroughly between layers for best structure. Cinnamon flavor comes from infusion, allowing for restrained sweetness.</p>\n",
-  "nutrition": [],
+  "notes": "<p>Keep the apple compote layer thin for clean slicing. Freeze thoroughly between layers for best structure. Cinnamon flavor comes from infusion, allowing for restrained sweetness.</p>\n\n<p><strong>Estimated calories:</strong> 405 per serving, assuming ten portions, regular vanilla ice cream and the listed apple compote and meringue, without optional sweetener; brands and serving sizes vary.</p>\n",
+  "nutrition": {
+    "calories": "405"
+  },
   "image_url": "/images/wordpress/ec126b2a4915.jpg",
   "wordpressId": 108,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

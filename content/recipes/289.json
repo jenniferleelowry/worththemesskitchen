@@ -318,9 +318,12 @@
       "uid": 0
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 455 per scoop, assuming eight equal servings with the listed sesame, honey, condensed milk and heavy cream; scoop size and brands vary.</p>\n",
+  "nutrition": {
+    "calories": "455"
+  },
   "image_url": "/images/staging/black-sesame-ice-cream.jpg",
   "wordpressId": 289,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }
