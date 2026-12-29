@@ -59,6 +59,14 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
   const statusEl = document.getElementById("status-msg");
   const starBtns = Array.from(document.querySelectorAll("#star-buttons .star-btn"));
   let currentAverage = 0;
+  
+  // Generate or retrieve a unique anonymous ID per visitor browser
+  let voterId = localStorage.getItem("wtm_voter_id");
+  if (!voterId) {
+    voterId = crypto.randomUUID();
+    localStorage.setItem("wtm_voter_id", voterId);
+  }
+
 
   function paintStars(fillCount) {
     starBtns.forEach((btn, idx) => {
@@ -112,6 +120,7 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
     if (!summaryEl) return;
     try {
       const res = await fetch(`/api/ratings?recipe=${encodeURIComponent(recipeSlug)}`);
+      
       const data = await res.json();
       currentAverage = Number(data.average) || 0;
       const count = Number(data.count) || 0;
@@ -142,7 +151,7 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
         const res = await fetch("/api/ratings", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ recipe: recipeSlug, rating: val }),
+          body: JSON.stringify({ recipe: recipeSlug, rating: val, voterId }),
         });
 
         const result = await res.json();
