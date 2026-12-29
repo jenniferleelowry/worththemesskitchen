@@ -16,53 +16,79 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
 {printView&&<div class="print-toolbar"><button onclick="window.print()">Print this recipe</button><a href={base('/'+post.slug+'/')}>Back to recipe</a></div>}<article class="recipe-article">
 {(post.images.banner||post.images.hero)&&<img class="hero" src={base(post.images.banner||post.images.hero)} alt={post.images.bannerAlt||post.images.heroAlt||post.title}/>}
 <div class="article-panel"><div class="article-actions"><a href="#recipe">↓ Jump to Recipe</a><a href={base(`/print/${post.slug}/`)}>Print Recipe</a></div>{post.author&&<p class="byline">By {text(post.author)}</p>}
-<!-- Recipe Rating Widget -->
-<div id="recipe-rater" class="recipe-rater">
-  <p class="rater-summary">
-    <strong>Rate this recipe:</strong>
-    <span id="avg-rating">Loading...</span>
-    (<span id="vote-count">0</span> ratings)
-  </p>
-
-  <div id="star-buttons" class="star-buttons" role="group" aria-label="Rate this recipe from 1 to 5 stars">
-    <button type="button" data-val="1">⭐ 1</button>
-    <button type="button" data-val="2">⭐ 2</button>
-    <button type="button" data-val="3">⭐ 3</button>
-    <button type="button" data-val="4">⭐ 4</button>
-    <button type="button" data-val="5">⭐ 5</button>
+<!-- Editorial Star Rating Widget -->
+<div id="recipe-rater" class="wprm-style-rater" aria-label="Recipe rating">
+  <div class="stars-row" id="star-buttons" role="radiogroup" aria-label="Rate this recipe from 1 to 5 stars">
+    <button type="button" class="star-btn" data-val="1" aria-label="Rate 1 out of 5 stars">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+    </button>
+    <button type="button" class="star-btn" data-val="2" aria-label="Rate 2 out of 5 stars">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+    </button>
+    <button type="button" class="star-btn" data-val="3" aria-label="Rate 3 out of 5 stars">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+    </button>
+    <button type="button" class="star-btn" data-val="4" aria-label="Rate 4 out of 5 stars">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+    </button>
+    <button type="button" class="star-btn" data-val="5" aria-label="Rate 5 out of 5 stars">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+    </button>
   </div>
 
-  <p id="status-msg" class="status-msg" aria-live="polite"></p>
+  <span class="rater-text" id="rater-summary">No ratings yet</span>
+  <span class="rater-status" id="status-msg" aria-live="polite"></span>
 </div>
 
 <script>
   const recipeSlug = window.location.pathname.replace(/\/$/, "") || "/";
-  const avgEl = document.getElementById("avg-rating");
-  const countEl = document.getElementById("vote-count");
+  const summaryEl = document.getElementById("rater-summary");
   const statusEl = document.getElementById("status-msg");
+  const starBtns = Array.from(document.querySelectorAll("#star-buttons .star-btn"));
+  let currentAverage = 0;
+
+  function paintStars(fillCount) {
+    starBtns.forEach((btn, idx) => {
+      btn.classList.toggle("is-filled", idx < Math.round(fillCount));
+    });
+  }
 
   async function loadRatings() {
-    if (!avgEl || !countEl) return;
+    if (!summaryEl) return;
     try {
       const res = await fetch(`/api/ratings?recipe=${encodeURIComponent(recipeSlug)}`);
       const data = await res.json();
-      avgEl.textContent = data.average ? `${data.average} / 5` : "No ratings yet";
-      countEl.textContent = String(data.count || 0);
+      currentAverage = Number(data.average) || 0;
+      const count = Number(data.count) || 0;
+
+      if (count > 0) {
+        const voteLabel = count === 1 ? "vote" : "votes";
+        summaryEl.textContent = `${currentAverage} from ${count} ${voteLabel}`;
+      } else {
+        summaryEl.textContent = "Click a star to rate";
+      }
+      paintStars(currentAverage);
     } catch {
-      avgEl.textContent = "Unavailable";
+      summaryEl.textContent = "Ratings unavailable";
     }
   }
 
-  document.querySelectorAll("#star-buttons button").forEach((btn) => {
+  starBtns.forEach((btn) => {
+    const val = Number(btn.getAttribute("data-val"));
+
+    // Highlight stars up to hovered star
+    btn.addEventListener("mouseenter", () => paintStars(val));
+    btn.addEventListener("focus", () => paintStars(val));
+
+    // Submit rating on click
     btn.addEventListener("click", async () => {
-      const rating = Number(btn.getAttribute("data-val"));
-      if (statusEl) statusEl.textContent = "Submitting...";
+      if (statusEl) statusEl.textContent = "Saving...";
 
       try {
         const res = await fetch("/api/ratings", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ recipe: recipeSlug, rating }),
+          body: JSON.stringify({ recipe: recipeSlug, rating: val }),
         });
 
         const result = await res.json();
@@ -78,51 +104,73 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
     });
   });
 
+  // Reset stars back to current average when mouse leaves
+  document.getElementById("star-buttons")?.addEventListener("mouseleave", () => {
+    paintStars(currentAverage);
+  });
+
   loadRatings();
 </script>
 
 <style>
-  .recipe-rater {
-    margin: 1rem 0;
-    padding: 0.85rem 1rem;
-    border: 1px solid #e5e7eb;
-    border-radius: 8px;
-    background: #fafafa;
-  }
-  .rater-summary {
-    margin: 0 0 0.5rem;
-    font-size: 0.95rem;
-  }
-  .star-buttons {
-    display: flex;
+  .wprm-style-rater {
+    display: inline-flex;
     flex-wrap: wrap;
-    gap: 0.4rem;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.75rem 0;
+    font-size: 0.92rem;
+    color: #374151;
   }
-  .star-buttons button {
+  .stars-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+  }
+  .star-btn {
+    background: none;
+    border: none;
+    padding: 0 1px;
     cursor: pointer;
-    padding: 0.35rem 0.65rem;
-    border: 1px solid #d1d5db;
-    border-radius: 6px;
-    background: #ffffff;
-    font-size: 0.9rem;
-    transition: background-color 0.15s ease, border-color 0.15s ease;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    transition: transform 0.12s ease;
   }
-  .star-buttons button:hover {
-    background: #fef3c7;
-    border-color: #f59e0b;
+  .star-btn:hover {
+    transform: scale(1.15);
   }
-  .status-msg {
-    margin: 0.45rem 0 0;
+  .star-btn svg {
+    width: 20px;
+    height: 20px;
+    fill: transparent;
+    stroke: #d4a017;
+    stroke-width: 1.75;
+    transition: fill 0.15s ease;
+  }
+  .star-btn.is-filled svg {
+    fill: #eab308;
+    stroke: #eab308;
+  }
+  .rater-text {
+    font-weight: 500;
+    letter-spacing: 0.01em;
+  }
+  .rater-status {
     font-size: 0.85rem;
-    color: #4b5563;
+    color: #6b7280;
+    margin-left: 0.25rem;
   }
   @media print {
-    .recipe-rater {
+    .star-btn {
+      pointer-events: none;
+    }
+    .rater-status {
       display: none;
     }
   }
 </style>
-
+ 
 <div class="story" set:html={parts.before}/>
 <div id="recipe">{cards.map((r,index)=><section class="recipe-card">
 {(r.image_url||post.images.hero)&&<img class="card-photo" src={(r.image_url||post.images.hero).startsWith('/')?base(r.image_url||post.images.hero):(r.image_url||post.images.hero)} alt={plain(r.name)} width="200" height="200" loading="lazy"/>}
