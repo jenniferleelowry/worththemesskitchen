@@ -362,14 +362,40 @@
           "text": "<p><strong>Incorporate the Dixon sauce.</strong> Toss the cavatappi with the cheese sauce. Add the Dixon sauce and gently fold through, leaving subtle ribbons of red chile flavor.</p>",
           "image": 0,
           "image_url": "",
-          "name": "Incorporate the Dixon sauce"
+          "name": "Incorporate the Dixon sauce",
+          "media": [
+            {
+              "type": "video",
+              "src": "/videos/mac-and-cheese/05-add-dixon-sauce.mp4",
+              "poster": "/videos/mac-and-cheese/05-add-dixon-sauce.jpg",
+              "caption": "Pour the Dixon red chile sauce into the sauced pasta.",
+              "description": "Dixon red chile sauce is poured from a purple measuring cup onto the cavatappi and cheese sauce. Fold gently afterward to leave ribbons of red chile.",
+              "duration": 3.83
+            },
+            {
+              "type": "image",
+              "src": "/images/mac-and-cheese/dixon-sauce-ribbons.jpg",
+              "alt": "Dixon red chile sauce streaked through creamy cavatappi in a saucepan",
+              "caption": "Fold gently, leaving visible ribbons of red chile through the creamy pasta."
+            }
+          ]
         },
         {
           "uid": 6,
           "text": "<p><strong>Assemble.</strong> Transfer to a lightly greased 12-inch cast-iron skillet and scatter the remaining grated cheese evenly over the pasta. If the skillet is too shallow, use a 9-by-13-inch baking dish or divide between two smaller skillets.</p>",
           "image": 0,
           "image_url": "",
-          "name": "Assemble"
+          "name": "Assemble",
+          "media": [
+            {
+              "type": "image",
+              "src": "/images/mac-and-cheese/pasta-in-skillet.jpg",
+              "alt": "Creamy chile mac and cheese transferred to a cast-iron skillet",
+              "caption": "Transfer the sauced pasta to the skillet, then add the reserved cheese topping before baking.",
+              "width": 1086,
+              "height": 1448
+            }
+          ]
         },
         {
           "uid": 7,
