@@ -523,9 +523,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>- **No peas:** This version is deliberately pea-free, partly because that is how I remember it from childhood. The carrots give the filling enough sweetness and texture on their own.<br />- **Lamb or beef:** Lamb makes this a traditional shepherd’s pie, while beef technically makes it cottage pie. The recipe works beautifully with either, so use whichever you prefer or already have.<br />- **Make ahead:** Assemble the entire dish up to one day ahead, cover, and refrigerate. Add about 10 extra minutes to the baking time if starting cold.<br />- **For extra-crispy potatoes:** Dot the top with a tablespoon of softened butter before baking.<br />- **Wine substitute:** Replace the red wine with additional beef broth if you prefer.<br />- **Texture:** Keep the filling fairly thick. A watery filling will make the mashed potato layer sink.</p>\n",
-  "nutrition": [],
+  "notes": "<p>- **No peas:** This version is deliberately pea-free, partly because that is how I remember it from childhood. The carrots give the filling enough sweetness and texture on their own.<br />- **Lamb or beef:** Lamb makes this a traditional shepherd’s pie, while beef technically makes it cottage pie. The recipe works beautifully with either, so use whichever you prefer or already have.<br />- **Make ahead:** Assemble the entire dish up to one day ahead, cover, and refrigerate. Add about 10 extra minutes to the baking time if starting cold.<br />- **For extra-crispy potatoes:** Dot the top with a tablespoon of softened butter before baking.<br />- **Wine substitute:** Replace the red wine with additional beef broth if you prefer.<br />- **Texture:** Keep the filling fairly thick. A watery filling will make the mashed potato layer sink.</p>\n\n<p><strong>Estimated calories:</strong> 590 per serving, assuming six portions, 85% lean beef, whole milk and the listed toppings; lamb, meat fat and portions change the result.</p>\n",
+  "nutrition": {
+    "calories": "590"
+  },
   "image_url": "/images/wordpress/21cdc42db5ce.png",
   "wordpressId": 747,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

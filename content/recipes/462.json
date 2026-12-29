@@ -657,49 +657,7 @@
         {
           "uid": 11,
           "name": "",
-          "text": "<p>In a small bowl, whisk together:</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 12,
-          "name": "",
-          "text": "<p>- Madras curry powder</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 13,
-          "name": "",
-          "text": "<p>- turmeric</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 14,
-          "name": "",
-          "text": "<p>- fish sauce</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 15,
-          "name": "",
-          "text": "<p>- Sriracha</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 16,
-          "name": "",
-          "text": "<p>- garlic</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 17,
-          "name": "",
-          "text": "<p>- water</p>",
+          "text": "<p>In a small bowl, whisk together the Madras curry powder, turmeric, fish sauce, Sriracha, garlic, and water.</p>",
           "image": 0,
           "ingredients": []
         },

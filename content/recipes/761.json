@@ -696,9 +696,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Choose your meat: Ground beef gives the richest flavor, while turkey or chicken makes the bowls a little lighter.<br />Do not overmix: Mix the meatballs just until combined so they stay tender.<br />Make them ahead: The meatballs can be shaped up to one day in advance and refrigerated.<br />Shortcut vegetables: A bagged slaw mix works perfectly in place of shredded carrots and cabbage.<br />Spice level: Gochujang varies by brand. Start with less in both the glaze and mayo, then increase to taste.<br />Rice shortcut: Microwave jasmine rice makes this an especially easy 6:15 dinner.<br />For meal prep: Keep the cucumber and mayo separate until serving so everything stays fresh and crisp.</p>\n",
-  "nutrition": [],
+  "notes": "<p>Choose your meat: Ground beef gives the richest flavor, while turkey or chicken makes the bowls a little lighter.<br />Do not overmix: Mix the meatballs just until combined so they stay tender.<br />Make them ahead: The meatballs can be shaped up to one day in advance and refrigerated.<br />Shortcut vegetables: A bagged slaw mix works perfectly in place of shredded carrots and cabbage.<br />Spice level: Gochujang varies by brand. Start with less in both the glaze and mayo, then increase to taste.<br />Rice shortcut: Microwave jasmine rice makes this an especially easy 6:15 dinner.<br />For meal prep: Keep the cucumber and mayo separate until serving so everything stays fresh and crisp.</p>\n\n<p><strong>Estimated calories:</strong> 900 per bowl, assuming four servings, 90% lean ground beef, regular mayonnaise, cooked white rice, and no optional chili crisp; meat and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "900"
+  },
   "image_url": "/images/wordpress/ce6a778721d6.png",
   "wordpressId": 761,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

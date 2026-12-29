@@ -169,11 +169,15 @@
       ]
     }
   ],
-  "notes": "<p>RAW EGG WARNING: This aioli contains uncooked egg yolk. Raw or undercooked eggs can contain Salmonella and cause serious foodborne illness, especially for pregnant people, young children, older adults, and people with weakened immune systems. Use a pasteurized shell egg or pasteurized egg-yolk product; pasteurization reduces risk but does not guarantee safety. Keep the aioli refrigerated at 40°F (4°C) or below. Make it fresh and use leftovers within 24 hours; discard if left at room temperature for more than 2 hours, or 1 hour above 90°F (32°C). Do not store at room temperature. If the aioli separates, put a teaspoon of water in a clean bowl and slowly whisk in the broken sauce a little at a time until creamy again. For a gentler olive flavor, replace up to half the olive oil with a neutral oil.</p>",
-  "nutrition": {},
+  "notes": "<p>RAW EGG WARNING: This aioli contains uncooked egg yolk. Raw or undercooked eggs can contain Salmonella and cause serious foodborne illness, especially for pregnant people, young children, older adults, and people with weakened immune systems. Use a pasteurized shell egg or pasteurized egg-yolk product; pasteurization reduces risk but does not guarantee safety. Keep the aioli refrigerated at 40°F (4°C) or below. Make it fresh and use leftovers within 24 hours; discard if left at room temperature for more than 2 hours, or 1 hour above 90°F (32°C). Do not store at room temperature. If the aioli separates, put a teaspoon of water in a clean bowl and slowly whisk in the broken sauce a little at a time until creamy again. For a gentler olive flavor, replace up to half the olive oil with a neutral oil.</p>\n<p><strong>Estimated calories:</strong> 190 per serving, based on the listed olive oil and egg yolk divided into eight portions; actual portions vary.</p>\n",
+  "nutrition": {
+    "calories": "190"
+  },
   "custom_fields": {},
   "ingredient_links_type": "global",
   "wordpressId": 2512403653,
   "schemaVersion": 1,
-  "image_url": "/images/staging/28175fa874f2a08aeb20621d.png"
+  "image_url": "/images/staging/28175fa874f2a08aeb20621d.png",
+  "no_cook": true,
+  "calories_estimated": true
 }

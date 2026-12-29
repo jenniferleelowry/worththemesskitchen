@@ -287,9 +287,13 @@
       "uid": 0
     }
   ],
-  "notes": "<ul>\n<li>Use brut sparkling rosé to keep the finish dry.</li>\n<li>Jalapeño heat varies; start with the single thin slice specified.</li>\n<li>Ice for shaking is a preparation aid made explicit here; the source cocktail measurements are unchanged.</li>\n<li>Preparation time is an editorial estimate, not a timing published by the source.</li>\n</ul>\n",
-  "nutrition": [],
+  "notes": "<ul>\n<li>Use brut sparkling rosé to keep the finish dry.</li>\n<li>Jalapeño heat varies; start with the single thin slice specified.</li>\n<li>Ice for shaking is a preparation aid made explicit here; the source cocktail measurements are unchanged.</li>\n<li>Preparation time is an editorial estimate, not a timing published by the source.</li>\n</ul>\n\n<p><strong>Estimated calories:</strong> 165 per drink, assuming 80-proof tequila, the listed juices and agave, and 1½ ounces brut rosé; brands and pours vary.</p>\n",
+  "nutrition": {
+    "calories": "165"
+  },
   "image_url": "/images/wordpress/38a6168847d0.png",
   "wordpressId": 1034,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "no_cook": true,
+  "calories_estimated": true
 }

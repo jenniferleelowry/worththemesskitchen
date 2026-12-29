@@ -5,8 +5,8 @@
   "servings": "4",
   "servings_unit": "servings",
   "prep_time": "25",
-  "cook_time": "0",
-  "total_time": "265",
+  "cook_time": "5",
+  "total_time": "270",
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
@@ -479,9 +479,13 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Chill time is 240 minutes and is included in the 265-minute total time.</p>\n<p>For the best texture, dip the ladyfingers very quickly. Over-soaking them can make the finished tiramisu watery after chilling.</p>\n<p>If using limoncello, 1 tablespoon gives the syrup a subtle lemon-liqueur flavor without making the dessert taste strongly alcoholic.</p>\n<p>For a clean plated slice, chill overnight and use a sharp knife wiped clean between cuts.</p>\n<p>Suggested featured image filename: small-batch-lemon-tiramisu-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Chill time is 240 minutes and is included in the 265-minute total time.</p>\n<p>For the best texture, dip the ladyfingers very quickly. Over-soaking them can make the finished tiramisu watery after chilling.</p>\n<p>If using limoncello, 1 tablespoon gives the syrup a subtle lemon-liqueur flavor without making the dessert taste strongly alcoholic.</p>\n<p>For a clean plated slice, chill overnight and use a sharp knife wiped clean between cuts.</p>\n<p>Suggested featured image filename: small-batch-lemon-tiramisu-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 500 per serving, assuming four portions, regular mascarpone and cream, 12 ladyfingers, and no optional limoncello or berries; brands and portions vary.</p>\n\n<p><strong>Timing:</strong> Times are estimates and include at least four hours of chilling; chill overnight if desired.</p>\n",
+  "nutrition": {
+    "calories": "500"
+  },
   "image_url": "/images/wordpress/f96aa9f88c07.png",
   "wordpressId": 488,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true,
+  "times_estimated": true
 }

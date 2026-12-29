@@ -4,8 +4,8 @@
   "type": "food",
   "servings": "1",
   "servings_unit": "plate",
-  "prep_time": "0",
-  "cook_time": "20",
+  "prep_time": "10",
+  "cook_time": "6",
   "total_time": "20",
   "custom_time": "0",
   "custom_time_label": "",
@@ -321,9 +321,13 @@
       "uid": -1
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 660 per plate, assuming one small pita, half an avocado and a typical tzatziki; brands and portion sizes vary.</p>\n\n<p><strong>Timing:</strong> Times are estimates and can overlap while the chickpeas cook.</p>\n",
+  "nutrition": {
+    "calories": "660"
+  },
   "image_url": "/images/wordpress/3e044db37cd5.png",
   "wordpressId": 594,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true,
+  "times_estimated": true
 }

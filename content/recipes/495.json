@@ -4,8 +4,8 @@
   "type": "food",
   "servings": "4",
   "servings_unit": "bowls",
-  "prep_time": "0",
-  "cook_time": "0",
+  "prep_time": "5",
+  "cook_time": "10",
   "total_time": "15",
   "custom_time": "0",
   "custom_time_label": "",
@@ -353,9 +353,13 @@
       "uid": -1
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimates:</strong> Timing and calories are estimates. Calories are per bowl, assuming 90% lean beef, cooked white rice, four eggs, and the listed oils; brands, toppings, and portions will change the result.</p>\n",
+  "nutrition": {
+    "calories": "480"
+  },
   "image_url": "/images/wordpress/771735faeda6.png",
   "wordpressId": 495,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "times_estimated": true,
+  "calories_estimated": true
 }

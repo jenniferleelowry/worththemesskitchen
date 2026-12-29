@@ -501,9 +501,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>- **Nostalgia, upgraded:** The goal is not to reinvent meatloaf beyond recognition. The caramelized onions and Gruyère simply make the familiar version richer and more grown-up.</p>\n<p>- **Do not rush the onions:** Their deep sweetness is one of the main flavors in the finished dish.</p>\n<p>- **Do not overmix:** Mix only until the beef and seasonings come together.</p>\n<p>- **Use a thermometer:** Ground beef meatloaf should reach 160°F in the center.</p>\n<p>- **Gruyère substitute:** Swiss cheese can work in a pinch, but Gruyère has a nuttier, more complex flavor.</p>\n<p>- **Make ahead:** The onions can be caramelized up to 2 days ahead. The meatloaf can also be shaped and refrigerated for up to 24 hours before baking.</p>\n<p>- **Free-form is better:** Baking the loaf on a sheet pan or shallow baking dish gives you more caramelized exterior than a traditional loaf pan.</p>\n",
-  "nutrition": [],
+  "notes": "<p>- **Nostalgia, upgraded:** The goal is not to reinvent meatloaf beyond recognition. The caramelized onions and Gruyère simply make the familiar version richer and more grown-up.</p>\n<p>- **Do not rush the onions:** Their deep sweetness is one of the main flavors in the finished dish.</p>\n<p>- **Do not overmix:** Mix only until the beef and seasonings come together.</p>\n<p>- **Use a thermometer:** Ground beef meatloaf should reach 160°F in the center.</p>\n<p>- **Gruyère substitute:** Swiss cheese can work in a pinch, but Gruyère has a nuttier, more complex flavor.</p>\n<p>- **Make ahead:** The onions can be caramelized up to 2 days ahead. The meatloaf can also be shaped and refrigerated for up to 24 hours before baking.</p>\n<p>- **Free-form is better:** Baking the loaf on a sheet pan or shallow baking dish gives you more caramelized exterior than a traditional loaf pan.</p>\n\n<p><strong>Estimated calories:</strong> 575 per serving, assuming six portions, 85% lean beef and the listed cheese and glaze; fat content and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "575"
+  },
   "image_url": "/images/wordpress/02eaaf8e6a39.png",
   "wordpressId": 754,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

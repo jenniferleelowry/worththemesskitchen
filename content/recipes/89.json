@@ -4,9 +4,9 @@
   "type": "food",
   "servings": "12",
   "servings_unit": "",
-  "prep_time": "0",
-  "cook_time": "0",
-  "total_time": "0",
+  "prep_time": "20",
+  "cook_time": "45",
+  "total_time": "70",
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
@@ -201,9 +201,13 @@
       "uid": -1
     }
   ],
-  "notes": "<p>Yield<br />\n12–15 cookies<br />\nPrep Time<br />\n15 minutes<br />\nCook Time<br />\n6–8 minutes</p>\n",
-  "nutrition": [],
+  "notes": "<p>Yield<br />\n12–15 cookies<br />\nPrep Time<br />\n15 minutes<br />\nCook Time<br />\n6–8 minutes</p>\n\n<p><strong>Estimates:</strong> Timing is approximate and assumes baking about two cookies per batch while shaping them between batches. Estimated calories are per cookie, using the basic batter without optional strawberry powder; ingredients and portion sizes vary.</p>\n",
+  "nutrition": {
+    "calories": "60"
+  },
   "image_url": "/images/staging/valentine-fortune-treats.png",
   "wordpressId": 89,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "times_estimated": true,
+  "calories_estimated": true
 }

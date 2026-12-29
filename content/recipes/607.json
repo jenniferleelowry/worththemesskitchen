@@ -4,9 +4,9 @@
   "type": "food",
   "servings": "1",
   "servings_unit": "plate",
-  "prep_time": "0",
-  "cook_time": "0",
-  "total_time": "0",
+  "prep_time": "10",
+  "cook_time": "7",
+  "total_time": "20",
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
@@ -333,9 +333,13 @@
       "uid": -1
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimates:</strong> Timing and calories are estimates. Calories are per plate, assuming a small pita and the listed amounts of feta, egg, olives, pistachios, and oil, without extra finishing oil; brands and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "580"
+  },
   "image_url": "/images/wordpress/674c60d7be08.png",
   "wordpressId": 607,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "times_estimated": true,
+  "calories_estimated": true
 }

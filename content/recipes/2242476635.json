@@ -208,133 +208,9 @@
           "image_url": ""
         }
       ]
-    },
-    {
-      "name": "Recipe Notes",
-      "uid": 0,
-      "instructions": [
-        {
-          "uid": 6,
-          "text": "<p>Use freshly squeezed lime juice and a 1:1 sugar-to-water simple syrup.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 7,
-          "text": "<p>Allspice dram is a sweet liqueur, not ground allspice. Start with a little less if your liqueur is particularly intense.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 8,
-          "text": "<p>Serve immediately. The orange twist is a modern optional garnish.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 9,
-          "text": "<p>For entertaining, multiply the liquid ingredients by the number of guests, refrigerate briefly, and shake individual portions with ice just before serving.</p>",
-          "image": 0,
-          "image_url": ""
-        }
-      ]
-    },
-    {
-      "name": "Nutrition",
-      "uid": 1,
-      "instructions": [
-        {
-          "uid": 10,
-          "text": "<p>Estimated per cocktail; varies with alcohol strength and liqueur sweetness.</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 11,
-          "text": "<p>Serving size: 1 cocktail</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 12,
-          "text": "<p>Calories: 215 kcal</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 13,
-          "text": "<p>Carbohydrates: 10 g</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 14,
-          "text": "<p>Protein: 0.1 g</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 15,
-          "text": "<p>Fat: 0 g</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 16,
-          "text": "<p>Saturated fat: 0 g</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 17,
-          "text": "<p>Unsaturated fat: 0 g</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 18,
-          "text": "<p>Trans fat: 0 g</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 19,
-          "text": "<p>Cholesterol: 0 mg</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 20,
-          "text": "<p>Sodium: 2 mg</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 21,
-          "text": "<p>Fiber: 0.1 g</p>",
-          "image": 0,
-          "image_url": ""
-        },
-        {
-          "uid": 22,
-          "text": "<p>Sugar: 9 g</p>",
-          "image": 0,
-          "image_url": ""
-        }
-      ]
-    },
-    {
-      "name": "Google Recipe Structured Data Mapping",
-      "uid": 2,
-      "instructions": []
-    },
-    {
-      "name": "SEO Metadata",
-      "uid": 3,
-      "instructions": []
     }
   ],
-  "notes": "",
+  "notes": "<p>Use freshly squeezed lime juice and a 1:1 sugar-to-water simple syrup.</p><p>Allspice dram is a sweet liqueur, not ground allspice. Start with a little less if your liqueur is particularly intense.</p><p>Serve immediately. The orange twist is a modern optional garnish.</p><p>For entertaining, multiply the liquid ingredients by the number of guests, refrigerate briefly, and shake individual portions with ice just before serving.</p><p><strong>Nutrition estimates:</strong> Values vary with alcohol strength and liqueur sweetness.</p><p>Estimated per cocktail; varies with alcohol strength and liqueur sweetness.</p><p>Serving size: 1 cocktail</p><p>Carbohydrates: 10 g</p><p>Protein: 0.1 g</p><p>Fat: 0 g</p><p>Saturated fat: 0 g</p><p>Unsaturated fat: 0 g</p><p>Trans fat: 0 g</p><p>Cholesterol: 0 mg</p><p>Sodium: 2 mg</p><p>Fiber: 0.1 g</p><p>Sugar: 9 g</p>",
   "nutrition": {
     "calories": "206"
   },
@@ -342,5 +218,7 @@
   "ingredient_links_type": "global",
   "wordpressId": 2242476635,
   "schemaVersion": 1,
-  "image_url": "/images/staging/273f8ed5687162df46e4a88c.png"
+  "image_url": "/images/staging/273f8ed5687162df46e4a88c.png",
+  "no_cook": true,
+  "calories_estimated": true
 }

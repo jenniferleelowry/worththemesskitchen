@@ -298,9 +298,12 @@
       "uid": 0
     }
   ],
-  "notes": "<ul>\n<li>Use savory or lightly sweetened buttermilk cornbread according to your preference.</li>\n<li>Make ahead: Toast the cornbread and cook the sausage and vegetable mixture in advance. Cool and refrigerate the cooked components separately, then assemble with the stock just before baking. Allow extra baking time if the ingredients are cold.</li>\n<li>The recipe is designed to be baked separately from the turkey.</li>\n<li>Prep time, total time and serving count are editorial estimates.</li>\n</ul>\n",
-  "nutrition": [],
+  "notes": "<ul>\n<li>Use savory or lightly sweetened buttermilk cornbread according to your preference.</li>\n<li>Make ahead: Toast the cornbread and cook the sausage and vegetable mixture in advance. Cool and refrigerate the cooked components separately, then assemble with the stock just before baking. Allow extra baking time if the ingredients are cold.</li>\n<li>The recipe is designed to be baked separately from the turkey.</li>\n<li>Prep time, total time and serving count are editorial estimates.</li>\n</ul>\n\n<p><strong>Estimates:</strong> Calories are an estimate per side-dish serving, based on dividing the recipe into 11 portions and using typical cornbread and sweet Italian sausage. Brands and portion sizes vary.</p>\n",
+  "nutrition": {
+    "calories": "340"
+  },
   "image_url": "/images/wordpress/956e525997c0.png",
   "wordpressId": 1088,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

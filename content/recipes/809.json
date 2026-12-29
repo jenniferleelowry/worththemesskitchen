@@ -2,8 +2,8 @@
   "name": "Scallion Oil",
   "summary": "<p>A vivid green scallion oil that adds fresh allium flavor and restaurant-style color to soups, vegetables, seafood, and plated dishes.</p>",
   "type": "food",
-  "servings": "0",
-  "servings_unit": "About 1/3 cup",
+  "servings": "5",
+  "servings_unit": "approximately 1-tablespoon servings",
   "prep_time": "10",
   "cook_time": "1",
   "total_time": "15",
@@ -175,9 +175,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Use only the green portions of the scallions for the brightest color.</p>\n<p>A neutral oil works best here. Extra-virgin olive oil can overpower the scallion flavor and may make the finished oil taste more bitter.</p>\n",
-  "nutrition": [],
+  "notes": "<p>Use only the green portions of the scallions for the brightest color.</p>\n<p>A neutral oil works best here. Extra-virgin olive oil can overpower the scallion flavor and may make the finished oil taste more bitter.</p>\n\n<p><strong>Estimated calories:</strong> 125 per approximately one-tablespoon serving, based on five servings from about one-third cup oil; yield can vary after straining.</p>\n",
+  "nutrition": {
+    "calories": "125"
+  },
   "image_url": "/images/wordpress/2355f2b9ec1b.png",
   "wordpressId": 809,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

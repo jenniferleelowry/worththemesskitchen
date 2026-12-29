@@ -350,9 +350,13 @@
       "uid": 0
     }
   ],
-  "notes": "<p>If using a very spicy salsa macha, start with 2 tablespoons and add more after resting.</p>\n",
-  "nutrition": [],
+  "notes": "<p>If using a very spicy salsa macha, start with 2 tablespoons and add more after resting.</p>\n\n<p><strong>Estimated calories:</strong> 370 per serving, assuming four portions, drained canned beans, cotija or feta, and an oil-based salsa macha; salsa brands and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "370"
+  },
   "image_url": "/images/staging/bean-salad-salsa-macha.jpg",
   "wordpressId": 407,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "no_cook": true,
+  "calories_estimated": true
 }

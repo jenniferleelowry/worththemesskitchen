@@ -518,9 +518,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Do not overcook the pasta: Pull it from the water just before al dente because it will continue cooking in the oven.</p>\n<p>Blend the squash completely smooth: The smoother the puree, the silkier the finished cheese sauce will be.</p>\n<p>Use freshly shredded cheese: Pre-shredded cheese contains anti-caking agents that can make the sauce less smooth.</p>\n<p>Keep the heat low when adding cheese: High heat can cause the sauce to become grainy or oily.</p>\n<p>Make it vegetarian: Use vegetable broth instead of chicken broth.</p>\n<p>Make it ahead: Assemble the mac and cheese without the breadcrumbs, cover, and refrigerate for up to one day. Add the breadcrumb topping just before baking and allow a little extra baking time if the casserole is cold.</p>\n<p>Reheating: Add a small splash of milk before reheating to loosen the sauce and help restore its creaminess.</p>\n",
-  "nutrition": [],
+  "notes": "<p>Do not overcook the pasta: Pull it from the water just before al dente because it will continue cooking in the oven.</p>\n<p>Blend the squash completely smooth: The smoother the puree, the silkier the finished cheese sauce will be.</p>\n<p>Use freshly shredded cheese: Pre-shredded cheese contains anti-caking agents that can make the sauce less smooth.</p>\n<p>Keep the heat low when adding cheese: High heat can cause the sauce to become grainy or oily.</p>\n<p>Make it vegetarian: Use vegetable broth instead of chicken broth.</p>\n<p>Make it ahead: Assemble the mac and cheese without the breadcrumbs, cover, and refrigerate for up to one day. Add the breadcrumb topping just before baking and allow a little extra baking time if the casserole is cold.</p>\n<p>Reheating: Add a small splash of milk before reheating to loosen the sauce and help restore its creaminess.</p>\n\n<p><strong>Estimated calories:</strong> 730 per serving, assuming six portions, whole milk, heavy cream and the listed cheeses and breadcrumbs; products and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "730"
+  },
   "image_url": "/images/wordpress/58e594b73bcf.png",
   "wordpressId": 787,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

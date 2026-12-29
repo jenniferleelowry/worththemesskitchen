@@ -662,9 +662,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Best apples: Honeycrisp, Pink Lady, Braeburn, or Granny Smith all work well because they hold their shape while baking.</p>\n<p>Brown butter matters: Do not skip the browned bits at the bottom of the pan. They carry most of the nutty flavor.</p>\n<p>Do not overcook the apples: They will continue cooking in the cake, so stop once they are just tender.</p>\n<p>Make ahead: The cake keeps well covered at room temperature for 2 days or refrigerated for up to 4 days.</p>\n<p>Reheating: A slice warmed for about 10 seconds in the microwave brings back the soft apple-fritter feel.</p>\n<p>Glaze consistency: Add milk a teaspoon at a time. You want a thick glaze that settles into the top instead of disappearing into the cake.</p>\n<p>Pan size: An 8-inch square pan gives a taller, more snack-cake-like result. A 9-inch square pan will bake a little faster.</p>\n",
-  "nutrition": [],
+  "notes": "<p>Best apples: Honeycrisp, Pink Lady, Braeburn, or Granny Smith all work well because they hold their shape while baking.</p>\n<p>Brown butter matters: Do not skip the browned bits at the bottom of the pan. They carry most of the nutty flavor.</p>\n<p>Do not overcook the apples: They will continue cooking in the cake, so stop once they are just tender.</p>\n<p>Make ahead: The cake keeps well covered at room temperature for 2 days or refrigerated for up to 4 days.</p>\n<p>Reheating: A slice warmed for about 10 seconds in the microwave brings back the soft apple-fritter feel.</p>\n<p>Glaze consistency: Add milk a teaspoon at a time. You want a thick glaze that settles into the top instead of disappearing into the cake.</p>\n<p>Pan size: An 8-inch square pan gives a taller, more snack-cake-like result. A 9-inch square pan will bake a little faster.</p>\n\n<p><strong>Estimated calories:</strong> 510 per slice, assuming nine slices, full-fat sour cream, the listed butter and glaze, and medium apples; ingredients and portion sizes vary.</p>\n",
+  "nutrition": {
+    "calories": "510"
+  },
   "image_url": "/images/wordpress/27106e4a2ce4.png",
   "wordpressId": 767,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

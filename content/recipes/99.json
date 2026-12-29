@@ -4,9 +4,9 @@
   "type": "food",
   "servings": "9",
   "servings_unit": "approximately ½-cup servings",
-  "prep_time": "0",
-  "cook_time": "0",
-  "total_time": "0",
+  "prep_time": "15",
+  "cook_time": "5",
+  "total_time": "230",
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
@@ -141,9 +141,13 @@
       "uid": -1
     }
   ],
-  "notes": "<p>Why This Works<br />\n•\tCinnamon flavor comes from aromatic oils, not sugar<br />\n•\tFat carries flavor → less sweetener required<br />\n•\tFreezes firm and slices clean (ideal for Baked Alaska)</p>\n<p>Flavor Profile<br />\nWarm cinnamon · subtle vanilla · lightly sweet · not icy<br />\nMore bakery spice, less dessert sugar</p>\n",
-  "nutrition": [],
+  "notes": "<p>Why This Works<br />\n•\tCinnamon flavor comes from aromatic oils, not sugar<br />\n•\tFat carries flavor → less sweetener required<br />\n•\tFreezes firm and slices clean (ideal for Baked Alaska)</p>\n<p>Flavor Profile<br />\nWarm cinnamon · subtle vanilla · lightly sweet · not icy<br />\nMore bakery spice, less dessert sugar</p>\n\n<p><strong>Estimates:</strong> Timing is approximate and includes about 30 minutes of steeping, 1 hour to chill the cream, and at least 2 hours to freeze; allow longer if needed. Calories are an estimate per approximately ½-cup serving, using regular vanilla ice cream and heavy cream without optional sweetener. Brands and portion sizes vary. The vanilla ice cream itself contains sugar.</p>\n",
+  "nutrition": {
+    "calories": "165"
+  },
   "image_url": "/images/wordpress/e8cc3d2520a3.jpg",
   "wordpressId": 99,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "times_estimated": true,
+  "calories_estimated": true
 }

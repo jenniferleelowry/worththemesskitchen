@@ -4,8 +4,8 @@
   "type": "food",
   "servings": "1",
   "servings_unit": "cockail",
-  "prep_time": "0",
-  "cook_time": "15",
+  "prep_time": "15",
+  "cook_time": "0",
   "total_time": "15",
   "custom_time": "0",
   "custom_time_label": "",
@@ -343,9 +343,13 @@
       "uid": -1
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 140 per drink, assuming one vodka or gin version with 80-proof spirit and two olives; garnishes and pours vary.</p>\n",
+  "nutrition": {
+    "calories": "140"
+  },
   "image_url": "/images/wordpress/379e909bbcac.png",
   "wordpressId": 618,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true,
+  "no_cook": true
 }

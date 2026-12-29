@@ -384,9 +384,12 @@
       "uid": 0
     }
   ],
-  "notes": "<ul>\n<li>For a vegetarian version, use vegetable stock.</li>\n<li>For a lighter version, you can reduce the cream, though the soup will be less rich.</li>\n<li>This soup can be made ahead and reheated gently.</li>\n<li>If freezing, add the cream after thawing and reheating for the best texture.</li>\n</ul>\n",
-  "nutrition": [],
+  "notes": "<ul>\n<li>For a vegetarian version, use vegetable stock.</li>\n<li>For a lighter version, you can reduce the cream, though the soup will be less rich.</li>\n<li>This soup can be made ahead and reheated gently.</li>\n<li>If freezing, add the cream after thawing and reheating for the best texture.</li>\n</ul>\n\n<p><strong>Estimated calories:</strong> 245 per bowl, assuming five servings, whole milk, standard chicken stock and no optional sherry or whipped-cream garnish; potato size, stock and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "245"
+  },
   "image_url": "/images/wordpress/94fc94fc95f7.png",
   "wordpressId": 1068,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

@@ -321,9 +321,13 @@
       "uid": -1
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 155 per drink, assuming 80-proof gin and ½ ounce simple syrup; brands and pours vary.</p>\n",
+  "nutrition": {
+    "calories": "155"
+  },
   "image_url": "/images/wordpress/b3f90252812e.png",
   "wordpressId": 565,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "no_cook": true,
+  "calories_estimated": true
 }

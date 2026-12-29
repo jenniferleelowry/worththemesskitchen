@@ -383,9 +383,12 @@
       "uid": -1
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 185 per muffin, assuming twelve muffins and the listed walnuts, sugar, oats and fruit; ingredients and muffin sizes vary.</p>\n",
+  "nutrition": {
+    "calories": "185"
+  },
   "image_url": "/images/wordpress/f2bf3b6d6217.jpg",
   "wordpressId": 211,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }
