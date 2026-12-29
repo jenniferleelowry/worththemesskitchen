@@ -26,7 +26,7 @@
     "pageId": null,
     "seoTitle": "New Year’s Eve Recipes: Cocktails, Dinner & Party Menus",
     "metaDescription": "Plan New Year’s Eve with cocktails, starters, small bites, celebration dinners, sides, and desserts. Explore three complete menus and a practical prep plan.",
-    "image": "",
+    "image": "/images/collections/new-years-eve-champagne-by-fireplace.jpg",
     "status": "Published",
     "sections": [
       {
@@ -202,7 +202,8 @@
         ],
         "note": "Only the soup is written specifically for two. Check the pasta yield, scale where appropriate, and plan for extra ice cream rather than assuming every recipe is small-batch."
       }
-    ]
+    ],
+    "imageAlt": "A champagne glass and loosely curled party streamers on a dark table beside a glowing white-brick fireplace."
   },
   "members": [
     {
