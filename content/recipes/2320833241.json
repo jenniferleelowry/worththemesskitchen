@@ -289,7 +289,59 @@
           "text": "<p><strong>Make the béchamel.</strong> Melt the butter in a saucepan over medium heat. Whisk in the flour and cook for two minutes. Gradually add the milk and cream, whisking until smooth. Gently simmer until thickened.</p>",
           "image": 0,
           "image_url": "",
-          "name": "Make the béchamel"
+          "name": "Make the béchamel",
+          "media": [
+            {
+              "type": "image",
+              "src": "/images/mac-and-cheese/butter-in-pan.jpg",
+              "alt": "Butter in a skillet before melting for the béchamel sauce",
+              "caption": "Start the béchamel: melt the butter over medium heat."
+            },
+            {
+              "type": "image",
+              "src": "/images/mac-and-cheese/measured-flour.jpg",
+              "alt": "All-purpose flour measured into a glass bowl beside an orange measuring spoon",
+              "caption": "Have the flour measured and ready before you begin whisking."
+            },
+            {
+              "type": "image",
+              "src": "/images/mac-and-cheese/flour-close-up.jpg",
+              "alt": "Close view of the measured flour used to thicken the béchamel",
+              "caption": "The flour combines with the melted butter to form the roux."
+            },
+            {
+              "type": "video",
+              "src": "/videos/mac-and-cheese/01-melt-butter.mp4",
+              "poster": "/videos/mac-and-cheese/01-melt-butter.jpg",
+              "caption": "1. Melt the butter and add the flour.",
+              "description": "Butter melts in the skillet and flour is added to start the roux.",
+              "duration": 5.4
+            },
+            {
+              "type": "video",
+              "src": "/videos/mac-and-cheese/02-whisk-in-flour.mp4",
+              "poster": "/videos/mac-and-cheese/02-whisk-in-flour.jpg",
+              "caption": "2. Whisk the flour into the butter.",
+              "description": "A whisk works the flour and melting butter together in the skillet.",
+              "duration": 9.63
+            },
+            {
+              "type": "video",
+              "src": "/videos/mac-and-cheese/03-cook-roux.mp4",
+              "poster": "/videos/mac-and-cheese/03-cook-roux.jpg",
+              "caption": "3. Keep whisking as the roux comes together.",
+              "description": "The butter and flour form a smooth, bubbling pale-golden roux.",
+              "duration": 2.63
+            },
+            {
+              "type": "video",
+              "src": "/videos/mac-and-cheese/04-add-milk.mp4",
+              "poster": "/videos/mac-and-cheese/04-add-milk.jpg",
+              "caption": "4. Begin adding the milk to the roux.",
+              "description": "Milk is poured into the cooked roux with the whisk ready to combine it.",
+              "duration": 2.6
+            }
+          ]
         },
         {
           "uid": 3,

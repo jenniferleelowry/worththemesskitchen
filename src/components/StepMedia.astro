@@ -1,0 +1,13 @@
+---
+import {base} from '../lib/content';
+const {items=[],printView=false}=Astro.props;
+const photos=items.filter(m=>m.type==='image'&&m.src?.startsWith('/images/'));
+const clips=items.filter(m=>m.type==='video'&&m.src?.startsWith('/videos/'));
+---
+<div class="step-media">
+ <div class="step-photos">{photos.map(m=><figure><img src={base(m.src)} alt={m.alt||m.caption} width="1448" height="1086" loading="lazy"/><figcaption>{m.caption}</figcaption></figure>)}</div>
+ {!printView&&clips.length>0&&<div class="step-clips"><p class="step-clips-heading">Watch this step in my kitchen</p><div class="step-video-grid">{clips.map(m=><figure><video controls playsinline preload="none" poster={m.poster?base(m.poster):undefined} aria-label={m.description||m.caption} width="1280" height="720"><source src={base(m.src)} type="video/mp4"/>Your browser cannot play this clip. <a href={base(m.src)}>Open the video</a>.</video><figcaption>{m.caption}<span class="clip-description">{m.description}</span></figcaption></figure>)}</div></div>}
+</div>
+<style>
+.step-media{margin:24px 0 30px;max-width:100%;clear:both}.step-photos,.step-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.step-media figure{margin:0;min-width:0}.step-photos figure:first-child{grid-column:1/-1}.step-media img,.step-media video{display:block;width:100%;max-width:100%;height:auto;object-fit:contain;border-radius:6px}.step-media img{aspect-ratio:4/3}.step-media video{aspect-ratio:16/9;background:#242421}.step-media figcaption{font-size:.85rem;line-height:1.5;margin:8px 0 0;color:#555b50}.step-clips-heading{font-weight:bold;margin:25px 0 12px}.clip-description{display:block;font-size:.78rem;color:#65695f;margin-top:4px}@media(max-width:600px){.step-video-grid{grid-template-columns:1fr}.step-photos{gap:12px}.step-media figcaption{font-size:.8rem}}@media print{.step-clips{display:none}.step-photos{display:none}}
+</style>
