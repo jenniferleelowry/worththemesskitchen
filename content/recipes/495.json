@@ -2,15 +2,20 @@
   "name": "15-Minute Korean Ground Beef Bowls with Gochujang & Fried Egg",
   "summary": "<p>Some of my favorite food memories from business trips to Korea involve a steaming bowl of bibimbap—crispy rice, savory beef, fresh vegetables, a runny egg, and that unmistakable kick of gochujang all mixed together. I came home craving it, but not always craving the full-on production of making traditional bibimbap from scratch.</p><p>These 15-Minute Korean Ground Beef Bowls are my weeknight answer. They borrow the flavors and spirit I loved in Korea—especially the gochujang, beef, vegetables, and fried egg—but turn them into something I can actually get on the table on a busy night. It&#39;s not meant to replace traditional bibimbap. It&#39;s the fast, slightly messy, deeply satisfying version I make when I want those flavors and dinner needs to happen now.</p>",
   "type": "food",
-  "servings": "0",
-  "servings_unit": "",
+  "servings": "4",
+  "servings_unit": "bowls",
   "prep_time": "0",
   "cook_time": "0",
-  "total_time": "0",
+  "total_time": "15",
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
-    "course": [],
+    "course": [
+      {
+        "name": "Dinner",
+        "slug": "dinner"
+      }
+    ],
     "cuisine": [
       {
         "term_id": 154,
@@ -295,100 +300,51 @@
     {
       "instructions": [
         {
-          "uid": 1,
-          "name": "",
-          "text": "<p>**Make the sauce.**</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
           "uid": 2,
           "name": "",
-          "text": "<p>In a small bowl, whisk together the soy sauce, brown sugar, sesame oil, rice vinegar, gochujang, and red pepper flakes.</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 3,
-          "name": "",
-          "text": "<p>**Brown the beef.**</p>",
+          "text": "<p><strong>Make the sauce.</strong> In a small bowl, whisk together the soy sauce, brown sugar, sesame oil, rice vinegar, gochujang, and red pepper flakes.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Heat a large skillet over medium-high heat. Add the ground beef and cook for about 5 minutes, breaking it into small pieces as it browns. Drain excess grease if needed.</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 5,
-          "name": "",
-          "text": "<p>**Add garlic and ginger.**</p>",
+          "text": "<p><strong>Brown the beef.</strong> Heat a large skillet over medium-high heat. Add the ground beef and cook for about 5 minutes, breaking it into small pieces as it browns. Drain excess grease if needed.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Stir the garlic and ginger into the beef and cook for about 30 seconds, just until fragrant.</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 7,
-          "name": "",
-          "text": "<p>**Add the sauce.**</p>",
+          "text": "<p><strong>Add garlic and ginger.</strong> Stir the garlic and ginger into the beef and cook for about 30 seconds, just until fragrant.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p>Pour the gochujang sauce over the beef. Cook for 2 to 3 minutes, stirring frequently, until the beef is glossy and the sauce has thickened slightly.</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 9,
-          "name": "",
-          "text": "<p>**Fry the eggs.**</p>",
+          "text": "<p><strong>Add the sauce.</strong> Pour the gochujang sauce over the beef. Cook for 2 to 3 minutes, stirring frequently, until the beef is glossy and the sauce has thickened slightly.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 10,
           "name": "",
-          "text": "<p>While the beef finishes, heat a second skillet over medium heat with the neutral oil or cooking spray. Crack in the eggs and cook for 2 to 3 minutes, until the whites are set but the yolks are still runny. Cook longer if you prefer firmer yolks.</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 11,
-          "name": "",
-          "text": "<p>**Build the bowls.**</p>",
+          "text": "<p><strong>Fry the eggs.</strong> While the beef finishes, heat a second skillet over medium heat with the neutral oil or cooking spray. Crack in the eggs and cook for 2 to 3 minutes, until the whites are set but the yolks are still runny. Cook longer if you prefer firmer yolks.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 12,
           "name": "",
-          "text": "<p>Divide the rice among four bowls. Top each with Korean ground beef, cucumber, shredded carrots, and a fried egg.</p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 13,
-          "name": "",
-          "text": "<p>**Finish and serve.**</p>",
+          "text": "<p><strong>Build the bowls.</strong> Divide the rice among four bowls. Top each with Korean ground beef, cucumber, shredded carrots, and a fried egg.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 14,
           "name": "",
-          "text": "<p>Sprinkle with green onions and sesame seeds. Serve immediately.</p>",
+          "text": "<p><strong>Finish and serve.</strong> Sprinkle with green onions and sesame seeds. Serve immediately.</p>",
           "image": 0,
           "ingredients": []
         }

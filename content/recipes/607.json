@@ -2,8 +2,8 @@
   "name": "Mediterranean Girl Dinner: Whipped Feta + Jammy Egg Plate",
   "summary": "<p>Some nights, dinner does not need a skillet full of ingredients or a sink full of dishes. This is my version of Mediterranean Girl Dinner: a plate of all the things I actually want to eat, anchored by a jammy egg and creamy whipped feta so it still feels like dinner.</p>\n<p>The feta takes about a minute to mash together, the egg cooks while you slice the vegetables, and the rest is simply arranging things on a plate. It is salty, creamy, fresh, crunchy and exactly the kind of dinner that feels a little special without requiring much effort.</p>",
   "type": "food",
-  "servings": "0",
-  "servings_unit": "",
+  "servings": "1",
+  "servings_unit": "plate",
   "prep_time": "0",
   "cook_time": "0",
   "total_time": "0",
@@ -282,49 +282,49 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Bring a small saucepan of water to a boil. Carefully lower in the egg and cook for 7 minutes for a jammy center.</p>",
+          "text": "<p><strong>Cook the egg.</strong> Bring a small saucepan of water to a boil. Carefully lower in the egg and cook for 7 minutes for a jammy center.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "<p>While the egg cooks, mash the feta, Greek yogurt, olive oil and lemon juice together with a fork until creamy but still slightly textured. Season with black pepper.</p>",
+          "text": "<p><strong>Whip the feta.</strong> While the egg cooks, mash the feta, Greek yogurt, olive oil and lemon juice together with a fork until creamy but still slightly textured. Season with black pepper.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Transfer the cooked egg to cold water for about 1 minute, then peel and cut in half.</p>",
+          "text": "<p><strong>Cool and peel the egg.</strong> Transfer the cooked egg to cold water for about 1 minute, then peel and cut in half.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Spread the whipped feta onto one side of a dinner plate.</p>",
+          "text": "<p><strong>Spread the feta.</strong> Spread the whipped feta onto one side of a dinner plate.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Arrange the cucumber, tomatoes, olives and warm pita around the feta.</p>",
+          "text": "<p><strong>Arrange the vegetables.</strong> Arrange the cucumber, tomatoes, olives and warm pita around the feta.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Add the jammy egg and sprinkle the plate with pistachios and oregano.</p>",
+          "text": "<p><strong>Add the egg and toppings.</strong> Add the jammy egg and sprinkle the plate with pistachios and oregano.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Finish with a light drizzle of olive oil and a squeeze of lemon, if desired.</p>",
+          "text": "<p><strong>Finish and serve.</strong> Finish with a light drizzle of olive oil and a squeeze of lemon, if desired.</p>",
           "image": 0,
           "ingredients": []
         }

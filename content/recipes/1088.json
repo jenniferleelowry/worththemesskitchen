@@ -1,18 +1,53 @@
 {
   "name": "Sausage and Fennel Cornbread Stuffing",
-  "summary": "<p>A savory Thanksgiving stuffing featuring buttermilk cornbread, sweet Italian sausage, fresh fennel, thyme and tarragon, baked until golden on top and tender underneath.</p>\n<ul><li>Prep time: 25 minutes</li><li>Cook time: 1 hour 35 minutes</li><li>Total time: 2 hours</li><li>Servings: 10–12 (estimated side-dish portions)</li><li>Course: Side Dish</li><li>Cuisine: American</li><li>Keywords: Thanksgiving, cornbread stuffing, sausage stuffing, fennel, holiday side dish, make-ahead</li></ul>",
+  "summary": "<p>A savory Thanksgiving stuffing featuring buttermilk cornbread, sweet Italian sausage, fresh fennel, thyme and tarragon, baked until golden on top and tender underneath.</p>",
   "type": "food",
-  "servings": "0",
-  "servings_unit": "",
-  "prep_time": "0",
-  "cook_time": "0",
-  "total_time": "0",
+  "servings": "10",
+  "servings_unit": "to 12 estimated side-dish servings",
+  "prep_time": "25",
+  "cook_time": "95",
+  "total_time": "120",
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
-    "course": [],
-    "cuisine": [],
-    "keyword": []
+    "course": [
+      {
+        "name": "Side Dish",
+        "slug": "side-dish"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "American",
+        "slug": "american"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "Thanksgiving",
+        "slug": "thanksgiving"
+      },
+      {
+        "name": "cornbread stuffing",
+        "slug": "cornbread-stuffing"
+      },
+      {
+        "name": "sausage stuffing",
+        "slug": "sausage-stuffing"
+      },
+      {
+        "name": "fennel",
+        "slug": "fennel"
+      },
+      {
+        "name": "holiday side dish",
+        "slug": "holiday-side-dish"
+      },
+      {
+        "name": "make-ahead",
+        "slug": "make-ahead"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -189,7 +224,7 @@
         {
           "uid": 1,
           "name": "",
-          "text": "<p>Preheat the oven to 325°F. Grease a shallow 3- to 3½-quart baking dish with butter.</p>",
+          "text": "<p><strong>Prepare the oven and dish.</strong> Preheat the oven to 325°F. Grease a shallow 3- to 3½-quart baking dish with butter.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -197,7 +232,7 @@
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Divide the crumbled cornbread between two shallow baking pans. Toast for about 15 minutes, until dry and lightly golden. Allow to cool, then place in a large mixing bowl.</p>",
+          "text": "<p><strong>Toast the cornbread.</strong> Divide the crumbled cornbread between two shallow baking pans. Toast for about 15 minutes, until dry and lightly golden. Allow to cool, then place in a large mixing bowl.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -205,7 +240,7 @@
         {
           "uid": 3,
           "name": "",
-          "text": "<p>Heat a dry skillet over medium heat. Add the sausage and break it into small pieces as it cooks. Cook until browned and fully cooked through, approximately 6–8 minutes. Use a slotted spoon to transfer the sausage to the bowl with the cornbread.</p>",
+          "text": "<p><strong>Brown the sausage.</strong> Heat a dry skillet over medium heat. Add the sausage and break it into small pieces as it cooks. Cook until browned and fully cooked through, approximately 6–8 minutes. Use a slotted spoon to transfer the sausage to the bowl with the cornbread.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -213,7 +248,7 @@
         {
           "uid": 4,
           "name": "",
-          "text": "<p>Melt 6 tablespoons of butter in the skillet over medium heat. Add the onions, chopped fennel, salt and pepper. Cook for 10–15 minutes, stirring frequently, until softened.</p>",
+          "text": "<p><strong>Soften the vegetables.</strong> Melt 6 tablespoons of butter in the skillet over medium heat. Add the onions, chopped fennel, salt and pepper. Cook for 10–15 minutes, stirring frequently, until softened.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -221,7 +256,7 @@
         {
           "uid": 5,
           "name": "",
-          "text": "<p>Finely grind the fennel seeds. Stir them into the vegetables along with the thyme and tarragon and cook for another minute, until fragrant.</p>",
+          "text": "<p><strong>Add the herbs.</strong> Finely grind the fennel seeds. Stir them into the vegetables along with the thyme and tarragon and cook for another minute, until fragrant.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -229,7 +264,7 @@
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Add the vegetable mixture to the cornbread and sausage. Gently toss until evenly distributed, taking care not to crush the cornbread excessively.</p>",
+          "text": "<p><strong>Combine the stuffing.</strong> Add the vegetable mixture to the cornbread and sausage. Gently toss until evenly distributed, taking care not to crush the cornbread excessively.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -237,7 +272,7 @@
         {
           "uid": 7,
           "name": "",
-          "text": "<p>Transfer the mixture to the prepared baking dish. Drizzle the stock evenly over the stuffing. Cut the remaining 2 tablespoons of butter into small pieces and scatter them over the top.</p>",
+          "text": "<p><strong>Fill the baking dish.</strong> Transfer the mixture to the prepared baking dish. Drizzle the stock evenly over the stuffing. Cut the remaining 2 tablespoons of butter into small pieces and scatter them over the top.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -245,7 +280,7 @@
         {
           "uid": 8,
           "name": "",
-          "text": "<p>Cover with foil and bake on the middle oven rack for 30 minutes. Remove the foil and continue baking for approximately 30 minutes, until golden brown and the center reaches 165°F.</p>",
+          "text": "<p><strong>Bake the stuffing.</strong> Cover with foil and bake on the middle oven rack for 30 minutes. Remove the foil and continue baking for approximately 30 minutes, until golden brown and the center reaches 165°F.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []
@@ -253,7 +288,7 @@
         {
           "uid": 9,
           "name": "",
-          "text": "<p>Serve warm.</p>",
+          "text": "<p><strong>Serve warm.</strong> Serve warm.</p>",
           "image": 0,
           "ingredients": [],
           "equipment": []

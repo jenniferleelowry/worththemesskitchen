@@ -10,9 +10,27 @@
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
-    "course": [],
+    "course": [
+      {
+        "name": "Dessert",
+        "slug": "dessert"
+      }
+    ],
     "cuisine": [],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "Valentine’s Day cookies",
+        "slug": "valentine-s-day-cookies"
+      },
+      {
+        "name": "strawberry fortune cookies",
+        "slug": "strawberry-fortune-cookies"
+      },
+      {
+        "name": "homemade fortune cookies",
+        "slug": "homemade-fortune-cookies"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
@@ -139,49 +157,42 @@
         {
           "uid": 2,
           "name": "",
-          "text": "<p>Preheat oven to 350°F (175°C). Line a baking sheets with parchment paper or use a silicone mat. Prepare fortunes in advance.</p>",
+          "text": "<p><strong>Prepare the oven.</strong> Preheat oven to 350°F (175°C). Line a baking sheets with parchment paper or use a silicone mat. Prepare fortunes in advance.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 11,
           "name": "",
-          "text": "<p>An important step that helps to make uniform fortune cookies.  You can print out a 4 inch circle repeating template that you put underneath the parchment paper.  You can use that as a guide when spreading out your fortune cookies. </p>",
+          "text": "<p><strong>Make a circle guide.</strong> An important step that helps to make uniform fortune cookies.  You can print out a 4 inch circle repeating template that you put underneath the parchment paper.  You can use that as a guide when spreading out your fortune cookies. </p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "<p><strong>Mix Batter - </strong>Whisk egg whites and sugar until foamy but not stiff. Whisk in vanilla extract, strawberry extract, and food coloring if using. Sift dry ingredients together and gently fold into the wet mixture until smooth. Batter should be thin and pourable.</p>",
+          "text": "<p><strong>Mix Batter.</strong> Whisk egg whites and sugar until foamy but not stiff. Whisk in vanilla extract, strawberry extract, and food coloring if using. Sift dry ingredients together and gently fold into the wet mixture until smooth. Batter should be thin and pourable.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "<p>Spoon about 1½ tablespoons of batter per cookie onto the baking sheet. Spread into a 4-inch circle using the back of a spoon. Bake for 6–8 minutes, until edges are lightly golden and centers are set.  You will only want to bake 1 to 2 cookies per time as you first get the hang of shaping the cookies.  </p>",
-          "image": 0,
-          "ingredients": []
-        },
-        {
-          "uid": 7,
-          "name": "",
-          "text": "<p><strong>How to Shape</strong></p>",
+          "text": "<p><strong>Bake the cookies.</strong> Spoon about 1½ tablespoons of batter per cookie onto the baking sheet. Spread into a 4-inch circle using the back of a spoon. Bake for 6–8 minutes, until edges are lightly golden and centers are set.  You will only want to bake 1 to 2 cookies per time as you first get the hang of shaping the cookies.  </p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 8,
           "name": "",
-          "text": "<p><strong>How to Shape -</strong> Working quickly, place a fortune in the center of the cookie. Fold in half, then bend over the rim of a mug or glass to form the classic shape. Transfer to a muffin tin to cool and hold shape. Repeat one cookie at a time.</p>",
+          "text": "<p><strong>How to Shape.</strong>  Working quickly, place a fortune in the center of the cookie. Fold in half, then bend over the rim of a mug or glass to form the classic shape. Transfer to a muffin tin to cool and hold shape. Repeat one cookie at a time.</p>",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 10,
           "name": "",
-          "text": "Allow cookies to cool completely until crisp.",
+          "text": "<strong>Cool until crisp.</strong> Allow cookies to cool completely until crisp.",
           "image": 0,
           "ingredients": []
         }
