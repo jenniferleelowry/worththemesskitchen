@@ -190,7 +190,81 @@
           "uid": 1,
           "text": "<p><strong>Crush the pepper and prepare the sauce.</strong> Use a mortar and pestle or the bottom of a heavy pan to coarsely crush the peppercorns. In a mixing bowl, whisk the eggs with the finely grated Romano and most of the crushed pepper until well combined.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "media": [
+            {
+              "type": "image",
+              "src": "/images/staging/7d0397079f33d23dd13a0da7.jpg",
+              "alt": "Coarsely crushed black pepper in the mortar.",
+              "caption": "Coarsely crushed black pepper in the mortar.",
+              "width": 5712,
+              "height": 4284
+            },
+            {
+              "type": "image",
+              "src": "/images/staging/0c0eac9fbfb46727edc1107c.jpg",
+              "alt": "Eggs ready in the mixing bowl.",
+              "caption": "Eggs ready in the mixing bowl.",
+              "width": 5712,
+              "height": 4284
+            },
+            {
+              "type": "image",
+              "src": "/images/staging/f198aad0dd110bc9cf566c7b.jpg",
+              "alt": "Cheese added to the eggs in the mixing bowl.",
+              "caption": "Cheese added to the eggs in the mixing bowl.",
+              "width": 5712,
+              "height": 4284
+            },
+            {
+              "type": "image",
+              "src": "/images/staging/eb708044071e47b87d4aa70c.jpg",
+              "alt": "Eggs and cheese ready to combine.",
+              "caption": "Eggs and cheese ready to combine.",
+              "width": 5712,
+              "height": 4284
+            },
+            {
+              "type": "image",
+              "src": "/images/staging/7ad0fb6836640579a1d8d038.jpg",
+              "alt": "Mixing the eggs and cheese together.",
+              "caption": "Mixing the eggs and cheese together.",
+              "width": 5712,
+              "height": 4284
+            },
+            {
+              "type": "image",
+              "src": "/images/staging/17cf1dd42468423770169f73.jpg",
+              "alt": "The egg and cheese mixture before adding the pepper.",
+              "caption": "The egg and cheese mixture before adding the pepper.",
+              "width": 5712,
+              "height": 4284
+            },
+            {
+              "type": "image",
+              "src": "/images/staging/dff09dc197504efc29b8f08f.jpg",
+              "alt": "Another view of the egg and cheese mixture.",
+              "caption": "Another view of the egg and cheese mixture.",
+              "width": 5712,
+              "height": 4284
+            },
+            {
+              "type": "image",
+              "src": "/images/staging/aba82bb9b331e781eace9b54.jpg",
+              "alt": "Crushed black pepper added to the egg and cheese mixture.",
+              "caption": "Crushed black pepper added to the egg and cheese mixture.",
+              "width": 5712,
+              "height": 4284
+            },
+            {
+              "type": "image",
+              "src": "/images/staging/e2b18d153e202199150cdc0f.jpg",
+              "alt": "Egg, cheese, and crushed pepper combined in the mixing bowl.",
+              "caption": "Egg, cheese, and crushed pepper combined in the mixing bowl.",
+              "width": 5712,
+              "height": 4284
+            }
+          ]
         },
         {
           "uid": 2,
@@ -202,13 +276,41 @@
           "uid": 3,
           "text": "<p><strong>Render the pancetta.</strong> While the pasta cooks, add the diced pancetta to a cold large skillet. Set over medium heat and cook for 7–10 minutes, stirring occasionally, until the fat has rendered and the pancetta is golden with crisp edges. Keep the rendered fat in the skillet.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "media": [
+            {
+              "type": "image",
+              "src": "/images/staging/3b53547e6f4468dfc4d27928.jpg",
+              "alt": "Pork in the skillet before rendering.",
+              "caption": "Pork in the skillet before rendering.",
+              "width": 5712,
+              "height": 4284
+            },
+            {
+              "type": "image",
+              "src": "/images/staging/36128e38cd0278ff95de8251.jpg",
+              "alt": "Rendered pork with golden, crisp edges.",
+              "caption": "Rendered pork with golden, crisp edges.",
+              "width": 5712,
+              "height": 4284
+            }
+          ]
         },
         {
           "uid": 4,
           "text": "<p><strong>Toss the pasta with pancetta.</strong> Transfer the hot, drained bucatini into the skillet and toss thoroughly to coat it with the pancetta and rendered fat. Remove the skillet completely from the heat. Let it cool briefly until the fat is no longer sizzling.</p>",
           "image": 0,
-          "image_url": ""
+          "image_url": "",
+          "media": [
+            {
+              "type": "image",
+              "src": "/images/staging/aed6d570dafe7fe9e2e35087.jpg",
+              "alt": "Cooked bucatini added to the skillet with the rendered pork.",
+              "caption": "Cooked bucatini added to the skillet with the rendered pork.",
+              "width": 5712,
+              "height": 4284
+            }
+          ]
         },
         {
           "uid": 5,
