@@ -1,31 +1,41 @@
 {
   "name": "Low-Sugar Cinnamon Ice Cream (No-Churn)",
-  "summary": "Best for: Baked Alaska, clean slices, gentle sweetness\nAdded sugar: ~1–2 teaspoons total",
+  "summary": "<p>Store-bought vanilla ice cream gets a warm cinnamon flavor from infused cream, then freezes until firm for scooping or layering into baked Alaska.</p>",
   "type": "food",
-  "servings": "0",
-  "servings_unit": "",
+  "servings": "9",
+  "servings_unit": "approximately ½-cup servings",
   "prep_time": "0",
   "cook_time": "0",
   "total_time": "0",
   "custom_time": "0",
   "custom_time_label": "",
   "tags": {
-    "course": [],
+    "course": [
+      {
+        "name": "Dessert",
+        "slug": "dessert"
+      }
+    ],
     "cuisine": [],
-    "keyword": []
+    "keyword": [
+      {
+        "name": "cinnamon ice cream",
+        "slug": "cinnamon-ice-cream"
+      },
+      {
+        "name": "no churn ice cream",
+        "slug": "no-churn-ice-cream"
+      },
+      {
+        "name": "cinnamon stick ice cream",
+        "slug": "cinnamon-stick-ice-cream"
+      }
+    ]
   },
   "equipment": [],
   "ingredients": [
     {
       "ingredients": [
-        {
-          "uid": 0,
-          "amount": "",
-          "unit": "",
-          "name": "Ingredients",
-          "notes": "",
-          "id": 40
-        },
         {
           "uid": 1,
           "amount": "1",
@@ -46,17 +56,17 @@
         },
         {
           "uid": 3,
-          "amount": "2",
+          "amount": "2–3",
           "unit": "",
-          "name": "–3 cinnamon sticks",
+          "name": "cinnamon sticks",
           "notes": "cracked",
           "id": 61
         },
         {
           "uid": 4,
-          "amount": "1",
-          "unit": "",
-          "name": "–2 teaspoons maple syrup or honey",
+          "amount": "1–2",
+          "unit": "teaspoons",
+          "name": "maple syrup or honey",
           "notes": "optional",
           "id": 62
         },
@@ -78,58 +88,51 @@
     {
       "instructions": [
         {
-          "uid": 0,
-          "name": "",
-          "text": "Instructions",
-          "image": 0,
-          "ingredients": []
-        },
-        {
           "uid": 1,
           "name": "",
-          "text": "In a small saucepan, gently warm the heavy cream with the cinnamon sticks and salt until steaming (do not boil).",
+          "text": "<strong>Warm the cream.</strong> In a small saucepan, gently warm the heavy cream with the cinnamon sticks and salt until steaming (do not boil).",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 2,
           "name": "",
-          "text": "Remove from heat and steep 30 minutes.",
+          "text": "<strong>Steep the cinnamon.</strong> Remove from heat and steep 30 minutes.",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 3,
           "name": "",
-          "text": "Strain out cinnamon sticks and chill the infused cream completely.",
+          "text": "<strong>Strain and chill.</strong> Strain out cinnamon sticks and chill the infused cream completely.",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 4,
           "name": "",
-          "text": "Soften vanilla ice cream until scoopable but not melted.",
+          "text": "<strong>Soften the ice cream.</strong> Soften vanilla ice cream until scoopable but not melted.",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 5,
           "name": "",
-          "text": "Fold the chilled cinnamon cream into the ice cream gently.",
+          "text": "<strong>Fold together.</strong> Fold the chilled cinnamon cream into the ice cream gently.",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 6,
           "name": "",
-          "text": "Taste and add up to 2 teaspoons maple syrup or honey if needed.",
+          "text": "<strong>Adjust the sweetness.</strong> Taste and add up to 2 teaspoons maple syrup or honey if needed.",
           "image": 0,
           "ingredients": []
         },
         {
           "uid": 7,
           "name": "",
-          "text": "Spread into a loaf pan, cover tightly, and freeze 2–3 hours until firm.",
+          "text": "<strong>Freeze until firm.</strong> Spread into a loaf pan, cover tightly, and freeze 2–3 hours until firm.",
           "image": 0,
           "ingredients": []
         }
