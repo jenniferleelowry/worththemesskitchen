@@ -16,6 +16,113 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
 {printView&&<div class="print-toolbar"><button onclick="window.print()">Print this recipe</button><a href={base('/'+post.slug+'/')}>Back to recipe</a></div>}<article class="recipe-article">
 {(post.images.banner||post.images.hero)&&<img class="hero" src={base(post.images.banner||post.images.hero)} alt={post.images.bannerAlt||post.images.heroAlt||post.title}/>}
 <div class="article-panel"><div class="article-actions"><a href="#recipe">↓ Jump to Recipe</a><a href={base(`/print/${post.slug}/`)}>Print Recipe</a></div>{post.author&&<p class="byline">By {text(post.author)}</p>}
+<!-- Recipe Rating Widget -->
+<div id="recipe-rater" class="recipe-rater">
+  <p class="rater-summary">
+    <strong>Rate this recipe:</strong>
+    <span id="avg-rating">Loading...</span>
+    (<span id="vote-count">0</span> ratings)
+  </p>
+
+  <div id="star-buttons" class="star-buttons" role="group" aria-label="Rate this recipe from 1 to 5 stars">
+    <button type="button" data-val="1">⭐ 1</button>
+    <button type="button" data-val="2">⭐ 2</button>
+    <button type="button" data-val="3">⭐ 3</button>
+    <button type="button" data-val="4">⭐ 4</button>
+    <button type="button" data-val="5">⭐ 5</button>
+  </div>
+
+  <p id="status-msg" class="status-msg" aria-live="polite"></p>
+</div>
+
+<script>
+  const recipeSlug = window.location.pathname.replace(/\/$/, "") || "/";
+  const avgEl = document.getElementById("avg-rating");
+  const countEl = document.getElementById("vote-count");
+  const statusEl = document.getElementById("status-msg");
+
+  async function loadRatings() {
+    if (!avgEl || !countEl) return;
+    try {
+      const res = await fetch(`/api/ratings?recipe=${encodeURIComponent(recipeSlug)}`);
+      const data = await res.json();
+      avgEl.textContent = data.average ? `${data.average} / 5` : "No ratings yet";
+      countEl.textContent = String(data.count || 0);
+    } catch {
+      avgEl.textContent = "Unavailable";
+    }
+  }
+
+  document.querySelectorAll("#star-buttons button").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const rating = Number(btn.getAttribute("data-val"));
+      if (statusEl) statusEl.textContent = "Submitting...";
+
+      try {
+        const res = await fetch("/api/ratings", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ recipe: recipeSlug, rating }),
+        });
+
+        const result = await res.json();
+        if (res.ok) {
+          if (statusEl) statusEl.textContent = "Thanks for rating!";
+          loadRatings();
+        } else {
+          if (statusEl) statusEl.textContent = result.error || "Could not save rating.";
+        }
+      } catch {
+        if (statusEl) statusEl.textContent = "Network error. Please try again.";
+      }
+    });
+  });
+
+  loadRatings();
+</script>
+
+<style>
+  .recipe-rater {
+    margin: 1rem 0;
+    padding: 0.85rem 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: #fafafa;
+  }
+  .rater-summary {
+    margin: 0 0 0.5rem;
+    font-size: 0.95rem;
+  }
+  .star-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .star-buttons button {
+    cursor: pointer;
+    padding: 0.35rem 0.65rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #ffffff;
+    font-size: 0.9rem;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+  .star-buttons button:hover {
+    background: #fef3c7;
+    border-color: #f59e0b;
+  }
+  .status-msg {
+    margin: 0.45rem 0 0;
+    font-size: 0.85rem;
+    color: #4b5563;
+  }
+  @media print {
+    .recipe-rater {
+      display: none;
+    }
+  }
+</style>
+
 <div class="story" set:html={parts.before}/>
 <div id="recipe">{cards.map((r,index)=><section class="recipe-card">
 {(r.image_url||post.images.hero)&&<img class="card-photo" src={(r.image_url||post.images.hero).startsWith('/')?base(r.image_url||post.images.hero):(r.image_url||post.images.hero)} alt={plain(r.name)} width="200" height="200" loading="lazy"/>}
