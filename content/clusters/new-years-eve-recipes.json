@@ -203,7 +203,11 @@
         "note": "Only the soup is written specifically for two. Check the pasta yield, scale where appropriate, and plan for extra ice cream rather than assuming every recipe is small-batch."
       }
     ],
-    "imageAlt": "Two glasses of cava, gold and silver streamers, and a Freixenet bottle at the right of a dark table beside a glowing fireplace."
+    "imageAlt": "Two glasses of cava, gold and silver streamers, and a Freixenet bottle at the right of a dark table beside a glowing fireplace.",
+    "imageBanner": {
+      "title": "Happy New Year!",
+      "message": "Worth The Mess Kitchen wishes you a Happy New Year!"
+    }
   },
   "members": [
     {
