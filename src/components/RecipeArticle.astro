@@ -64,33 +64,36 @@ const schema=cards.map(r=>({'@context':'https://schema.org','@type':'Recipe',nam
       "worstRating": "1"
     };
 
-    // Find existing Recipe JSON-LD script on the page and attach aggregateRating
     const ldScripts = document.querySelectorAll('script[type="application/ld+json"]');
     for (const script of ldScripts) {
       try {
         const data = JSON.parse(script.textContent || "");
+        const isRecipe = (node) =>
+          node && (node["@type"] === "Recipe" || (Array.isArray(node["@type"]) && node["@type"].includes("Recipe")));
 
-        // Case 1: Top-level Recipe object
-        if (data["@type"] === "Recipe") {
-          data.aggregateRating = ratingSchema;
-          script.textContent = JSON.stringify(data);
-          return;
+        let recipeNode = null;
+        if (isRecipe(data)) {
+          recipeNode = data;
+        } else if (Array.isArray(data["@graph"])) {
+          recipeNode = data["@graph"].find(isRecipe);
         }
 
-        // Case 2: Schema wrapped inside @graph array (common in SEO setups)
-        if (Array.isArray(data["@graph"])) {
-          const recipeNode = data["@graph"].find((item) => item["@type"] === "Recipe");
-          if (recipeNode) {
-            recipeNode.aggregateRating = ratingSchema;
-            script.textContent = JSON.stringify(data);
-            return;
-          }
+        if (recipeNode) {
+          recipeNode.aggregateRating = ratingSchema;
+          // Create a fresh JSON-LD script tag so Google's parser picks up the DOM mutation
+          const updatedScript = document.createElement("script");
+          updatedScript.type = "application/ld+json";
+          updatedScript.textContent = JSON.stringify(data);
+          script.replaceWith(updatedScript);
+          return;
         }
       } catch {
         // Skip invalid JSON-LD blocks
       }
     }
   }
+
+  
 
   async function loadRatings() {
     if (!summaryEl) return;
