@@ -378,9 +378,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Taste the sauce before adding any extra salt; miso brands vary in saltiness.</p>\n",
-  "nutrition": [],
+  "notes": "<p>Taste the sauce before adding any extra salt; miso brands vary in saltiness.</p>\n\n<p><strong>Estimated calories:</strong> 415 per serving, assuming four portions, boneless skinless chicken thighs and ½ cup cooked rice per serving; chicken, rice portions and brands vary.</p>\n",
+  "nutrition": {
+    "calories": "415"
+  },
   "image_url": "/images/staging/miso-honey-chicken-closeup.png",
   "wordpressId": 306,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

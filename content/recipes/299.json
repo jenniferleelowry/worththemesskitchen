@@ -388,9 +388,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>This recipe is written for fresh blackberries. Frozen berries have not been tested and may need different baking time or thickening.</p>\n",
-  "nutrition": [],
+  "notes": "<p>This recipe is written for fresh blackberries. Frozen berries have not been tested and may need different baking time or thickening.</p>\n\n<p><strong>Estimated calories:</strong> 315 per serving, assuming four equal portions, the listed biscuit topping and no ice cream; berry sweetness and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "315"
+  },
   "image_url": "/images/staging/blackberry-cobbler-with-ice-cream.jpg",
   "wordpressId": 299,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

@@ -405,13 +405,14 @@
       ]
     }
   ],
-  "notes": "<ul><li>This dough is for sturdy construction panels rather than soft gingerbread cookies.</li><li>No baking powder or baking soda is intentionally included.</li><li>If the dough seems too dry to roll, add water a teaspoon at a time. Keep extra flour to a minimum.</li><li>In a dry high-altitude kitchen, watch the edges and start checking at the shorter baking time.</li><li>Bake similarly sized pieces together so small pieces do not overbake.</li><li>The listed total time covers mixing, chilling and one baking batch only; allow additional time for batches, cooling, assembly and decorating.</li><li>Estimated yield depends on the template sizes, rolling thickness and trimming.</li><li>The proposed formula and timing have not been independently kitchen-tested.</li></ul>\n<p>Effort: 4/5. Worth the Mess: 10/10.</p>",
+  "notes": "<ul><li>This dough is for sturdy construction panels rather than soft gingerbread cookies.</li><li>No baking powder or baking soda is intentionally included.</li><li>If the dough seems too dry to roll, add water a teaspoon at a time. Keep extra flour to a minimum.</li><li>In a dry high-altitude kitchen, watch the edges and start checking at the shorter baking time.</li><li>Bake similarly sized pieces together so small pieces do not overbake.</li><li>The listed total time covers mixing, chilling and one baking batch only; allow additional time for batches, cooling, assembly and decorating.</li><li>Estimated yield depends on the template sizes, rolling thickness and trimming.</li><li>The proposed formula and timing have not been independently kitchen-tested.</li></ul>\n<p>Effort: 4/5. Worth the Mess: 10/10.</p>\n<p><strong>Estimated calories:</strong> 7100 for the entire gingerbread house made with all the dough and royal icing, not per person; excludes extra decorations. Actual ingredients, leftover dough and icing vary.</p>\n",
   "nutrition": {
-    "calories": ""
+    "calories": "7100"
   },
   "custom_fields": {},
   "ingredient_links_type": "global",
   "wordpressId": 2370012373,
   "schemaVersion": 1,
-  "image_url": "/images/staging/76b32b4f5e2bce4eb710e1c2.png"
+  "image_url": "/images/staging/76b32b4f5e2bce4eb710e1c2.png",
+  "calories_estimated": true
 }

@@ -556,9 +556,12 @@
       "uid": -1
     }
   ],
-  "notes": "<p>For the smoothest beans, reserve a little liquid from the can before draining. Add it gradually because the beans can loosen quickly.</p>\n<p>The bean consistency matters here. They should spread easily across the tortilla with the back of a spoon without tearing the tortilla or running off the sides.</p>\n<p>Day-old rice works especially well because the grains stay separate when reheated with the butter and seasonings.</p>\n<p>Watch the tacos continuously under the broiler. Depending on the oven, the cheese may melt in less than 30 seconds.</p>\n<p>Add the avocado only after t </p>\n",
-  "nutrition": [],
+  "notes": "<p>For the smoothest beans, reserve a little liquid from the can before draining. Add it gradually because the beans can loosen quickly.</p>\n<p>The bean consistency matters here. They should spread easily across the tortilla with the back of a spoon without tearing the tortilla or running off the sides.</p>\n<p>Day-old rice works especially well because the grains stay separate when reheated with the butter and seasonings.</p>\n<p>Watch the tacos continuously under the broiler. Depending on the oven, the cheese may melt in less than 30 seconds.</p>\n<p>Add the avocado only after t </p>\n\n<p><strong>Estimated calories:</strong> 900 per serving, assuming two servings, four medium flour tortillas, a full avocado, Monterey Jack, lard and butter; tortilla sizes and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "900"
+  },
   "image_url": "/images/wordpress/165e15729a27.png",
   "wordpressId": 585,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

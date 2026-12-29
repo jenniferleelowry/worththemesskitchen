@@ -679,9 +679,12 @@
       "uid": 4
     }
   ],
-  "notes": "<ul>\n<li>Timing assumes 1 hour to chill the dough, 30 minutes to freeze the shell, 30 minutes to cool the baked crust, and 4 hours to chill the assembled tart. Cooling and chilling together account for the 6-hour custom time; do not add these again to the total.</li>\n<li>Meyer lemons are sweeter and more floral than standard lemons. If you prefer a sharper tartness, add the tablespoon of regular lemon juice.</li>\n<li>The tart is easiest to slice cleanly after it has chilled thoroughly.</li>\n<li>The crust can be made a day ahead and stored in an airtight container once baked and cooled.</li>\n<li>The assembled tart keeps well in the refrigerator for up to 3 days.</li>\n</ul>\n",
-  "nutrition": [],
+  "notes": "<ul>\n<li>Timing assumes 1 hour to chill the dough, 30 minutes to freeze the shell, 30 minutes to cool the baked crust, and 4 hours to chill the assembled tart. Cooling and chilling together account for the 6-hour custom time; do not add these again to the total.</li>\n<li>Meyer lemons are sweeter and more floral than standard lemons. If you prefer a sharper tartness, add the tablespoon of regular lemon juice.</li>\n<li>The tart is easiest to slice cleanly after it has chilled thoroughly.</li>\n<li>The crust can be made a day ahead and stored in an airtight container once baked and cooled.</li>\n<li>The assembled tart keeps well in the refrigerator for up to 3 days.</li>\n</ul>\n\n<p><strong>Estimated calories:</strong> 475 per serving, assuming eight portions and the listed crust and filling, without optional garnish; portions and ingredients vary.</p>\n",
+  "nutrition": {
+    "calories": "475"
+  },
   "image_url": "/images/wordpress/e92bdce24f35.png",
   "wordpressId": 1115,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

@@ -319,9 +319,12 @@
       "uid": -1
     }
   ],
-  "notes": "<ul>\n<li>Use ordinary white sandwich bread or a soft country loaf for the closest match to the original recipe.</li>\n<li>The amount of broth depends on how fresh or dry the bread is. Stop adding broth when the cubes are moist but still hold their shape.</li>\n<li>The original card appears to call for 2 teaspoons of salt; low-sodium broth and unsalted butter make it easier to control the seasoning.</li>\n<li>For make-ahead preparation, cube the bread and cook the vegetables separately a day in advance. Refrigerate the cooked vegetables, then combine and bake on Thanksgiving Day.</li>\n<li>The recipe is written for baking separately from the turkey.</li>\n</ul>\n",
-  "nutrition": [],
+  "notes": "<ul>\n<li>Use ordinary white sandwich bread or a soft country loaf for the closest match to the original recipe.</li>\n<li>The amount of broth depends on how fresh or dry the bread is. Stop adding broth when the cubes are moist but still hold their shape.</li>\n<li>The original card appears to call for 2 teaspoons of salt; low-sodium broth and unsalted butter make it easier to control the seasoning.</li>\n<li>For make-ahead preparation, cube the bread and cook the vegetables separately a day in advance. Refrigerate the cooked vegetables, then combine and bake on Thanksgiving Day.</li>\n<li>The recipe is written for baking separately from the turkey.</li>\n</ul>\n\n<p><strong>Estimated calories:</strong> 360 per serving, assuming eight portions, soft white bread and the listed butter, without extra add-ins; bread and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "360"
+  },
   "image_url": "/images/wordpress/a02bae73afa1.png",
   "wordpressId": 1075,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

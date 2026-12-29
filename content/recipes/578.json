@@ -507,9 +507,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Marinating time is 60 minutes and is included in the 100-minute total time.</p>\n<p>For easier slicing, place the pork shoulder in the freezer for 20 to 30 minutes before slicing. It should be firm but not frozen solid.</p>\n<p>If achiote paste is difficult to find, look for it in the Latin foods section of the grocery store or at a Mexican market.</p>\n<p>Do not overcrowd the skillet. Cooking the pork in batches is what allows the marinade to caramelize instead of steaming.</p>\n<p>The pineapple is deliberately kept light in this version. It should accent the pork rather than turn the taco sweet.</p>\n<p>Suggested featured image filename: gueros-inspired-mini-taco-al-pastor-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Marinating time is 60 minutes and is included in the 100-minute total time.</p>\n<p>For easier slicing, place the pork shoulder in the freezer for 20 to 30 minutes before slicing. It should be firm but not frozen solid.</p>\n<p>If achiote paste is difficult to find, look for it in the Latin foods section of the grocery store or at a Mexican market.</p>\n<p>Do not overcrowd the skillet. Cooking the pork in batches is what allows the marinade to caramelize instead of steaming.</p>\n<p>The pineapple is deliberately kept light in this version. It should accent the pork rather than turn the taco sweet.</p>\n<p>Suggested featured image filename: gueros-inspired-mini-taco-al-pastor-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 465 per serving, assuming four portions, pork shoulder, eight small corn tortillas and the listed oil and marinade; pork fat, brands and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "465"
+  },
   "image_url": "/images/wordpress/fcf33691b3d0.png",
   "wordpressId": 578,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

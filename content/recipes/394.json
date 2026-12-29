@@ -313,9 +313,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Banana sizes vary, which can affect the moisture of the batter.</p>\n",
-  "nutrition": [],
+  "notes": "<p>Banana sizes vary, which can affect the moisture of the batter.</p>\n\n<p><strong>Estimated calories:</strong> 220 per muffin, assuming six muffins and pecans rather than chocolate chips; banana size, mix-ins and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "220"
+  },
   "image_url": "/images/wordpress/651a489bc7a1.png",
   "wordpressId": 394,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

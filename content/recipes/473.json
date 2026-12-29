@@ -410,9 +410,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: comforting family dinner with about 10 minutes of hands-on prep.</p>\n<p>6:15 shortcut: use rotisserie chicken, pre-shredded cheese, and canned green enchilada sauce.</p>\n<p>Lighter variation: use plain Greek yogurt instead of sour cream, reduce the cheese to 1 1/2 cups, and add black beans or extra corn for more volume.</p>\n<p>Even-faster variation: cut the tortillas into strips and stir them directly into the chicken mixture instead of layering.</p>\n<p>Suggested sides: sliced avocado, bagged salad, microwave rice, or black beans with lime juice and salt.</p>\n<p>Suggested featured image filename: green-chile-chicken-enchilada-casserole-approved-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: comforting family dinner with about 10 minutes of hands-on prep.</p>\n<p>6:15 shortcut: use rotisserie chicken, pre-shredded cheese, and canned green enchilada sauce.</p>\n<p>Lighter variation: use plain Greek yogurt instead of sour cream, reduce the cheese to 1 1/2 cups, and add black beans or extra corn for more volume.</p>\n<p>Even-faster variation: cut the tortillas into strips and stir them directly into the chicken mixture instead of layering.</p>\n<p>Suggested sides: sliced avocado, bagged salad, microwave rice, or black beans with lime juice and salt.</p>\n<p>Suggested featured image filename: green-chile-chicken-enchilada-casserole-approved-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 410 per serving, assuming six portions, cooked chicken, sour cream, corn tortillas and Monterey Jack, without optional corn or toppings; products and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "410"
+  },
   "image_url": "/images/wordpress/1564d855f296.png",
   "wordpressId": 473,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }
