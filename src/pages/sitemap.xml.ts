@@ -12,7 +12,7 @@ export function GET({site}) {
   const paths = [
     ...((existsSync('content/clusters') ? readdirSync('content/clusters') : []).filter(name => name.endsWith('.json')).map(name => '/' + name.slice(0,-5) + '/')),
     '/', '/recipes/', '/dinner-recipes/', '/small-batch-recipes/', '/cocktails/',
-    '/small-bites-big-impressions/', '/category/holidays/new-years/', '/about/', '/contact/', '/privacy-policy/',
+    '/small-bites-big-impressions/', '/about/', '/contact/', '/privacy-policy/',
     ...posts.map(post => '/' + post.slug + '/'),
     ...populatedCategories.map(category => categoryPath(category.id)),
     ...populatedTags.map(tag => '/tag/' + tag.slug + '/')

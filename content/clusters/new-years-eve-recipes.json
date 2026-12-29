@@ -1,0 +1,404 @@
+{
+  "id": "e9c8e87e-6bb1-4738-b914-79131870a1fe",
+  "name": "New Year’s Eve Celebrations",
+  "slug": "new-years-eve-celebrations",
+  "description": "A complete New Year’s Eve recipe collection, from welcome cocktails and small bites to dinner, sides, and dessert.",
+  "extendedDescription": "Existing Worth the Mess Kitchen recipes organized into six courses, three complete menus, and a practical hosting plan.",
+  "primaryKeyword": "New Year’s Eve recipes",
+  "secondaryKeywords": [
+    "New Year’s Eve dinner ideas",
+    "New Year’s Eve cocktails",
+    "New Year’s Eve appetizers",
+    "New Year’s Eve party food",
+    "New Year’s Eve desserts",
+    "New Year’s Eve menu"
+  ],
+  "relatedQueries": [
+    "What should I serve for New Year’s Eve dinner?",
+    "What appetizers go with New Year’s Eve cocktails?",
+    "What can I make ahead for a New Year’s Eve party?",
+    "What is a good New Year’s Eve menu for a small gathering?"
+  ],
+  "pillar": {
+    "title": "New Year’s Eve Recipes & Celebration Menus",
+    "slug": "new-years-eve-recipes",
+    "url": "https://www.worththemesskitchen.com/new-years-eve-recipes/",
+    "pageId": null,
+    "seoTitle": "New Year’s Eve Recipes: Cocktails, Dinner & Party Menus",
+    "metaDescription": "Plan New Year’s Eve with cocktails, starters, small bites, celebration dinners, sides, and desserts. Explore three complete menus and a practical prep plan.",
+    "image": "",
+    "status": "Published",
+    "sections": [
+      {
+        "id": "c020b195-bfc5-4f88-b8ce-f2a4ab3f0b32",
+        "heading": "A New Year’s Eve menu worth gathering for",
+        "body": "New Year’s Eve dinner does not need six courses and a kitchen full of last-minute projects. Start with the kind of evening you want: a cocktail party with bites to pass around, a proper sit-down dinner, or a smaller celebration at home. Then choose a drink, a few dishes that work together, and a dessert that leaves you time to enjoy the countdown.\n\nThis collection brings together existing Worth the Mess Kitchen recipes across cocktails, starters, small dishes, dinners, sides, and desserts. The menus below are combinations to choose from, not a suggestion to cook the whole page. Every dish links to its full recipe, quantities, timing, and cooking notes."
+      },
+      {
+        "id": "5e4d2b25-a865-441c-a7cd-8d2800a98698",
+        "heading": "Build the menu around your kitchen",
+        "body": "Pick the main first, then check what else needs the same oven, burner, or last-minute attention. Beef en croûte and several hot appetizers can compete for oven space; filled pasta and cocktails shaken to order can compete for your attention. One chilled dessert and a few tasks completed earlier can make the evening feel much calmer.\n\nThink in contrasts: something creamy with something crisp; a rich main with a brighter side; a spiced cocktail with a citrus dessert. A seafood main already paired with bok choy may not need another cooked side. Read the linked recipes before deciding which components to make ahead."
+      },
+      {
+        "id": "a86a2eed-5ba5-41fe-b05e-d645e6ba36eb",
+        "heading": "A practical prep plan",
+        "body": "Two days before: choose one menu, check every recipe’s serving yield, write the shopping list, and count your serving dishes and glassware. Decide which elements must be cooked immediately before serving.\n\nThe day before: prepare the frozen dessert if you are serving ice cream or baked Alaska, allowing the freezing time specified in the recipe. Make other components ahead only where the individual recipe supports it. Set the table and organize serving utensils.\n\nEarlier on the day: give chilled desserts their full setting time, organize garnishes, and measure cocktail ingredients. Keep perishable ingredients refrigerated until needed. Build a short cooking schedule around the oven temperature and finishing time of your main.\n\nAs guests arrive: serve the welcome drink and first round of bites. Finish the main and put out small platters in batches rather than leaving everything on the table for the entire evening. Add sparkling mixers at serving time.\n\nBefore the countdown: clear the dinner plates, bring out dessert, and set out water and glasses for the final toast. Offer sparkling water with citrus to guests who do not want an alcoholic drink."
+      },
+      {
+        "id": "7c6bf279-b8cf-47dc-aa26-99a057c2a31c",
+        "heading": "Questions before you start",
+        "body": "What should I cook for a New Year’s Eve dinner? Choose one main, one starter if you want it, a complementary side, and one dessert. The sit-down menu above pairs sweet potato bisque, beef tenderloin en croûte, and Meyer lemon tart.\n\nWhat can I serve instead of a formal dinner? The cocktail-party menu combines croquettes, pork empanadas, bean salad, and a chilled lemon dessert. Follow the quantities in each recipe and decide whether the spread is a full meal or appetizers before another meal.\n\nWhat works for a smaller celebration? The French onion soup is written for two; use it as a starting point and check the servings on the pasta and dessert recipes. Small-batch lemon tiramisu makes four servings, not two.\n\nDo I need separate dishes for every course? No. The collection offers choices. A richer pasta main may need only a light opening and dessert; a party built around small dishes may not need a separate dinner course."
+      }
+    ],
+    "recipeGroups": [
+      {
+        "id": "cocktails",
+        "title": "Cocktails for the countdown",
+        "description": "Start with one signature drink rather than playing bartender all evening. Choose a sparkling pour, a warmly spiced bourbon cocktail, or something herbal and bright.",
+        "slugs": [
+          "the-landslide",
+          "feeling-tipsy-money-well-studio",
+          "lion-s-tail-cocktail",
+          "the-cardamom-sour",
+          "east-india-gimlet-inspired-by-dishoom"
+        ]
+      },
+      {
+        "id": "starters",
+        "title": "Starters for a sit-down dinner",
+        "description": "A first course should whet the appetite without making the main course feel like an afterthought. Choose one soup or a small plated starter; you do not need to serve all four.",
+        "slugs": [
+          "too-close-to-call-blue-crab-cakes",
+          "sweet-potato-bisque",
+          "white-house-inspired-yellow-squash-velout-with-oyster-mushroom-fricass-e-crispy-pancetta-scallion-oil",
+          "french-onion-soup-for-two-no-special-bowls-required"
+        ]
+      },
+      {
+        "id": "small-dishes",
+        "title": "Small dishes and party bites",
+        "description": "For a mingling party, pick three or four bites with different textures. Balance something crisp with something creamy, and stagger the hot dishes so everything does not need the oven at once.",
+        "slugs": [
+          "potato-pancetta-croquettes-with-thyme",
+          "whipped-ricotta-crostini-with-wild-mushrooms-arugula-and-truffle-oil",
+          "mushroom-fricassee-toasts-with-goat-cheese-b-chamel",
+          "southwestern-pork-empanadas-with-dixon-red-chile-sauce-inspired-by-the-fort",
+          "guero-s-inspired-mini-tacos-al-pastor"
+        ]
+      },
+      {
+        "id": "dinners",
+        "title": "Celebration dinners",
+        "description": "Choose one main as the center of the evening. Pastry-wrapped beef suits a showpiece dinner; fish keeps the meal lighter; handmade filled pasta makes the cooking itself part of the occasion.",
+        "slugs": [
+          "petit-beef-tenderloin-en-cro-te-with-berry-demi-glace",
+          "sesame-crusted-sea-bass-with-braised-baby-bok-choy-and-sauce-verte",
+          "sesame-crusted-salmon-with-hoisin-braised-baby-bok-choy-and-sauce-verte",
+          "fondutelli-with-truffle-cream-braised-leeks-parmesan",
+          "rottnest-inspired-ricotta-leek-and-spinach-ravioli-with-thyme-butter"
+        ]
+      },
+      {
+        "id": "sides",
+        "title": "Sides to round out the table",
+        "description": "Choose sides to complement the main rather than compete with it. A rich pasta or pastry main may need very little alongside it; a casual party can make the sides part of the main spread.",
+        "slugs": [
+          "crispy-mashed-potato-hash-brown-cubes",
+          "roasted-green-chile-dixon-red-chile-mac-and-cheese",
+          "wholesome-bean-salad-with-salsa-macha"
+        ]
+      },
+      {
+        "id": "desserts",
+        "title": "Desserts for the last course",
+        "description": "A chilled dessert can free up oven space, while a tart or pie lets you finish the evening at the table. Pick one dessert for a dinner party, or offer small portions of two for a larger gathering.",
+        "slugs": [
+          "cinnamon-apple-compote-baked-alaska",
+          "meyer-lemon-tart-with-p-te-sucr-e-crust",
+          "small-batch-lemon-tiramisu",
+          "black-sesame-no-churn-ice-cream",
+          "dutch-apple-pie-with-homemade-salted-caramel"
+        ]
+      }
+    ],
+    "menus": [
+      {
+        "id": "cocktail-party",
+        "title": "A mingle-and-nibble cocktail party",
+        "description": "For an evening where guests drift between the kitchen and the countdown. Choose the three bites below; add the crostini only if you want a larger spread.",
+        "courses": [
+          {
+            "label": "Signature cocktail",
+            "slug": "the-landslide"
+          },
+          {
+            "label": "Crisp bite",
+            "slug": "potato-pancetta-croquettes-with-thyme"
+          },
+          {
+            "label": "Savory pastry",
+            "slug": "southwestern-pork-empanadas-with-dixon-red-chile-sauce-inspired-by-the-fort"
+          },
+          {
+            "label": "Fresh contrast",
+            "slug": "wholesome-bean-salad-with-salsa-macha"
+          },
+          {
+            "label": "Chilled dessert",
+            "slug": "small-batch-lemon-tiramisu"
+          }
+        ],
+        "note": "Put out smaller platters in rounds and replenish from the kitchen. Keep the dessert chilled until you are ready to serve."
+      },
+      {
+        "id": "sit-down-dinner",
+        "title": "An elegant sit-down dinner",
+        "description": "One distinctive first course, one centerpiece, and a bright dessert make a complete menu without competing mains.",
+        "courses": [
+          {
+            "label": "Welcome drink",
+            "slug": "lion-s-tail-cocktail"
+          },
+          {
+            "label": "First course",
+            "slug": "sweet-potato-bisque"
+          },
+          {
+            "label": "Centerpiece",
+            "slug": "petit-beef-tenderloin-en-cro-te-with-berry-demi-glace"
+          },
+          {
+            "label": "Optional potato side",
+            "slug": "crispy-mashed-potato-hash-brown-cubes"
+          },
+          {
+            "label": "Dessert",
+            "slug": "meyer-lemon-tart-with-p-te-sucr-e-crust"
+          }
+        ],
+        "note": "The beef already includes pastry, so keep the potato portion small or leave it off. Check each recipe’s yield before scaling the menu."
+      },
+      {
+        "id": "small-celebration",
+        "title": "A smaller celebration at home",
+        "description": "Make the meal the event: soup for two, handmade pasta, and a dessert you can portion after dinner.",
+        "courses": [
+          {
+            "label": "Cocktail",
+            "slug": "the-cardamom-sour"
+          },
+          {
+            "label": "Starter for two",
+            "slug": "french-onion-soup-for-two-no-special-bowls-required"
+          },
+          {
+            "label": "Pasta main",
+            "slug": "rottnest-inspired-ricotta-leek-and-spinach-ravioli-with-thyme-butter"
+          },
+          {
+            "label": "Dessert",
+            "slug": "black-sesame-no-churn-ice-cream"
+          }
+        ],
+        "note": "Only the soup is written specifically for two. Check the pasta yield, scale where appropriate, and plan for extra ice cream rather than assuming every recipe is small-batch."
+      }
+    ]
+  },
+  "members": [
+    {
+      "slug": "the-landslide",
+      "kind": "recipe",
+      "featured": true,
+      "group": "cocktails",
+      "blurb": "Gin, elderflower, lemon, and sparkling wine make this a natural welcome drink for a celebration."
+    },
+    {
+      "slug": "feeling-tipsy-money-well-studio",
+      "kind": "recipe",
+      "featured": false,
+      "group": "cocktails",
+      "blurb": "Tequila, pineapple, lime, jalapeño, and brut rosé bring a livelier, fruit-forward option to the party."
+    },
+    {
+      "slug": "lion-s-tail-cocktail",
+      "kind": "recipe",
+      "featured": false,
+      "group": "cocktails",
+      "blurb": "Bourbon and allspice dram are a cozy match for a winter dinner, with fresh lime keeping the drink bright."
+    },
+    {
+      "slug": "the-cardamom-sour",
+      "kind": "recipe",
+      "featured": false,
+      "group": "cocktails",
+      "blurb": "Choose this spiced bourbon sour for a smaller gathering where you can shake each drink to order."
+    },
+    {
+      "slug": "east-india-gimlet-inspired-by-dishoom",
+      "kind": "recipe",
+      "featured": false,
+      "group": "cocktails",
+      "blurb": "Gin, fresh lime, dill, and celery bitters offer a crisp, savory contrast to rich appetizers."
+    },
+    {
+      "slug": "too-close-to-call-blue-crab-cakes",
+      "kind": "recipe",
+      "featured": true,
+      "group": "starters",
+      "blurb": "Golden crab cakes and lemon-chive aioli feel festive enough for a first course, even when the occasion is not election night."
+    },
+    {
+      "slug": "sweet-potato-bisque",
+      "kind": "recipe",
+      "featured": false,
+      "group": "starters",
+      "blurb": "A silky, warmly spiced soup is an inviting start to a winter dinner. Serve a smaller first-course portion before a rich main."
+    },
+    {
+      "slug": "white-house-inspired-yellow-squash-velout-with-oyster-mushroom-fricass-e-crispy-pancetta-scallion-oil",
+      "kind": "recipe",
+      "featured": false,
+      "group": "starters",
+      "blurb": "This squash velouté gives a formal dinner a restaurant-style opening with mushrooms, pancetta, and green scallion oil."
+    },
+    {
+      "slug": "french-onion-soup-for-two-no-special-bowls-required",
+      "kind": "recipe",
+      "featured": false,
+      "group": "starters",
+      "blurb": "A comforting first course for a quiet New Year’s Eve at home, already written as a small-batch recipe for two."
+    },
+    {
+      "slug": "potato-pancetta-croquettes-with-thyme",
+      "kind": "recipe",
+      "featured": true,
+      "group": "small-dishes",
+      "blurb": "Crisp breadcrumb shells, creamy potatoes, pancetta, and lemon garlic aioli make these a generous cocktail-party bite."
+    },
+    {
+      "slug": "whipped-ricotta-crostini-with-wild-mushrooms-arugula-and-truffle-oil",
+      "kind": "recipe",
+      "featured": false,
+      "group": "small-dishes",
+      "blurb": "Lemony ricotta, wild mushrooms, arugula, and a little truffle oil turn toast into an elegant party platter."
+    },
+    {
+      "slug": "mushroom-fricassee-toasts-with-goat-cheese-b-chamel",
+      "kind": "recipe",
+      "featured": false,
+      "group": "small-dishes",
+      "blurb": "Browned mushrooms and tangy goat cheese béchamel offer another satisfying toast option. Choose this or the ricotta crostini for variety."
+    },
+    {
+      "slug": "southwestern-pork-empanadas-with-dixon-red-chile-sauce-inspired-by-the-fort",
+      "kind": "recipe",
+      "featured": false,
+      "group": "small-dishes",
+      "blurb": "Flaky pastry and a savory pork-and-green-chile filling work well for a relaxed New Year’s Eve spread."
+    },
+    {
+      "slug": "guero-s-inspired-mini-tacos-al-pastor",
+      "kind": "recipe",
+      "featured": false,
+      "group": "small-dishes",
+      "blurb": "Mini pork tacos with pineapple add bright, spicy flavor to a less formal gathering."
+    },
+    {
+      "slug": "petit-beef-tenderloin-en-cro-te-with-berry-demi-glace",
+      "kind": "recipe",
+      "featured": true,
+      "group": "dinners",
+      "blurb": "Beef tenderloin, prosciutto, mushrooms, puff pastry, and berry demi-glace make a celebratory centerpiece."
+    },
+    {
+      "slug": "sesame-crusted-sea-bass-with-braised-baby-bok-choy-and-sauce-verte",
+      "kind": "recipe",
+      "featured": false,
+      "group": "dinners",
+      "blurb": "Crisp-skinned sea bass, baby bok choy, and bright herb sauce make an elegant dinner without another separate vegetable dish."
+    },
+    {
+      "slug": "sesame-crusted-salmon-with-hoisin-braised-baby-bok-choy-and-sauce-verte",
+      "kind": "recipe",
+      "featured": false,
+      "group": "dinners",
+      "blurb": "The salmon version brings a richer fish and hoisin-braised bok choy to the same festive dinner idea."
+    },
+    {
+      "slug": "fondutelli-with-truffle-cream-braised-leeks-parmesan",
+      "kind": "recipe",
+      "featured": false,
+      "group": "dinners",
+      "blurb": "Fontina–Taleggio filled pasta, braised leeks, and truffle cream are a fitting main course for a pasta-focused celebration."
+    },
+    {
+      "slug": "rottnest-inspired-ricotta-leek-and-spinach-ravioli-with-thyme-butter",
+      "kind": "recipe",
+      "featured": false,
+      "group": "dinners",
+      "blurb": "Homemade ricotta, leek, and spinach ravioli with thyme butter are another special-occasion pasta option."
+    },
+    {
+      "slug": "crispy-mashed-potato-hash-brown-cubes",
+      "kind": "recipe",
+      "featured": true,
+      "group": "sides",
+      "blurb": "Golden potato cubes bring a crisp contrast to a roast or a special dinner. They can also join the appetizer table."
+    },
+    {
+      "slug": "roasted-green-chile-dixon-red-chile-mac-and-cheese",
+      "kind": "recipe",
+      "featured": false,
+      "group": "sides",
+      "blurb": "A bubbling skillet of green chile mac and cheese is a hearty side for a relaxed, Southwestern-inspired gathering."
+    },
+    {
+      "slug": "wholesome-bean-salad-with-salsa-macha",
+      "kind": "recipe",
+      "featured": false,
+      "group": "sides",
+      "blurb": "Beans, crunchy vegetables, herbs, lime, and salsa macha add a cool, bright contrast to the richer dishes."
+    },
+    {
+      "slug": "cinnamon-apple-compote-baked-alaska",
+      "kind": "recipe",
+      "featured": true,
+      "group": "desserts",
+      "blurb": "Cinnamon and vanilla ice cream, apple-raisin compote, and toasted meringue make this the showpiece finish."
+    },
+    {
+      "slug": "meyer-lemon-tart-with-p-te-sucr-e-crust",
+      "kind": "recipe",
+      "featured": false,
+      "group": "desserts",
+      "blurb": "A crisp French pastry shell and silky Meyer lemon curd offer a bright finish after a rich dinner."
+    },
+    {
+      "slug": "small-batch-lemon-tiramisu",
+      "kind": "recipe",
+      "featured": false,
+      "group": "desserts",
+      "blurb": "A chilled, no-bake lemon dessert for four is a practical choice when the oven is already occupied."
+    },
+    {
+      "slug": "black-sesame-no-churn-ice-cream",
+      "kind": "recipe",
+      "featured": false,
+      "group": "desserts",
+      "blurb": "Toasted black sesame ice cream is a distinctive frozen finish that you can prepare before the party."
+    },
+    {
+      "slug": "dutch-apple-pie-with-homemade-salted-caramel",
+      "kind": "recipe",
+      "featured": false,
+      "group": "desserts",
+      "blurb": "Cinnamon apples, brown sugar crumble, and optional salted caramel make a familiar, generous ending."
+    }
+  ],
+  "planned": [],
+  "recommendations": [],
+  "archived": false,
+  "created": "2026-12-29T14:20:21",
+  "updated": "2026-12-29T14:20:21",
+  "version": 1
+}

@@ -1,23 +1,27 @@
 ---
 import Base from '../layouts/Base.astro';
+import CelebrationRecipes from './CelebrationRecipes.astro';
 import {articles,base,text,excerpt} from '../lib/content';
 const {cluster}=Astro.props;
 const order=new Map(cluster.members.map((item,index)=>[item.slug,index]));
 const posts=articles().filter(post=>order.has(post.slug)).sort((a,b)=>order.get(a.slug)-order.get(b.slug));
 const sections=cluster.pillar.sections||[];
+const grouped=Boolean(cluster.pillar.recipeGroups?.length);
+const collectionSchema=grouped?{'@context':'https://schema.org','@type':'CollectionPage',name:cluster.pillar.title,description:cluster.pillar.metaDescription,url:new URL(base('/'+cluster.pillar.slug+'/'),Astro.site).href,mainEntity:{'@type':'ItemList',numberOfItems:posts.length,itemListElement:posts.map((post,index)=>({'@type':'ListItem',position:index+1,name:text(post.title),url:new URL(base('/'+post.slug+'/'),Astro.site).href}))}}:null;
 const firstParagraphs=(sections[0]?.body||'').split(/\n\s*\n/).filter(Boolean);
 const introduction=firstParagraphs[0];
 const summary=(post)=>{const raw=excerpt(post); const complete=raw.match(/^.*[.!?](?:[\"’”])?(?=\s|$)/); return complete?complete[0]:raw+(raw?'…':'');};
 const guide=[...(firstParagraphs.length>1?[{heading:sections[0].heading,body:firstParagraphs.slice(1).join('\n\n')}]:[]),...sections.slice(1)];
 ---
-<Base title={cluster.pillar.seoTitle||cluster.pillar.title} description={cluster.pillar.metaDescription} socialImage={cluster.pillar.image||undefined}>
+<Base title={cluster.pillar.seoTitle||cluster.pillar.title} description={cluster.pillar.metaDescription} socialImage={cluster.pillar.image||undefined} schema={collectionSchema}>
   <article class="cluster-page">
     <header class="cluster-intro">
       <p class="eyebrow">WORTH THE MESS KITCHEN</p>
       <h1>{cluster.pillar.title}</h1>
       {introduction&&<p>{introduction}</p>}
     </header>
-    {posts.length>0&&<section class="cluster-recipes" aria-label="Recipes in this collection">
+    {grouped&&<CelebrationRecipes cluster={cluster} posts={posts} summary={summary}/>}
+    {!grouped&&posts.length>0&&<section class="cluster-recipes" aria-label="Recipes in this collection">
       {posts.map((post,index)=><article class="cluster-recipe">
         {(post.images?.hero||post.seo?.socialImage)&&<a href={base('/'+post.slug+'/')} class="cluster-recipe-image" tabindex="-1" aria-hidden="true"><img src={base(post.images?.hero||post.seo.socialImage)} alt="" loading={index===0?'eager':'lazy'} decoding="async"/></a>}
         <div class="cluster-recipe-copy">
@@ -28,8 +32,8 @@ const guide=[...(firstParagraphs.length>1?[{heading:sections[0].heading,body:fir
         </div>
       </article>)}
     </section>}
-    {guide.length>0&&<section class="info-page cluster-guide" aria-label="Cooking guide">
-      <h2>More about {cluster.name}</h2>
+    {guide.length>0&&<section id="celebration-guide" class="info-page cluster-guide" aria-label="Cooking guide">
+      <h2>{grouped?'Plan your celebration':'More about '+cluster.name}</h2>
       {guide.map(section=><section><h3>{section.heading}</h3>{section.body.split(/\n\s*\n/).filter(Boolean).map(paragraph=><p>{paragraph}</p>)}</section>)}
     </section>}
   </article>

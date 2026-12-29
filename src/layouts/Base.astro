@@ -28,7 +28,7 @@ const nav=[['Recipes','recipes'],['Dinner Ideas','dinner-recipes'],['Sides','cat
     <a href={base('/category/holidays/')}>All Seasonal Recipes</a>
     <a href={base('/category/holidays/halloween/')}>Halloween</a>
     <a href={base('/category/holidays/christmas/')}>Christmas</a>
-    <a href={base('/category/holidays/new-years/')}>New Year’s</a>
+    <a href={base('/new-years-eve-recipes/')}>New Year’s</a>
   </nav>
 </dialog>
 {!isPublic&&<aside class="preview">New website preview · WordPress remains live</aside>}<main id="main"><slot/></main><section class="subscribe"><p>Want recipes that are truly worth the mess? <a href="#newsletter-popup" data-newsletter-open>Subscribe</a> for new favorites.</p></section>{!bodyClass.includes('print-page')&&<Newsletter/>}<footer><span>© {new Date().getFullYear()} Worth the Mess Kitchen</span><nav class="footer-links" aria-label="Footer"><a href={base('/recipes/')}>Recipe Index</a><a href={base('/about/')}>About</a><a href={base('/contact/')}>Contact</a><a href={base('/privacy-policy/')}>Privacy Policy</a></nav></footer>

@@ -1,0 +1,6 @@
+---
+import ClusterPillar from '../components/ClusterPillar.astro';
+import {read} from '../lib/content';
+const cluster=read('content/clusters/new-years-eve-recipes.json');
+---
+<ClusterPillar cluster={cluster}/>
