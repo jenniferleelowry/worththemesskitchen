@@ -495,9 +495,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>- <strong>Fish-counter substitution:</strong> If you buy thick Chilean sea bass, allow considerably more time at gentle heat, or finish the seared fillets in a 350°F oven until cooked through. Keep an eye on the sesame crust.<br />- <strong>Make ahead:</strong> Blend the sauce up to 4 hours ahead and refrigerate; bring to room temperature and stir before serving. Wash, halve, and dry bok choy earlier in the day. Mince garlic and measure broth. Crust and cook the fish just before serving.<br />- <strong>One skillet:</strong> Cook the bok choy first, hold loosely covered on a warm plate, and wipe the skillet dry before cooking fish.<br />- <strong>Serving idea:</strong> Steamed rice makes this a more substantial meal.<br /><strong>Menu inspiration:</strong> <a href=\"https://www.whitehouse.gov/briefings-statements/2026/09/first-lady-melania-trump-releases-details-on-the-state-dinner-with-his-excellency-xi-jinping-president-of-the-peoples-republic-of-china-and-madame-peng-liyuan/\">The White House state dinner menu, September 24, 2026</a>.</p>\n",
-  "nutrition": [],
+  "notes": "<p>- <strong>Fish-counter substitution:</strong> If you buy thick Chilean sea bass, allow considerably more time at gentle heat, or finish the seared fillets in a 350°F oven until cooked through. Keep an eye on the sesame crust.<br />- <strong>Make ahead:</strong> Blend the sauce up to 4 hours ahead and refrigerate; bring to room temperature and stir before serving. Wash, halve, and dry bok choy earlier in the day. Mince garlic and measure broth. Crust and cook the fish just before serving.<br />- <strong>One skillet:</strong> Cook the bok choy first, hold loosely covered on a warm plate, and wipe the skillet dry before cooking fish.<br />- <strong>Serving idea:</strong> Steamed rice makes this a more substantial meal.<br /><strong>Menu inspiration:</strong> <a href=\"https://www.whitehouse.gov/briefings-statements/2026/09/first-lady-melania-trump-releases-details-on-the-state-dinner-with-his-excellency-xi-jinping-president-of-the-peoples-republic-of-china-and-madame-peng-liyuan/\">The White House state dinner menu, September 24, 2026</a>.</p>\n\n<p><strong>Estimated calories:</strong> 445 per serving, assuming four 5½-ounce sea bass fillets and all the listed sesame and oils; actual oil used and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "445"
+  },
   "image_url": "/images/wordpress/824e74c4a70d.png",
   "wordpressId": 868,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

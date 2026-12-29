@@ -501,9 +501,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: cheesy comfort food with less cleanup and a little vegetable backup.</p>\n<p>6:15 shortcut: grate the zucchini ahead of time or use pre-chopped mushrooms to cut prep time.</p>\n<p>Vegetable note: the mushrooms and zucchini should cook down into the sauce and stay visually low-profile for picky eaters.</p>\n<p>Suggested sides: steamed green beans, sliced cucumbers, bagged salad, or fruit.</p>\n<p>Suggested featured image filename: one-pot-cheeseburger-pasta-with-hidden-veggies-approved-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: cheesy comfort food with less cleanup and a little vegetable backup.</p>\n<p>6:15 shortcut: grate the zucchini ahead of time or use pre-chopped mushrooms to cut prep time.</p>\n<p>Vegetable note: the mushrooms and zucchini should cook down into the sauce and stay visually low-profile for picky eaters.</p>\n<p>Suggested sides: steamed green beans, sliced cucumbers, bagged salad, or fruit.</p>\n<p>Suggested featured image filename: one-pot-cheeseburger-pasta-with-hidden-veggies-approved-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 455 per serving, assuming six portions, 90% lean beef, whole milk and the listed cheddar, without optional toppings or cream cheese; products and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "455"
+  },
   "image_url": "/images/wordpress/38c7ab959c03.png",
   "wordpressId": 445,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

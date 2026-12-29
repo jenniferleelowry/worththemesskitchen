@@ -431,9 +431,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: classic comfort food made easier for a busy weeknight.</p>\n<p>6:15 shortcut: use thin-sliced chicken breasts, jarred marinara, pre-shredded mozzarella, and seasoned breadcrumbs.</p>\n<p>Even-faster variation: use frozen breaded chicken cutlets, bake according to package directions, then add sauce and cheese for the last 5 minutes.</p>\n<p>Suggested sides: bagged Caesar salad, pasta with extra marinara, garlic bread, or microwaved green beans.</p>\n<p>Suggested featured image filename: shortcut-chicken-parmesan-approved-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: classic comfort food made easier for a busy weeknight.</p>\n<p>6:15 shortcut: use thin-sliced chicken breasts, jarred marinara, pre-shredded mozzarella, and seasoned breadcrumbs.</p>\n<p>Even-faster variation: use frozen breaded chicken cutlets, bake according to package directions, then add sauce and cheese for the last 5 minutes.</p>\n<p>Suggested sides: bagged Caesar salad, pasta with extra marinara, garlic bread, or microwaved green beans.</p>\n<p>Suggested featured image filename: shortcut-chicken-parmesan-approved-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 480 per serving, assuming four portions, about one pound chicken, the listed cheese, marinara and oil, without optional pasta or sides; oil absorbed and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "480"
+  },
   "image_url": "/images/wordpress/b9d51862b4ff.png",
   "wordpressId": 430,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

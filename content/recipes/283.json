@@ -422,9 +422,12 @@
       "uid": 0
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 540 per slice, assuming four small slices and all the listed frosting and pecans, without extra topping; banana and serving sizes vary.</p>\n",
+  "nutrition": {
+    "calories": "540"
+  },
   "image_url": "/images/staging/hummingbird-cake-slice.jpg",
   "wordpressId": 283,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

@@ -401,9 +401,12 @@
       "uid": 0
     }
   ],
-  "notes": "",
-  "nutrition": [],
+  "notes": "\n<p><strong>Estimated calories:</strong> 350 per roll, assuming four rolls and all the listed cream cheese glaze; ingredients and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "350"
+  },
   "image_url": "/images/staging/cream-cheese-cinnamon-rolls.png",
   "wordpressId": 380,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

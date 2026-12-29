@@ -447,9 +447,12 @@
       "uid": -1
     }
   ],
-  "notes": "<p>- Bouillon cube brands differ significantly in saltiness and flavor, so taste before making any adjustments.<br />- Do not use extra-strength bouillon; the sauce will reduce enough on its own.<br />- Use a dry red wine you would be happy to drink.<br />- If making this specifically for berry demi-glace, stop reducing when the sauce is rich but still slightly loose because it will reduce again with the fruit.</p>\n",
-  "nutrition": [],
+  "notes": "<p>- Bouillon cube brands differ significantly in saltiness and flavor, so taste before making any adjustments.<br />- Do not use extra-strength bouillon; the sauce will reduce enough on its own.<br />- Use a dry red wine you would be happy to drink.<br />- If making this specifically for berry demi-glace, stop reducing when the sauce is rich but still slightly loose because it will reduce again with the fruit.</p>\n\n<p><strong>Estimated calories:</strong> 30 per tablespoon, assuming eight tablespoons yield, no optional finishing butter and conservatively retaining the wine calories; reduction and brands vary.</p>\n",
+  "nutrition": {
+    "calories": "30"
+  },
   "image_url": "/images/wordpress/9b543f8f0988.png",
   "wordpressId": 651,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

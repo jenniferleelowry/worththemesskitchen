@@ -431,9 +431,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a complete family dinner with about 10 minutes of hands-on work and one-pan cleanup.</p>\n<p>6:15 shortcut: use baby potatoes, pre-cut chicken, and store-bought tzatziki.</p>\n<p>Faster potato variation: microwave the halved potatoes for 4 to 5 minutes first, then add everything to the sheet pan at once and roast for about 20 minutes, checking that the chicken reaches 165°F.</p>\n<p>Make-it-a-bowl variation: serve over microwave rice with cucumber, tomato, feta, and tzatziki.</p>\n<p>Kid-friendly note: keep olives and feta mostly on one side of the pan if some family members prefer simpler flavors.</p>\n<p>Suggested featured image filename: sheet-pan-greek-chicken-and-potatoes-approved-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a complete family dinner with about 10 minutes of hands-on work and one-pan cleanup.</p>\n<p>6:15 shortcut: use baby potatoes, pre-cut chicken, and store-bought tzatziki.</p>\n<p>Faster potato variation: microwave the halved potatoes for 4 to 5 minutes first, then add everything to the sheet pan at once and roast for about 20 minutes, checking that the chicken reaches 165°F.</p>\n<p>Make-it-a-bowl variation: serve over microwave rice with cucumber, tomato, feta, and tzatziki.</p>\n<p>Kid-friendly note: keep olives and feta mostly on one side of the pan if some family members prefer simpler flavors.</p>\n<p>Suggested featured image filename: sheet-pan-greek-chicken-and-potatoes-approved-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 505 per serving, assuming four portions, boneless skinless chicken thighs, the listed feta and oil, without optional olives or tzatziki; ingredients and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "505"
+  },
   "image_url": "/images/wordpress/a8f8ae457e58.png",
   "wordpressId": 423,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }

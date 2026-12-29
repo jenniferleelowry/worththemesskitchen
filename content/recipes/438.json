@@ -417,9 +417,12 @@
       "uid": 0
     }
   ],
-  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a no-boil, mostly one-pan dinner with easy cleanup.</p>\n<p>6:15 shortcut: use fully cooked sausage and package gnocchi that can go straight onto the sheet pan.</p>\n<p>Vegetable variation: add zucchini or broccoli florets during the second half of roasting.</p>\n<p>Suggested sides: bagged Caesar salad, garlic bread, or warm marinara for dipping.</p>\n<p>Suggested featured image filename: sheet-pan-sausage-peppers-and-gnocchi-approved-featured.png</p>\n",
-  "nutrition": [],
+  "notes": "<p>Series/category: 6:15 Dinner.</p>\n<p>Primary promise: a no-boil, mostly one-pan dinner with easy cleanup.</p>\n<p>6:15 shortcut: use fully cooked sausage and package gnocchi that can go straight onto the sheet pan.</p>\n<p>Vegetable variation: add zucchini or broccoli florets during the second half of roasting.</p>\n<p>Suggested sides: bagged Caesar salad, garlic bread, or warm marinara for dipping.</p>\n<p>Suggested featured image filename: sheet-pan-sausage-peppers-and-gnocchi-approved-featured.png</p>\n\n<p><strong>Estimated calories:</strong> 520 per serving, assuming four portions, typical cooked poultry sausage and potato gnocchi, all the listed oil and Parmesan, without optional toppings; brands and portions vary.</p>\n",
+  "nutrition": {
+    "calories": "520"
+  },
   "image_url": "/images/staging/sausage-peppers-gnocchi-closeup.png",
   "wordpressId": 438,
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "calories_estimated": true
 }
