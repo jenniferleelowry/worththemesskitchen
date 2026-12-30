@@ -1,6 +1,19 @@
 {
   "cards": [
     {
+      "id": 2617938853,
+      "yum": 5,
+      "effort": 2,
+      "score": "9.0",
+      "tags": [
+        "under-30-minutes"
+      ],
+      "title": "Homemade Sazón Seasoning Blend",
+      "url": "https://www.worththemesskitchen.com/homemade-sazon-seasoning/",
+      "image": "/images/staging/5a605ef7f65e5544cfeb1591.jpg",
+      "time": "5 minutes"
+    },
+    {
       "id": 2557069189,
       "yum": 5,
       "effort": 2,

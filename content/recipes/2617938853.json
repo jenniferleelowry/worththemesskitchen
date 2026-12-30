@@ -1,0 +1,204 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Homemade Sazón Seasoning Blend",
+  "summary": "<p>A vibrant, savory DIY sazón seasoning blend made from pantry spices—ground coriander, cumin, garlic powder, oregano, and earthy annatto—with zero MSG or artificial dyes. Mix up a small batch in five minutes to season rice, beans, meats, and empanada fillings.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "12",
+  "servings_unit": "teaspoons",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "5",
+  "prep_time_zero": "",
+  "cook_time": "0",
+  "cook_time_zero": "",
+  "total_time": "5",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Seasoning"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "Latin American"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "homemade sazon"
+      },
+      {
+        "name": "sazon seasoning recipe"
+      },
+      {
+        "name": "diy sazon blend"
+      },
+      {
+        "name": "annatto seasoning"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "Small mixing bowl"
+    },
+    {
+      "name": "Measuring spoons"
+    },
+    {
+      "name": "Airtight spice jar"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "ground coriander",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "ground cumin",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "garlic powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "ground annatto (achiote) or sweet paprika plus 1/2 teaspoon ground turmeric",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "dried oregano",
+          "notes": "crushed between your fingers",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "1 1/2",
+          "unit": "teaspoons",
+          "name": "kosher salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Measure and crush the herbs.</strong> Measure the ground coriander, cumin, garlic powder, ground annatto, kosher salt, and black pepper into a small bowl. Rub the dried oregano between your palms as you add it so the leaves break down and release their oils.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Whisk until uniform.</strong> Whisk the spices together thoroughly until no streaks of yellow or red remain and the blend is a uniform brick-orange color.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Store airtight.</strong> Transfer the seasoning to a small airtight glass spice jar and store in a cool, dark pantry for up to 6 months.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<ul><li><strong>Packet conversion.</strong> About 1 1/2 teaspoons of this homemade blend equals one standard 1.41-ounce commercial sazón packet.</li><li><strong>Finding annatto.</strong> Look for ground annatto (<em>achiote molido</em>) in the Latin aisle of most supermarkets or online. If you cannot find it, substitute 2 1/2 teaspoons sweet paprika plus 1/2 teaspoon ground turmeric for a similar warm red-gold color and earthy flavor.</li><li><strong>Salt control.</strong> Because this blend uses less salt than commercial foil packets, taste your finished dish and adjust with a pinch of extra salt if needed.</li><li><strong>Calorie estimate.</strong> Nutrition is an approximate estimate per 1-teaspoon serving based on standard USDA ground spice values.</li></ul>",
+  "nutrition": {
+    "calories": "5"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2617938853,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/5a605ef7f65e5544cfeb1591.jpg"
+}
