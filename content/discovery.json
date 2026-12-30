@@ -1,6 +1,17 @@
 {
   "cards": [
     {
+      "id": 2557069189,
+      "yum": 5,
+      "effort": 2,
+      "score": "9.0",
+      "tags": [],
+      "title": "Smoky Beef and Pork Chili with Caramelized Onions",
+      "url": "https://www.worththemesskitchen.com/smoky-beef-and-pork-chili/",
+      "image": "/images/staging/fa1ce0328e77936e8aa9a1be.jpg",
+      "time": "150 minutes"
+    },
+    {
       "id": 2487917730,
       "yum": 5,
       "effort": 2,

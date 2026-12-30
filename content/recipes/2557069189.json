@@ -1,0 +1,496 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Smoky Beef and Pork Chili with Caramelized Onions",
+  "summary": "<p>Deeply caramelized onions, two kinds of ground meat and tender red kidney beans give this slow-simmered chili its rich, savory character. Dixon red chile sauce and a little hickory liquid smoke bring a Southwestern twist, while a splash of cider vinegar balances the sweetness of the onions.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "8",
+  "servings_unit": "bowls",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "15",
+  "prep_time_zero": "",
+  "cook_time": "135",
+  "cook_time_zero": "",
+  "total_time": "150",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Main Course"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "Southwestern American"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "beef and pork chili"
+      },
+      {
+        "name": "caramelized onions"
+      },
+      {
+        "name": "kidney beans"
+      },
+      {
+        "name": "Dixon sauce"
+      },
+      {
+        "name": "Dutch oven chili"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "Large Dutch oven"
+    },
+    {
+      "name": "Chef's knife and cutting board"
+    },
+    {
+      "name": "Wooden spoon"
+    },
+    {
+      "name": "Measuring cups and spoons"
+    },
+    {
+      "name": "Colander"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "Meat and aromatics",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "pound",
+          "name": "ground beef (85% lean)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "pound",
+          "name": "ground pork",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "2",
+          "unit": "",
+          "name": "large yellow onions",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "5",
+          "unit": "",
+          "name": "cloves garlic",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chile seasoning",
+      "uid": 1,
+      "ingredients": [
+        {
+          "uid": 7,
+          "amount": "1/4",
+          "unit": "cup",
+          "name": "Dixon sauce (or 2 tablespoons ancho chile powder instead)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "chili powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "ground cumin",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 10,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "onion powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "smoked paprika",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 12,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "Mexican oregano",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 13,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "chipotle chile powder",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 14,
+          "amount": "1 1/2",
+          "unit": "teaspoons",
+          "name": "kosher salt",
+          "notes": "or to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 15,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chili base",
+      "uid": 2,
+      "ingredients": [
+        {
+          "uid": 16,
+          "amount": "3",
+          "unit": "tablespoons",
+          "name": "tomato paste",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 17,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "Worcestershire sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 18,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "Better Than Bouillon beef concentrate",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 19,
+          "amount": "1",
+          "unit": "",
+          "name": "(14.5-ounce) can fire-roasted diced tomatoes",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 20,
+          "amount": "1",
+          "unit": "",
+          "name": "(15-ounce) can tomato sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 21,
+          "amount": "2",
+          "unit": "",
+          "name": "(15-ounce) cans dark red kidney beans",
+          "notes": "drained and rinsed",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 22,
+          "amount": "2",
+          "unit": "cups",
+          "name": "beef stock",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 23,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "hickory liquid smoke",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 24,
+          "amount": "2",
+          "unit": "teaspoons",
+          "name": "apple cider vinegar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Caramelize the onions.</strong> Melt the butter in a large Dutch oven over medium-low heat. Add the sliced onions and a pinch of the measured salt. Cook uncovered for 35–45 minutes, stirring periodically and more frequently as they darken, until deeply golden brown, soft and sweet. Add a splash of water whenever the browned bits begin sticking. Transfer the onions to a bowl.</p>",
+          "image": 0,
+          "image_url": "/images/staging/b2d0423d4bea3ea7cc9b54ac.jpg"
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Brown the meat.</strong> Heat the olive oil in the Dutch oven over medium-high heat. Brown the beef and pork in batches, allowing each batch to develop a crust before breaking it into crumbles. Transfer the browned meat to a bowl. Drain excess rendered fat, leaving about 2 tablespoons in the pot.</p>",
+          "image": 0,
+          "image_url": "/images/staging/9b21830ae7ee0f2f1bdb7de7.jpg"
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Develop the chile flavors.</strong> Reduce the heat to medium. Add the garlic and stir for 30 seconds. Add the tomato paste, chili powder, cumin, onion powder, smoked paprika, Mexican oregano, chipotle powder, black pepper and some of the remaining salt. If substituting ancho chile powder for Dixon sauce, add it with these dry spices. Stir for 1–2 minutes until fragrant and the tomato paste darkens slightly. If using Dixon sauce, stir it in now and cook for another minute.</p>",
+          "image": 0,
+          "image_url": "/images/staging/017113091aa72657150d39b6.jpg",
+          "media": [
+            {
+              "type": "video",
+              "src": "/videos/staging/6c9a8c579b0a6afb59c71b05.mp4",
+              "duration": 18.232,
+              "poster": "/videos/staging/6c9a8c579b0a6afb59c71b05.jpg",
+              "caption": "",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Assemble the chili.</strong> Return the caramelized onions and browned meat to the Dutch oven. Add the Worcestershire sauce, beef concentrate, fire-roasted tomatoes, tomato sauce, beef stock and liquid smoke. Stir thoroughly, scraping up the browned bits on the bottom of the pot.</p>",
+          "image": 0,
+          "image_url": "/images/staging/fce59a155951b696fe0d99a6.jpg"
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Slowly simmer.</strong> Bring to a gentle simmer, then reduce the heat to maintain small, steady bubbles. Cook partially covered for 45–60 minutes, stirring occasionally to prevent sticking.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Add the kidney beans.</strong> Stir in the drained and rinsed beans and simmer for another 30 minutes, until the chili is thick and the beans are heated through. The ground meat should reach 160°F. If the chili is too thick, add a little beef stock; if too thin, simmer uncovered.</p>",
+          "image": 0,
+          "image_url": "",
+          "media": [
+            {
+              "type": "video",
+              "src": "/videos/staging/5322f82100d6698dc0dfbfae.mp4",
+              "duration": 2.965,
+              "poster": "/videos/staging/5322f82100d6698dc0dfbfae.jpg",
+              "caption": "",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "uid": 7,
+          "text": "<p><strong>Finish and balance.</strong> Stir in the apple cider vinegar. Taste and adjust the remaining salt and, if desired, the Dixon sauce or liquid smoke.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 8,
+          "text": "<p><strong>Serve.</strong> Ladle into bowls and serve as is or garnish with sharp cheddar, sour cream or sliced green onions, if desired.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<ul><li>Makes 8 generous bowls, or approximately 10 smaller servings.</li><li>Dixon sauce varies in heat and concentration; 2 tablespoons ancho chile powder can be used in its place. Ancho gives a slightly different, earthier flavor.</li><li>Use a light hand with liquid smoke. If you prefer more smokiness, add a few drops at a time after tasting the finished chili.</li><li>Refrigerate leftovers in shallow, covered containers within 2 hours and use within 3–4 days, or freeze. Reheat to 165°F, adding a splash of stock if needed.</li><li>Estimated effort: 3/5. Worth the Mess: 5/5.</li><li>Estimated calories: approximately 470 per bowl when the batch is divided into 8 portions (approximately 375 calories for 10 smaller portions), excluding optional toppings. The actual amount will vary with the pork&#x27;s fat content, how much rendered fat is drained, and the brands and formulation of the sauces and beans.</li></ul>",
+  "nutrition": {
+    "calories": "470"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2557069189,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/f042e41f3a912cc34788d8c0.jpg"
+}
