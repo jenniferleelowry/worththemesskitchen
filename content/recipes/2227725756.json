@@ -1,0 +1,401 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Crispy Puff Pastry Beef and Sazón Empanadas",
+  "summary": "<p>Flaky store-bought puff pastry folded around savory ground beef seasoned with garlicky, earthy sazón, tender diced potatoes, and briny green olives. Choose between golden oven-baking or crisp shallow pan-frying depending on your mood.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "12",
+  "servings_unit": "empanadas",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "30",
+  "prep_time_zero": "",
+  "cook_time": "25",
+  "cook_time_zero": "",
+  "total_time": "55",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Main Course"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "Latin American"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "beef empanadas"
+      },
+      {
+        "name": "sazon beef empanadas"
+      },
+      {
+        "name": "puff pastry empanadas"
+      },
+      {
+        "name": "baked or fried empanadas"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "Large skillet"
+    },
+    {
+      "name": "Baking sheet"
+    },
+    {
+      "name": "Parchment paper"
+    },
+    {
+      "name": "Pastry brush"
+    },
+    {
+      "name": "Rolling pin"
+    },
+    {
+      "name": "4.5-inch round cutter or small bowl"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "For the Beef and Sazón Filling",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "1",
+          "unit": "",
+          "name": "medium yellow onion",
+          "notes": "finely diced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "1/2",
+          "unit": "",
+          "name": "red bell pepper",
+          "notes": "finely diced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "3",
+          "unit": "",
+          "name": "cloves garlic",
+          "notes": "minced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "pound",
+          "name": "85% lean ground beef",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "2",
+          "unit": "",
+          "name": "packets (1.41 ounces each) sazón seasoning with coriander and annatto (or 1 tablespoon homemade sazón blend)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "ground cumin",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "dried oregano",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "freshly ground black pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 10,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "tomato paste",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "",
+          "name": "medium Yukon Gold potato",
+          "notes": "peeled and cut into 1/4-inch dice",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 12,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "low-sodium beef broth or water",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 13,
+          "amount": "1/3",
+          "unit": "cup",
+          "name": "pimiento-stuffed green olives",
+          "notes": "finely chopped",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "For Assembly and Cooking",
+      "uid": 1,
+      "ingredients": [
+        {
+          "uid": 14,
+          "amount": "2",
+          "unit": "",
+          "name": "sheets (17.3-ounce box) frozen puff pastry",
+          "notes": "thawed in the refrigerator until pliable",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 15,
+          "amount": "",
+          "unit": "",
+          "name": "All-purpose flour",
+          "notes": "for dusting",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 16,
+          "amount": "1",
+          "unit": "",
+          "name": "large egg beaten with 1 tablespoon water (for oven-baking only)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 17,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "neutral high-heat oil such as canola or vegetable oil (for pan-frying only)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "Make the Filling",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Sauté the aromatics.</strong> Heat 1 tablespoon olive oil in a large skillet over medium heat. Add the diced onion and bell pepper and cook for 5 to 6 minutes until softened. Stir in the minced garlic and cook for 30 seconds until fragrant.</p>",
+          "image": 0,
+          "image_url": "/images/staging/1ac08f5de8aea7355d0fa365.jpg"
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Brown the beef and bloom the spices.</strong> Add the ground beef to the skillet, breaking it up with a wooden spoon. Cook over medium-high heat for 6 to 7 minutes until browned, draining excess fat if needed. Stir in the sazón seasoning, cumin, oregano, black pepper, and tomato paste, cooking for 1 minute until the beef turns a deep reddish-orange.</p>",
+          "image": 0,
+          "image_url": "",
+          "media": [
+            {
+              "type": "video",
+              "src": "/videos/staging/5aa162a1d57a2d4318264769.mp4",
+              "duration": 7.567,
+              "poster": "/videos/staging/5aa162a1d57a2d4318264769.jpg",
+              "caption": "",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Simmer the potatoes.</strong> Stir in the diced Yukon Gold potato and beef broth. Reduce the heat to medium-low, cover, and simmer for 8 to 10 minutes until the potatoes are fork-tender and almost all liquid has evaporated.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Finish and cool.</strong> Remove from heat, fold in the chopped green olives, and spread the filling onto a rimmed plate or shallow bowl to cool completely for at least 15 minutes before assembling.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Assemble the Empanadas",
+      "uid": 1,
+      "instructions": [
+        {
+          "uid": 5,
+          "text": "<p><strong>Cut the pastry rounds.</strong> Lightly dust a clean work surface with flour. Unfold one sheet of thawed puff pastry and gently roll it out to roughly a 12-by-12-inch square. Use a 4.5-inch round cutter or inverted small bowl to cut 6 circles, repeating with the second sheet for 12 rounds total.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Fill and seal.</strong> Spoon about 2 tablespoons of cooled beef filling into the center of each pastry round, leaving a 1/2-inch border. Brush the edge lightly with water, fold the pastry over into a half-moon, and press the edges firmly with the tines of a fork to seal.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    },
+    {
+      "name": "Cook (Choose Oven-Baked or Pan-Fried)",
+      "uid": 2,
+      "instructions": [
+        {
+          "uid": 7,
+          "text": "<p><strong>Option A — Oven-Bake.</strong> Preheat the oven to 400°F and line a large baking sheet with parchment paper. Arrange the empanadas on the sheet, brush the tops evenly with the egg wash, and cut two tiny steam vents in each top. Bake for 20 to 24 minutes until puffed, flaky, and deep golden brown.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 8,
+          "text": "<p><strong>Option B — Pan-Fry.</strong> Heat 1/2 cup neutral oil in a heavy skillet over medium heat until shimmering (about 350°F). Working in batches of 3 or 4 without crowding, fry the empanadas for 2 to 3 minutes per side until crisp, puffed, and golden brown. Transfer to a paper towel-lined plate to drain.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<ul><li><strong>Cooling the filling matters.</strong> Warm filling melts the butter layers in puff pastry on contact, causing leaks and soggy bottoms. Spread the meat on a wide plate to cool faster.</li><li><strong>Make-ahead and freezing.</strong> Assembled, unbaked empanadas can be frozen on a parchment-lined tray until solid, then transferred to a freezer bag for up to 2 months. Bake directly from frozen at 400°F, adding 4 to 6 minutes to the bake time.</li><li><strong>Sazón salt check.</strong> Commercial sazón packets already contain salt and MSG; taste the filling after simmering the potatoes before adding any extra salt.</li><li><strong>Calorie estimate.</strong> Nutrition is an estimate for 1 oven-baked empanada (based on standard 17.3-ounce store-bought puff pastry and drained 85% lean ground beef). Shallow pan-frying adds roughly 15 to 20 calories per empanada depending on oil absorption.</li></ul>",
+  "nutrition": {
+    "calories": "325"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2227725756,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/b0a6615249e2f92969680314.png"
+}
