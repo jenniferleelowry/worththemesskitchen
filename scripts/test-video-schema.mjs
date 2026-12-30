@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {videoObject,recipeVideoObjects,stepVideoObjects,blogVideoMedia} from '../src/lib/video-schema.mjs';
+const src='/videos/staging/example.mp4';
+const options={absolute:p=>'https://example.com'+p,metadata:{[src]:{poster:'/videos/staging/frame.jpg',duration:14.832,uploadDate:'2026-12-30T09:43:32-07:00'}}};
+const step={text:'<p><strong>Fill the pie.</strong> Pour in the custard.</p>',media:[{type:'video',src}]};
+const recipe={name:'Eggnog Pie',instructions:[{instructions:[step]}]};
+const clips=recipeVideoObjects(recipe,`<video src="${src}"></video>`,options);
+assert.equal(clips.length,1,'same clip in story and steps is deduplicated');
+assert.equal(clips[0].duration,'PT14.832S');
+assert.equal(clips[0].contentUrl,'https://example.com'+src);
+assert.equal(clips[0].thumbnailUrl[0],'https://example.com/videos/staging/frame.jpg');
+assert.equal(clips[0].uploadDate,options.metadata[src].uploadDate);
+assert.match(clips[0].name,/Eggnog Pie: Fill the pie/);
+assert.equal(stepVideoObjects(step,{...options,recipeName:recipe.name})[0].contentUrl,clips[0].contentUrl);
+assert.equal(recipeVideoObjects({name:'No video',instructions:[]},'',options).length,0);
+assert.equal(videoObject({type:'video',src},{absolute:options.absolute,name:'Incomplete'}),undefined,'missing required metadata is not invented');
+assert.equal(blogVideoMedia('<video poster="/frame.jpg"><source src="/videos/clip.mp4" type="video/mp4"></video>')[0].src,'/videos/clip.mp4');
+console.log('Video schema tests passed.');

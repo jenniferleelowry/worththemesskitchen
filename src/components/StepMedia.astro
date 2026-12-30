@@ -1,8 +1,10 @@
 ---
+import {loadVideoMetadata} from '../lib/video-schema.mjs';
 import {base} from '../lib/content';
 const {items=[],printView=false}=Astro.props;
 const photos=items.filter(m=>m.type==='image'&&m.src?.startsWith('/images/'));
-const clips=items.filter(m=>m.type==='video'&&m.src?.startsWith('/videos/'));
+const videoMetadata=loadVideoMetadata();
+const clips=items.filter(m=>m.type==='video'&&m.src?.startsWith('/videos/')).map(m=>({...videoMetadata[m.src],...m}));
 ---
 <div class="step-media">
  <div class="step-photos">{photos.map(m=><figure><img src={base(m.src)} alt={m.alt||m.caption} width={m.width||1448} height={m.height||1086} loading="lazy"/><figcaption>{m.caption}</figcaption></figure>)}</div>
