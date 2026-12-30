@@ -1,0 +1,353 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Christmas Eggnog Custard Pie",
+  "summary": "<p>A silky baked eggnog custard with vanilla and freshly grated nutmeg in a golden pastry crust, served chilled with softly whipped cream. An optional splash of dark rum or bourbon gives the pie a traditional holiday eggnog flavor.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "8",
+  "servings_unit": "slices",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "20",
+  "prep_time_zero": "",
+  "cook_time": "80",
+  "cook_time_zero": "",
+  "total_time": "340",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Dessert"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "American"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "Eggnog custard pie"
+      },
+      {
+        "name": "Christmas pie"
+      },
+      {
+        "name": "Holiday dessert"
+      },
+      {
+        "name": "Baked custard"
+      },
+      {
+        "name": "High-altitude baking"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "9-inch pie dish"
+    },
+    {
+      "name": "Mixing bowls"
+    },
+    {
+      "name": "Whisk"
+    },
+    {
+      "name": "Fine-mesh sieve"
+    },
+    {
+      "name": "Parchment paper"
+    },
+    {
+      "name": "Pie weights or dried beans"
+    },
+    {
+      "name": "Rimmed baking sheet"
+    },
+    {
+      "name": "Wire cooling rack"
+    },
+    {
+      "name": "Instant-read thermometer"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "Pie Crust",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1",
+          "unit": "",
+          "name": "unbaked 9-inch single pie crust",
+          "notes": "homemade or store-bought",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Eggnog Custard",
+      "uid": 1,
+      "ingredients": [
+        {
+          "uid": 2,
+          "amount": "2 1/2",
+          "unit": "cups",
+          "name": "full-fat prepared eggnog",
+          "notes": "preferably nonalcoholic",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "3",
+          "unit": "",
+          "name": "large whole eggs",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "1",
+          "unit": "",
+          "name": "large egg yolk",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "granulated sugar",
+          "notes": "optional, depending on the sweetness of the eggnog",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "freshly grated nutmeg",
+          "notes": "plus extra for finishing",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "salt",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "dark rum or bourbon",
+          "notes": "optional",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Whipped Cream",
+      "uid": 2,
+      "ingredients": [
+        {
+          "uid": 10,
+          "amount": "1/2",
+          "unit": "cup",
+          "name": "cold heavy whipping cream",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 11,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "powdered sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 12,
+          "amount": "1/2",
+          "unit": "teaspoon",
+          "name": "vanilla extract",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 13,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly grated nutmeg",
+          "notes": "for finishing",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Prepare the crust.</strong> Preheat the oven to 375°F. Fit the prepared pastry into a 9-inch pie dish, trim and crimp the edges, and chill for 15 minutes.</p>",
+          "image": 0,
+          "image_url": "/images/staging/5367ea90044e5cebc378e101.jpg"
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Blind-bake the crust.</strong> Line the chilled pastry with parchment paper and fill with pie weights or dried beans. Bake for 20 minutes. Carefully lift out the parchment and weights, then bake for another 7–10 minutes, until the bottom looks dry and lightly golden. Set aside to cool slightly.</p>",
+          "image": 0,
+          "image_url": "/images/staging/04a2a02c9a90824c78b63dd4.jpg"
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Mix the custard.</strong> Reduce the oven temperature to 325°F. Gently whisk the whole eggs, egg yolk, optional granulated sugar, vanilla, nutmeg and salt. Gradually whisk in the eggnog and optional rum or bourbon until combined, avoiding excess foam.</p>",
+          "image": 0,
+          "image_url": "/images/staging/a6d7ade9d4021c2ed27ce43b.jpg"
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Fill the pie.</strong> Set the pie dish on a rimmed baking sheet and strain the custard through a fine-mesh sieve into the blind-baked crust. If desired, grate a little extra nutmeg over the top. For a shallow pie dish, stop just below the pastry rim and bake any remaining custard separately in an oven-safe ramekin, checking it early.</p>",
+          "image": 0,
+          "image_url": "",
+          "media": [
+            {
+              "type": "video",
+              "src": "/videos/staging/22c679ff6a8d8c89cf6f9859.mp4",
+              "caption": "",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Bake gently.</strong> Bake at 325°F for approximately 45–55 minutes, beginning to check at 40 minutes. The outer filling should be set and the center should jiggle gently as one mass rather than slosh. For a milk-rich custard, an instant-read thermometer inserted into the center should read approximately 170–175°F. Shield the crust edges loosely with foil if they brown too quickly.</p>",
+          "image": 0,
+          "image_url": "/images/staging/dc4f3d03f6503769b56e4ef1.jpg"
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Cool and chill.</strong> Transfer the pie to a wire rack. Refrigerate within 2 hours of removing it from the oven. Chill for at least 3 hours, preferably overnight, before slicing.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 7,
+          "text": "<p><strong>Whip the cream.</strong> Just before serving, whisk or beat the cold heavy cream, powdered sugar and vanilla until soft peaks form.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 8,
+          "text": "<p><strong>Serve.</strong> Cut the chilled pie into 8 slices and serve with a dollop of whipped cream and freshly grated nutmeg.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<p><strong>Ingredient and timing notes</strong></p>\n<ul><li>Full-fat, nonalcoholic prepared eggnog is the starting point for this recipe. Taste it before adding the eggs; if it is already quite sweet, omit the optional granulated sugar. For stronger spice flavor, adjust the nutmeg to taste.</li><li>Ordinary ground nutmeg can be used if freshly grated nutmeg is unavailable. Omit the rum or bourbon for an alcohol-free pie.</li><li>The estimated total time of 5 hours 40 minutes includes active preparation, approximately 80 minutes of baking, crust chilling, cooling and at least 3 hours of refrigeration. Oven performance and cooling time vary; an overnight chill is ideal.</li></ul>\n<p><strong>High-altitude baking (7,500–9,000 feet)</strong> At elevations around 8,000 feet, such as Buena Vista, Colorado, begin with the same eggnog, eggs and egg yolk as the standard recipe. This is an egg-set custard, not a leavened cake, so there is no need to apply the typical adjustments for baking powder or baking soda.</p>\n<ul><li>Keep the crust oven temperature at 375°F. Chill the lined crust for 25–30 minutes rather than 15 minutes. Blind-bake for the same approximate time, using the dry, lightly golden pastry as the cue.</li><li>Keep the custard oven temperature at 325°F on conventional bake. Whisk gently and strain the mixture as directed.</li><li>Adjust the optional sugar to taste; 1 tablespoon instead of 2 is a possible starting point if the eggnog is sweet. For a little more spice, use up to 3/4 teaspoon nutmeg. Neither change is essential to setting the custard.</li><li>Allow approximately 45–60 minutes for the filled pie, checking at 35–40 minutes. Use the set edges, gentle central wobble and approximately 170–175°F center temperature rather than relying on the clock.</li><li>Cool on a wire rack, refrigerate within 2 hours and chill for at least 4 hours before slicing. Allow extra time beyond the standard recipe&#x27;s estimate.</li></ul>\n<p>These are suggested high-altitude adjustments rather than a separately tested formula; the actual baking time will vary with your oven, pie dish and brand of eggnog. <strong>Make-ahead and storage</strong></p>\n<ul><li>Bake the pie a day ahead. Cover it once chilled and keep it refrigerated at 40°F or below. Add the whipped cream just before serving.</li><li>Refrigerate leftovers promptly and enjoy within 3 days. Do not leave the custard pie out for more than 2 hours in total.</li></ul>",
+  "nutrition": {
+    "calories": "350"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2487917730,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/bfb0134d2a7d218d939d5767.jpg"
+}
