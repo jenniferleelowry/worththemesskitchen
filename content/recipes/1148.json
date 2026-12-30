@@ -532,7 +532,33 @@
           "image": 0,
           "ingredients": [],
           "equipment": [],
-          "image_url": ""
+          "image_url": "",
+          "media": [
+            {
+              "type": "image",
+              "src": "/images/wordpress/38ea2ed8993e.jpg",
+              "alt": "Pâte brisée rolled into a circle before lining the pie plate",
+              "caption": "Pâte brisée rolled into a circle before lining the pie plate",
+              "width": 1024,
+              "height": 768
+            },
+            {
+              "type": "image",
+              "src": "/images/wordpress/6eb88b0a4901.jpg",
+              "alt": "Pâte brisée eased into the pie plate with an overhang",
+              "caption": "Pâte brisée eased into the pie plate with an overhang",
+              "width": 1024,
+              "height": 768
+            },
+            {
+              "type": "image",
+              "src": "/images/wordpress/0e81ee087504.jpg",
+              "alt": "Unbaked pâte brisée shell with a crimped edge",
+              "caption": "Unbaked pâte brisée shell with a crimped edge",
+              "width": 1024,
+              "height": 768
+            }
+          ]
         }
       ],
       "name": "Make the pie crust",
@@ -565,7 +591,33 @@
           "image": 0,
           "ingredients": [],
           "equipment": [],
-          "image_url": ""
+          "image_url": "",
+          "media": [
+            {
+              "type": "image",
+              "src": "/images/wordpress/9acef418a4cc.jpg",
+              "alt": "Flour, brown sugar, cinnamon and butter measured separately for the streusel",
+              "caption": "Flour, brown sugar, cinnamon and butter measured separately for the streusel",
+              "width": 1024,
+              "height": 768
+            },
+            {
+              "type": "image",
+              "src": "/images/wordpress/e55d22f57e02.jpg",
+              "alt": "Brown sugar, flour and cinnamon in the mixing bowl before combining",
+              "caption": "Brown sugar, flour and cinnamon in the mixing bowl before combining",
+              "width": 1024,
+              "height": 768
+            },
+            {
+              "type": "image",
+              "src": "/images/wordpress/cb66c75333f0.jpg",
+              "alt": "Streusel dry ingredients mixed evenly before adding butter",
+              "caption": "Streusel dry ingredients mixed evenly before adding butter",
+              "width": 1024,
+              "height": 768
+            }
+          ]
         },
         {
           "uid": 8,
