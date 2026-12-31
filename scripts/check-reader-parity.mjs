@@ -17,7 +17,7 @@ assert.ok(html('category/recipes/desserts/page/2').includes('Previous Page'));
 const publicSite=process.env.PUBLIC_INDEX_SITE==='true';
 const robots=fs.readFileSync('dist/robots.txt','utf8');
 assert.ok(robots.includes(publicSite?'Allow: /':'Disallow: /'),'Indexing must match the deployment mode');
-assert.ok(pie.includes(publicSite?'content="index,follow"':'content="noindex,nofollow"'),'Recipe indexing must match deployment mode');
+assert.ok(pie.includes(publicSite?'content="index,follow,max-image-preview:large"':'content="noindex,nofollow"'),'Recipe indexing must match deployment mode');
 if(publicSite){
  const site=process.env.SITE_URL;
  assert.ok(site,'Production checks require SITE_URL');
