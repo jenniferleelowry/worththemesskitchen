@@ -24,19 +24,19 @@
     868
   ],
   "images": {
-    "hero": "/images/wordpress/824e74c4a70d.png",
-    "heroAlt": "Sesame-Crusted Sea Bass with Braised Baby Bok Choy and Sauce Verte recipe photo from Worth the Mess Kitchen"
+    "hero": "/images/recipes/sesame_crusted_seabass.jpg",
+    "heroAlt": "Sesame-crusted sea bass with braised baby bok choy and green sauce verte on a white plate"
   },
   "seo": {
     "title": "Sesame-Crusted Sea Bass with Bok Choy and Sauce Verte",
     "description": "Pan-sear sesame-crusted sea bass with crisp skin, braised baby bok choy, and bright sauce verte. A home adaptation of a White House state dinner dish.",
-    "socialImage": "/images/wordpress/824e74c4a70d.png"
+    "socialImage": "/images/recipes/sesame_crusted_seabass.jpg"
   },
   "discovery": {
     "id": 870,
     "title": "Sesame-Crusted Sea Bass with Braised Baby Bok Choy and Sauce Verte",
     "url": "https://worththemesskitchen.com/sesame-crusted-sea-bass-with-braised-baby-bok-choy-and-sauce-verte/",
-    "image": "/images/wordpress/a9766725e623.png",
+    "image": "/images/recipes/sesame_crusted_seabass.jpg",
     "yum": 5,
     "effort": 2,
     "score": "9.0",
