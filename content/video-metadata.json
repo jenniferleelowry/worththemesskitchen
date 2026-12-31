@@ -43,5 +43,15 @@
     "duration": 7.567,
     "poster": "/videos/staging/5aa162a1d57a2d4318264769.jpg",
     "uploadDate": "2026-12-30T22:52:03+00:00"
+  },
+  "/videos/staging/74cadb5e22518dc10f87d35f.mp4": {
+    "duration": 7.433,
+    "poster": "/videos/staging/74cadb5e22518dc10f87d35f.jpg",
+    "uploadDate": "2026-12-31T19:25:14+00:00"
+  },
+  "/videos/staging/64eedc37d7d5ad30c5fbd12e.mp4": {
+    "duration": 1.967,
+    "poster": "/videos/staging/64eedc37d7d5ad30c5fbd12e.jpg",
+    "uploadDate": "2026-12-31T19:25:14+00:00"
   }
 }

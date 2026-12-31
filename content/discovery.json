@@ -1,6 +1,17 @@
 {
   "cards": [
     {
+      "id": 2194206249,
+      "yum": 5,
+      "effort": 2,
+      "score": "9.0",
+      "tags": [],
+      "title": "Braised Beef Short Ribs with Wine Reduction ",
+      "url": "https://www.worththemesskitchen.com/slow-cooker-red-wine-braised-beef-short-ribs/",
+      "image": "/images/staging/d78d58b9507fb219f757b215.jpg",
+      "time": "645 minutes"
+    },
+    {
       "id": 2227725756,
       "yum": 5,
       "effort": 2,

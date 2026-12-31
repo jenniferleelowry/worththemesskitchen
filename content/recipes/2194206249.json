@@ -1,0 +1,512 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Braised Beef Short Ribs with Wine Reduction",
+  "summary": "<p>Meaty bone-in beef short ribs become fork-tender in a slow braise of dry red wine, caramelized onions, shallots, garlic and fresh herbs. A glossy, buttery red wine reduction brings everything together for a special dinner without spending the entire evening in the kitchen.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "6",
+  "servings_unit": "servings",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "30",
+  "prep_time_zero": "",
+  "cook_time": "615",
+  "cook_time_zero": "",
+  "total_time": "645",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Main Course"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "French-inspired"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "slow cooker beef short ribs"
+      },
+      {
+        "name": "red wine braised beef"
+      },
+      {
+        "name": "bone-in short ribs"
+      },
+      {
+        "name": "red wine reduction"
+      },
+      {
+        "name": "make-ahead dinner"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "Large slow cooker (6 to 8 quarts"
+    },
+    {
+      "name": "depending on rib size)"
+    },
+    {
+      "name": "Heavy skillet"
+    },
+    {
+      "name": "Tongs"
+    },
+    {
+      "name": "Chef's knife and cutting board"
+    },
+    {
+      "name": "Fine-mesh strainer"
+    },
+    {
+      "name": "Saucepan"
+    },
+    {
+      "name": "Measuring cups and spoons"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "Beef and aromatics",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "5",
+          "unit": "",
+          "name": "–6 pounds bone-in beef short ribs",
+          "notes": "preferably English-cut",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "olive oil",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "",
+          "unit": "",
+          "name": "Kosher salt",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly cracked black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "2",
+          "unit": "",
+          "name": "large yellow onions",
+          "notes": "thinly sliced",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "4",
+          "unit": "",
+          "name": "shallots",
+          "notes": "peeled and halved",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "6",
+          "unit": "",
+          "name": "garlic cloves",
+          "notes": "roughly chopped",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 9,
+          "amount": "2",
+          "unit": "",
+          "name": "large carrots",
+          "notes": "roughly chopped",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 10,
+          "amount": "2",
+          "unit": "",
+          "name": "celery stalks",
+          "notes": "roughly chopped",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Braising liquid",
+      "uid": 1,
+      "ingredients": [
+        {
+          "uid": 11,
+          "amount": "2",
+          "unit": "cups",
+          "name": "dry red wine",
+          "notes": "such as Cabernet Sauvignon or Bordeaux",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 12,
+          "amount": "1 1/2",
+          "unit": "cups",
+          "name": "beef stock",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 13,
+          "amount": "3",
+          "unit": "tablespoons",
+          "name": "tomato paste",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 14,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "balsamic vinegar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 15,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "Worcestershire sauce",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 16,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "Dijon mustard",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 17,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "dark brown sugar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 18,
+          "amount": "5",
+          "unit": "",
+          "name": "sprigs fresh thyme",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 19,
+          "amount": "2",
+          "unit": "",
+          "name": "sprigs fresh rosemary",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 20,
+          "amount": "2",
+          "unit": "",
+          "name": "bay leaves",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 21,
+          "amount": "1/2",
+          "unit": "ounce",
+          "name": "dried porcini mushrooms (optional)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Finishing sauce",
+      "uid": 2,
+      "ingredients": [
+        {
+          "uid": 22,
+          "amount": "2",
+          "unit": "tablespoons",
+          "name": "cold unsalted butter",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 23,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "balsamic vinegar",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 24,
+          "amount": "",
+          "unit": "",
+          "name": "Freshly chopped Italian parsley",
+          "notes": "for garnish",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 25,
+          "amount": "",
+          "unit": "",
+          "name": "Kosher salt and freshly cracked black pepper",
+          "notes": "to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Sear the beef.</strong> Pat the fully thawed short ribs dry and season generously with kosher salt and pepper. Heat the olive oil in a heavy skillet over medium-high heat. Working in batches, sear the ribs until deeply browned on all sides, about 2–3 minutes per side. Transfer them to the slow cooker. If the skillet contains excessive rendered fat, carefully spoon some off while retaining the browned bits.</p>",
+          "image": 0,
+          "image_url": "/images/staging/2d9c84f7010d705a054bfe17.jpg",
+          "media": [
+            {
+              "type": "video",
+              "src": "/videos/staging/74cadb5e22518dc10f87d35f.mp4",
+              "duration": 7.433,
+              "poster": "/videos/staging/74cadb5e22518dc10f87d35f.jpg",
+              "caption": "",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Caramelize the onions and shallots.</strong> Reduce the heat to medium-low. Melt 2 tablespoons of butter in the skillet, then add the onions and shallots. Cook for 15–20 minutes, stirring occasionally, until softened and lightly caramelized. Add the carrots, celery and garlic and cook for another 5 minutes, stirring to prevent the garlic from burning.</p>",
+          "image": 0,
+          "image_url": "/images/staging/67a7c4e09299f67c97ead103.jpg",
+          "media": [
+            {
+              "type": "video",
+              "src": "/videos/staging/64eedc37d7d5ad30c5fbd12e.mp4",
+              "duration": 1.967,
+              "poster": "/videos/staging/64eedc37d7d5ad30c5fbd12e.jpg",
+              "caption": "",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Build the braising liquid.</strong> Stir in the tomato paste and cook for 2 minutes, until it darkens to a brick-red color. Add the wine and scrape up the browned bits from the bottom of the skillet. Simmer uncovered for 8–10 minutes. Stir in the beef stock, 2 tablespoons balsamic vinegar, Worcestershire sauce, Dijon mustard and brown sugar.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Slow-cook the ribs.</strong> Pour the warm wine and vegetable mixture over the beef. Add the thyme, rosemary, bay leaves and optional dried porcini. Arrange the ribs so the liquid reaches partway up the meat; they need not be submerged. Do not exceed the slow cooker&#x27;s recommended fill level. Cover and cook on LOW for 8–10 hours (preferred) or HIGH for 5–6 hours. The beef is ready when a fork slides into the thickest meat with little resistance and the meat begins to separate easily from the bones.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Strain and reduce the sauce.</strong> Carefully lift the tender ribs out with tongs or a wide spatula and keep them hot, covered. Strain the braising liquid into a saucepan, reserving the onions and shallots if desired. Skim off the excess fat. Simmer uncovered over medium heat for 20–30 minutes, or until the sauce lightly coats the back of a spoon.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Finish the reduction.</strong> Stir in the remaining teaspoon of balsamic vinegar. Take the saucepan off the heat and whisk in 2 tablespoons of cold butter, a little at a time. Taste and adjust the salt and pepper.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 7,
+          "text": "<p><strong>Plate and serve.</strong> Arrange the ribs over mashed potatoes or creamy polenta, if desired. Spoon the red wine reduction over the meat and garnish with chopped Italian parsley and any reserved shallots or onions.</p>",
+          "image": 0,
+          "image_url": "/images/staging/d78d58b9507fb219f757b215.jpg"
+        }
+      ]
+    }
+  ],
+  "notes": "<ul><li>English-cut short ribs have a thick layer of meat over a single bone. Thin flanken-cut ribs and beef back ribs cook differently and are not direct substitutes for the timing in this recipe.</li><li>The listed total time is approximate, based on 30 minutes of ingredient preparation, 9 hours on LOW and about 75 minutes of stovetop browning, aromatics and sauce finishing. The HIGH setting is an alternative; allow extra time for particularly large ribs.</li><li>If the ribs are still tough, continue cooking until fork-tender. Keep the lid closed as much as possible. At high elevation, allow additional time if necessary; the exact adjustment depends on the slow cooker and the size of the meat.</li><li>To make ahead, prepare the dish through the braising stage. Transfer the cooked ribs and liquid to shallow covered containers, refrigerate within 2 hours, and remove the solidified fat from the sauce once chilled. Reheat the ribs gently in a covered saucepan with some liquid to 165°F, then reduce and finish the sauce.</li><li>Refrigerate leftovers in shallow, covered containers within 2 hours and use within 3–4 days or freeze. Reheat to 165°F; do not use the slow cooker to reheat refrigerated leftovers.</li><li>Estimated effort: 2.5/5. Worth the Mess: 5/5.</li><li>Estimated calories: approximately 950 per serving, using 5 1/2 pounds of bone-in ribs, an assumed 70% edible raw meat-and-fat yield, representative short-rib nutrition values and the full amounts of cooking fats, wine and other sauce ingredients. This estimate excludes optional porcini and accompaniments. The actual calories may be lower after skimming the sauce and discarding cooking solids, and will vary with the ribs&#x27; fat content, bone size and amount of sauce served.</li></ul>",
+  "nutrition": {
+    "calories": "950"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2194206249,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/d78d58b9507fb219f757b215.jpg"
+}
