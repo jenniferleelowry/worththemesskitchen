@@ -1,0 +1,259 @@
+{
+  "type": "food",
+  "image_id": 0,
+  "pin_image_id": "",
+  "pin_image_url": "",
+  "pin_image_repin_id": "",
+  "name": "Parsnip and Potato Mousseline",
+  "summary": "<p>Silky Yukon Gold potatoes and gently sweet parsnips are pressed into a smooth purée, enriched with butter and warm cream, and finished with lightly whipped cream. This French-inspired side dish is especially lovely underneath red wine braised beef short ribs.</p>",
+  "author_display": "disabled",
+  "author_name": "Worth the Mess Kitchen",
+  "author_link": "",
+  "author_bio": "",
+  "cost": "",
+  "servings": "6",
+  "servings_unit": "side-dish servings",
+  "servings_advanced_enabled": "",
+  "servings_advanced": {
+    "shape": "round",
+    "unit": "inch",
+    "diameter": 0,
+    "width": 0,
+    "length": 0,
+    "height": 0
+  },
+  "prep_time": "15",
+  "prep_time_zero": "",
+  "cook_time": "30",
+  "cook_time_zero": "",
+  "total_time": "45",
+  "custom_time": "0",
+  "custom_time_zero": "",
+  "custom_time_label": "",
+  "tags": {
+    "course": [
+      {
+        "name": "Side Dish"
+      }
+    ],
+    "cuisine": [
+      {
+        "name": "French-inspired"
+      }
+    ],
+    "keyword": [
+      {
+        "name": "parsnip and potato mousseline"
+      },
+      {
+        "name": "pommes mousseline"
+      },
+      {
+        "name": "silky potato purée"
+      },
+      {
+        "name": "parsnip mash"
+      },
+      {
+        "name": "French-inspired side dish"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "Large saucepan or Dutch oven"
+    },
+    {
+      "name": "Small saucepan"
+    },
+    {
+      "name": "Colander"
+    },
+    {
+      "name": "Potato ricer or food mill"
+    },
+    {
+      "name": "Mixing bowl and whisk or hand mixer"
+    },
+    {
+      "name": "Rubber spatula"
+    },
+    {
+      "name": "Chef's knife and vegetable peeler"
+    },
+    {
+      "name": "Measuring cups and spoons"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "",
+      "uid": 0,
+      "ingredients": [
+        {
+          "uid": 1,
+          "amount": "1 1/2",
+          "unit": "pounds",
+          "name": "Yukon Gold potatoes",
+          "notes": "peeled and cut into 1-inch pieces (prepared weight)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 2,
+          "amount": "3/4",
+          "unit": "pound",
+          "name": "parsnips",
+          "notes": "peeled, woody cores removed if necessary, and cut into 1/2-inch pieces (prepared weight)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 3,
+          "amount": "4",
+          "unit": "tablespoons",
+          "name": "unsalted butter",
+          "notes": "cut into pieces",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 4,
+          "amount": "3/4",
+          "unit": "cup",
+          "name": "heavy whipping cream",
+          "notes": "divided",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 5,
+          "amount": "1",
+          "unit": "teaspoon",
+          "name": "fine sea salt",
+          "notes": "plus more for the cooking water and to taste",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 6,
+          "amount": "1/4",
+          "unit": "teaspoon",
+          "name": "ground white pepper",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 7,
+          "amount": "1",
+          "unit": "pinch",
+          "name": "freshly grated nutmeg (optional)",
+          "notes": "",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        },
+        {
+          "uid": 8,
+          "amount": "1",
+          "unit": "tablespoon",
+          "name": "finely sliced fresh chives (optional",
+          "notes": "for garnish)",
+          "converted": {
+            "2": {
+              "amount": "",
+              "unit": ""
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    {
+      "name": "",
+      "uid": 0,
+      "instructions": [
+        {
+          "uid": 1,
+          "text": "<p><strong>Prepare the vegetables.</strong> Peel the potatoes and parsnips. Cut the potatoes into approximately 1-inch pieces and the parsnips into smaller, 1/2-inch pieces. If the parsnips have a tough, woody center, quarter them lengthwise and cut it away before chopping.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 2,
+          "text": "<p><strong>Simmer until tender.</strong> Place the potatoes and parsnips in a large saucepan and cover with cold water by about 1 inch. Salt the water generously. Bring to a boil, then reduce the heat to a steady simmer and cook for 18–25 minutes, or until both vegetables are completely tender when pierced with a knife.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 3,
+          "text": "<p><strong>Dry and rice the vegetables.</strong> Drain thoroughly in a colander. Return the vegetables to the warm saucepan over low heat for 1–2 minutes, gently shaking the pan to evaporate excess moisture. While still hot, press them through a potato ricer or food mill into a clean saucepan. For an especially fine texture, gently press any remaining coarse parsnip pieces through a fine-mesh sieve if needed; discard stubborn fibers.</p>",
+          "image": 0,
+          "image_url": "/images/staging/8ad488e4c114b21110a6b87d.jpg"
+        },
+        {
+          "uid": 4,
+          "text": "<p><strong>Enrich the purée.</strong> Warm 1/4 cup of heavy cream in a small saucepan without boiling. Set the riced vegetables over low heat and gently incorporate the butter, a few pieces at a time. Stir in the warm cream, fine sea salt, white pepper and optional nutmeg. Taste and adjust the seasoning. Keep the purée hot but not boiling.</p>",
+          "image": 0,
+          "image_url": "/images/staging/4165e86f46ac96d4692b2c8f.jpg"
+        },
+        {
+          "uid": 5,
+          "text": "<p><strong>Whip the remaining cream.</strong> In a chilled mixing bowl, whisk the remaining 1/2 cup cold heavy whipping cream until soft peaks form. Do not add sugar or whip until stiff.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 6,
+          "text": "<p><strong>Finish the mousseline.</strong> Remove the hot purée from the heat. Gently fold in the whipped cream with a spatula in two additions, just until evenly incorporated. The finished mousseline should be light, silky and spoonable, not stiff or gluey.</p>",
+          "image": 0,
+          "image_url": ""
+        },
+        {
+          "uid": 7,
+          "text": "<p><strong>Serve immediately.</strong> Spoon onto warmed plates or into a warm serving dish, making a shallow well to catch the sauce from the main course. Garnish with chives if desired.</p>",
+          "image": 0,
+          "image_url": ""
+        }
+      ]
+    }
+  ],
+  "notes": "<ul><li>The two-to-one ratio of potatoes to parsnips keeps the sweetness of the parsnips balanced and gives the mousseline a familiar potato texture. Purchase slightly more vegetables than the prepared weights to allow for peeling and trimming.</li><li>A potato ricer or food mill creates a smooth purée without aggressively working the potato starch. Avoid processing the combined potatoes and parsnips in a blender or food processor.</li><li>If the purée is too thick before folding in the whipped cream, stir in a small splash of additional warm cream. The final consistency should hold a soft spoon mark while still spreading easily.</li><li>For high-altitude cooking, the vegetables may need extra simmering time. Test both the potatoes and parsnips for tenderness rather than relying solely on the clock.</li><li>Make ahead: prepare through the butter-and-warm-cream stage. Refrigerate in shallow covered containers within 2 hours. Reheat gently on the stovetop to 165°F, stirring and adding a splash of cream only if needed. Whip and fold in the remaining cold cream just before serving.</li><li>Refrigerate finished leftovers within 2 hours and use within 3–4 days. Reheat gently to 165°F. The mousseline may lose some of its airy texture after chilling and reheating.</li><li>Estimated effort: 2/5. Worth the Mess: 5/5.</li><li>Estimated calories: approximately 300 per side-dish serving, based on six equal portions of the prepared vegetables, four tablespoons of unsalted butter and the full three-quarters cup of heavy cream. Optional garnishes, extra cream and accompanying meat or sauce are excluded. Actual values vary with brands and portion size.</li></ul>",
+  "nutrition": {
+    "calories": "300"
+  },
+  "custom_fields": {},
+  "ingredient_links_type": "global",
+  "wordpressId": 2766278734,
+  "schemaVersion": 1,
+  "image_url": "/images/staging/4c39b96ab89ee73319e584cc.jpg"
+}
