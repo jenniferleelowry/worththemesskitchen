@@ -1,6 +1,23 @@
 ---
 import '../styles/discovery.css';import {read,base} from '../lib/content';
-const d=read('content/discovery.json');const excludedPaths=new Set(['/cardamom-spiced-brown-sugar-simple-syrup/','/dixon-red-chile-sauce-inspired-by-the-fort/','/homemade-sazon-seasoning/','/scallion-oil/']);const cards=d.cards.filter(c=>!excludedPaths.has(new URL(c.url).pathname)).map(c=>({...c,url:base(new URL(c.url).pathname),image:c.image?.startsWith('/')?base(c.image):c.image}));const first=cards[0];
+const d=read('content/discovery.json');const excludedPaths=new Set(['/cardamom-spiced-brown-sugar-simple-syrup/','/dixon-red-chile-sauce-inspired-by-the-fort/','/homemade-sazon-seasoning/','/scallion-oil/']);// Keep celebration dinners and NYE drinks ahead of the seasonal archive.
+const featuredPaths=[
+  '/winner-winner-chicken-dinner/',
+  '/sesame-crusted-sea-bass-with-braised-baby-bok-choy-and-sauce-verte/',
+  '/the-landslide/',
+  '/feeling-tipsy-money-well-studio/',
+  '/lion-s-tail-cocktail/',
+  '/the-cardamom-sour/',
+  '/east-india-gimlet-inspired-by-dishoom/',
+  '/petit-beef-tenderloin-en-cro-te-with-berry-demi-glace/',
+  '/beef-and-sazon-empanadas/',
+  '/potato-pancetta-croquettes-with-thyme/',
+  '/bucatini-carbonara-with-pancetta-crushed-black-pepper/',
+  '/whipped-ricotta-crostini-with-wild-mushrooms-arugula-and-truffle-oil/',
+  '/meyer-lemon-tart-with-p-te-sucr-e-crust/',
+];
+const priority=new Map(featuredPaths.map((path,index)=>[path,index]));
+const cards=d.cards.filter(c=>!excludedPaths.has(new URL(c.url).pathname)).sort((a,b)=>(priority.get(new URL(a.url).pathname)??featuredPaths.length)-(priority.get(new URL(b.url).pathname)??featuredPaths.length)).map(c=>({...c,url:base(new URL(c.url).pathname),image:c.image?.startsWith('/')?base(c.image):c.image}));const first=cards[0];
 ---
 <section class="wtm-discovery" data-recipes={JSON.stringify(cards)} data-tag-labels={JSON.stringify(d.labels)} aria-label="Recipe discovery">
 <div class="wtm-discovery__intro"><div class="wtm-kicker">Dinner, decided.</div><h1>What's Worth the Mess Tonight?</h1><p>Swipe through dinner ideas. We'll tell you how good it is, how long it takes, and how much effort it actually requires.</p><div class="wtm-handwritten">Good food is always worth a little mess. ♡</div></div>
