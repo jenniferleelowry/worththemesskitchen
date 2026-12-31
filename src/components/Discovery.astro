@@ -1,6 +1,6 @@
 ---
 import '../styles/discovery.css';import {read,base} from '../lib/content';
-const d=read('content/discovery.json');const excludedPaths=new Set(['/cardamom-spiced-brown-sugar-simple-syrup/','/dixon-red-chile-sauce-inspired-by-the-fort/']);const cards=d.cards.filter(c=>!excludedPaths.has(new URL(c.url).pathname)).map(c=>({...c,url:base(new URL(c.url).pathname),image:c.image?.startsWith('/')?base(c.image):c.image}));const first=cards[0];
+const d=read('content/discovery.json');const excludedPaths=new Set(['/cardamom-spiced-brown-sugar-simple-syrup/','/dixon-red-chile-sauce-inspired-by-the-fort/','/homemade-sazon-seasoning/','/scallion-oil/']);const cards=d.cards.filter(c=>!excludedPaths.has(new URL(c.url).pathname)).map(c=>({...c,url:base(new URL(c.url).pathname),image:c.image?.startsWith('/')?base(c.image):c.image}));const first=cards[0];
 ---
 <section class="wtm-discovery" data-recipes={JSON.stringify(cards)} data-tag-labels={JSON.stringify(d.labels)} aria-label="Recipe discovery">
 <div class="wtm-discovery__intro"><div class="wtm-kicker">Dinner, decided.</div><h1>What's Worth the Mess Tonight?</h1><p>Swipe through dinner ideas. We'll tell you how good it is, how long it takes, and how much effort it actually requires.</p><div class="wtm-handwritten">Good food is always worth a little mess. ♡</div></div>
