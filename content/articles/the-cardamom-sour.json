@@ -17,13 +17,13 @@
     2288946022
   ],
   "images": {
-    "hero": "/images/staging/cardamom-sour-candlelit.png",
-    "heroAlt": "Cardamom sour with star anise on a white quartz counter"
+    "hero": "/images/recipes/cardamom_sour.jpg",
+    "heroAlt": "Cardamom Sour with a foamy top, star anise and bitters on a marble counter"
   },
   "seo": {
     "title": "Cardamom Sour Cocktail | Bourbon and Spiced Brown Sugar",
     "description": "Shake a cardamom sour with bourbon, lemon, cardamom brown sugar syrup, and optional egg white. A warmly spiced cocktail finished with star anise and bitters.",
-    "socialImage": "/images/staging/cardamom-sour-candlelit.png",
+    "socialImage": "/images/recipes/cardamom_sour.jpg",
     "focusKeyphrase": ""
   },
   "author": "J. Lee",
