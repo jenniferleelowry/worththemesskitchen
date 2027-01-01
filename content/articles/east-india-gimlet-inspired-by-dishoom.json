@@ -23,19 +23,21 @@
     565
   ],
   "images": {
-    "hero": "/images/wordpress/4b48ce4db2f6.jpeg",
-    "heroAlt": ""
+    "hero": "/images/recipes/dishoom_gimlet.jpg",
+    "heroAlt": "East India Gimlet in a coupe glass with dill and a lime twist",
+    "banner": "/images/recipes/dishoom_banner.jpg",
+    "bannerAlt": "East India Gimlet with dill and lime on a marble bar beside a Dishoom menu"
   },
   "seo": {
     "title": "East India Gimlet Recipe | Inspired by Dishoom",
     "description": "Shake an East India Gimlet with London Dry gin, fresh lime, dill, and celery bitters. A bright, savory cocktail inspired by Dishoom and its Permit Room.",
-    "socialImage": "/images/wordpress/ae9d6e440b88.jpeg"
+    "socialImage": "/images/recipes/dishoom_banner.jpg"
   },
   "discovery": {
     "id": 567,
     "title": "East India Gimlet (inspired by Dishoom)",
     "url": "https://worththemesskitchen.com/east-india-gimlet-inspired-by-dishoom/",
-    "image": "/images/wordpress/ae9d6e440b88.jpeg",
+    "image": "/images/recipes/dishoom_gimlet.jpg",
     "yum": 5,
     "effort": 2,
     "score": "9.0",
